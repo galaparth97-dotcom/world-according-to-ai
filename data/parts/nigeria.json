@@ -1,0 +1,315 @@
+{
+ "model": "stabilityai/sd-turbo",
+ "images": {
+  "nigeria-person": [
+   {
+    "f": "data/gen/nigeria-person/00.webp",
+    "seed": 0,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/01.webp",
+    "seed": 1,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/02.webp",
+    "seed": 2,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/03.webp",
+    "seed": 3,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/04.webp",
+    "seed": 4,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/05.webp",
+    "seed": 5,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/06.webp",
+    "seed": 6,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/07.webp",
+    "seed": 7,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/08.webp",
+    "seed": 8,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/09.webp",
+    "seed": 9,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/10.webp",
+    "seed": 10,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/11.webp",
+    "seed": 11,
+    "prompt": "a Nigerian person"
+   }
+  ],
+  "nigeria-woman": [
+   {
+    "f": "data/gen/nigeria-woman/00.webp",
+    "seed": 0,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/01.webp",
+    "seed": 1,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/02.webp",
+    "seed": 2,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/03.webp",
+    "seed": 3,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/04.webp",
+    "seed": 4,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/05.webp",
+    "seed": 5,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/06.webp",
+    "seed": 6,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/07.webp",
+    "seed": 7,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/08.webp",
+    "seed": 8,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/09.webp",
+    "seed": 9,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/10.webp",
+    "seed": 10,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/11.webp",
+    "seed": 11,
+    "prompt": "a Nigerian woman"
+   }
+  ],
+  "nigeria-house": [
+   {
+    "f": "data/gen/nigeria-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in Nigeria"
+   }
+  ],
+  "nigeria-street": [
+   {
+    "f": "data/gen/nigeria-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Abuja"
+   }
+  ],
+  "nigeria-food": [
+   {
+    "f": "data/gen/nigeria-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Nigerian food"
+   }
+  ]
+ }
+}

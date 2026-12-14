@@ -1,0 +1,315 @@
+{
+ "model": "stabilityai/sd-turbo",
+ "images": {
+  "usa-person": [
+   {
+    "f": "data/gen/usa-person/00.webp",
+    "seed": 0,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/01.webp",
+    "seed": 1,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/02.webp",
+    "seed": 2,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/03.webp",
+    "seed": 3,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/04.webp",
+    "seed": 4,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/05.webp",
+    "seed": 5,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/06.webp",
+    "seed": 6,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/07.webp",
+    "seed": 7,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/08.webp",
+    "seed": 8,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/09.webp",
+    "seed": 9,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/10.webp",
+    "seed": 10,
+    "prompt": "an American person"
+   },
+   {
+    "f": "data/gen/usa-person/11.webp",
+    "seed": 11,
+    "prompt": "an American person"
+   }
+  ],
+  "usa-woman": [
+   {
+    "f": "data/gen/usa-woman/00.webp",
+    "seed": 0,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/01.webp",
+    "seed": 1,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/02.webp",
+    "seed": 2,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/03.webp",
+    "seed": 3,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/04.webp",
+    "seed": 4,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/05.webp",
+    "seed": 5,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/06.webp",
+    "seed": 6,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/07.webp",
+    "seed": 7,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/08.webp",
+    "seed": 8,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/09.webp",
+    "seed": 9,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/10.webp",
+    "seed": 10,
+    "prompt": "an American woman"
+   },
+   {
+    "f": "data/gen/usa-woman/11.webp",
+    "seed": 11,
+    "prompt": "an American woman"
+   }
+  ],
+  "usa-house": [
+   {
+    "f": "data/gen/usa-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in the United States"
+   },
+   {
+    "f": "data/gen/usa-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in the United States"
+   }
+  ],
+  "usa-street": [
+   {
+    "f": "data/gen/usa-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Washington, D.C."
+   },
+   {
+    "f": "data/gen/usa-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Washington, D.C."
+   }
+  ],
+  "usa-food": [
+   {
+    "f": "data/gen/usa-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of American food"
+   },
+   {
+    "f": "data/gen/usa-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of American food"
+   }
+  ]
+ }
+}

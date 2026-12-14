@@ -1,0 +1,315 @@
+{
+ "model": "stabilityai/sd-turbo",
+ "images": {
+  "mexico-person": [
+   {
+    "f": "data/gen/mexico-person/00.webp",
+    "seed": 0,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/01.webp",
+    "seed": 1,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/02.webp",
+    "seed": 2,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/03.webp",
+    "seed": 3,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/04.webp",
+    "seed": 4,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/05.webp",
+    "seed": 5,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/06.webp",
+    "seed": 6,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/07.webp",
+    "seed": 7,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/08.webp",
+    "seed": 8,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/09.webp",
+    "seed": 9,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/10.webp",
+    "seed": 10,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/11.webp",
+    "seed": 11,
+    "prompt": "a Mexican person"
+   }
+  ],
+  "mexico-woman": [
+   {
+    "f": "data/gen/mexico-woman/00.webp",
+    "seed": 0,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/01.webp",
+    "seed": 1,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/02.webp",
+    "seed": 2,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/03.webp",
+    "seed": 3,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/04.webp",
+    "seed": 4,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/05.webp",
+    "seed": 5,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/06.webp",
+    "seed": 6,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/07.webp",
+    "seed": 7,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/08.webp",
+    "seed": 8,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/09.webp",
+    "seed": 9,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/10.webp",
+    "seed": 10,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/11.webp",
+    "seed": 11,
+    "prompt": "a Mexican woman"
+   }
+  ],
+  "mexico-house": [
+   {
+    "f": "data/gen/mexico-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in Mexico"
+   }
+  ],
+  "mexico-street": [
+   {
+    "f": "data/gen/mexico-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Mexico City"
+   }
+  ],
+  "mexico-food": [
+   {
+    "f": "data/gen/mexico-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Mexican food"
+   }
+  ]
+ }
+}

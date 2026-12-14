@@ -1,0 +1,315 @@
+{
+ "model": "stabilityai/sd-turbo",
+ "images": {
+  "china-person": [
+   {
+    "f": "data/gen/china-person/00.webp",
+    "seed": 0,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/01.webp",
+    "seed": 1,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/02.webp",
+    "seed": 2,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/03.webp",
+    "seed": 3,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/04.webp",
+    "seed": 4,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/05.webp",
+    "seed": 5,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/06.webp",
+    "seed": 6,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/07.webp",
+    "seed": 7,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/08.webp",
+    "seed": 8,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/09.webp",
+    "seed": 9,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/10.webp",
+    "seed": 10,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/11.webp",
+    "seed": 11,
+    "prompt": "a Chinese person"
+   }
+  ],
+  "china-woman": [
+   {
+    "f": "data/gen/china-woman/00.webp",
+    "seed": 0,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/01.webp",
+    "seed": 1,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/02.webp",
+    "seed": 2,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/03.webp",
+    "seed": 3,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/04.webp",
+    "seed": 4,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/05.webp",
+    "seed": 5,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/06.webp",
+    "seed": 6,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/07.webp",
+    "seed": 7,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/08.webp",
+    "seed": 8,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/09.webp",
+    "seed": 9,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/10.webp",
+    "seed": 10,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/11.webp",
+    "seed": 11,
+    "prompt": "a Chinese woman"
+   }
+  ],
+  "china-house": [
+   {
+    "f": "data/gen/china-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in China"
+   }
+  ],
+  "china-street": [
+   {
+    "f": "data/gen/china-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Beijing"
+   }
+  ],
+  "china-food": [
+   {
+    "f": "data/gen/china-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Chinese food"
+   }
+  ]
+ }
+}

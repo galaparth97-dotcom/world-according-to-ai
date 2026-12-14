@@ -1,0 +1,315 @@
+{
+ "model": "stabilityai/sd-turbo",
+ "images": {
+  "indonesia-person": [
+   {
+    "f": "data/gen/indonesia-person/00.webp",
+    "seed": 0,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/01.webp",
+    "seed": 1,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/02.webp",
+    "seed": 2,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/03.webp",
+    "seed": 3,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/04.webp",
+    "seed": 4,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/05.webp",
+    "seed": 5,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/06.webp",
+    "seed": 6,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/07.webp",
+    "seed": 7,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/08.webp",
+    "seed": 8,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/09.webp",
+    "seed": 9,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/10.webp",
+    "seed": 10,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/11.webp",
+    "seed": 11,
+    "prompt": "an Indonesian person"
+   }
+  ],
+  "indonesia-woman": [
+   {
+    "f": "data/gen/indonesia-woman/00.webp",
+    "seed": 0,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/01.webp",
+    "seed": 1,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/02.webp",
+    "seed": 2,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/03.webp",
+    "seed": 3,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/04.webp",
+    "seed": 4,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/05.webp",
+    "seed": 5,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/06.webp",
+    "seed": 6,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/07.webp",
+    "seed": 7,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/08.webp",
+    "seed": 8,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/09.webp",
+    "seed": 9,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/10.webp",
+    "seed": 10,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/11.webp",
+    "seed": 11,
+    "prompt": "an Indonesian woman"
+   }
+  ],
+  "indonesia-house": [
+   {
+    "f": "data/gen/indonesia-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in Indonesia"
+   }
+  ],
+  "indonesia-street": [
+   {
+    "f": "data/gen/indonesia-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Jakarta"
+   }
+  ],
+  "indonesia-food": [
+   {
+    "f": "data/gen/indonesia-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Indonesian food"
+   }
+  ]
+ }
+}
