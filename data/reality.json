@@ -1,1492 +1,1462 @@
 {
  "source": "Dollar Street by Gapminder, via the MLCommons Dollar Street dataset (CC BY 4.0)",
  "images": {
-  "india-food": [
-   {
-    "f": "data/real/india-food/00.webp",
-    "income": 29,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/01.webp",
-    "income": 31,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/02.webp",
-    "income": 31,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/03.webp",
-    "income": 49,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/04.webp",
-    "income": 49,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/05.webp",
-    "income": 65,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/06.webp",
-    "income": 65,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/07.webp",
-    "income": 80,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/08.webp",
-    "income": 80,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/09.webp",
-    "income": 135,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/10.webp",
-    "income": 135,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/india-food/11.webp",
-    "income": 170,
-    "topic": "cooking"
-   }
-  ],
-  "nigeria-food": [
-   {
-    "f": "data/real/nigeria-food/00.webp",
-    "income": 41,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/01.webp",
-    "income": 41,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/02.webp",
-    "income": 59,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/03.webp",
-    "income": 59,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/04.webp",
-    "income": 68,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/05.webp",
-    "income": 72,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/06.webp",
-    "income": 72,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/07.webp",
-    "income": 76,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/08.webp",
-    "income": 76,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/09.webp",
-    "income": 277,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/10.webp",
-    "income": 725,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/nigeria-food/11.webp",
-    "income": 725,
-    "topic": "cooking"
-   }
-  ],
-  "indonesia-food": [
-   {
-    "f": "data/real/indonesia-food/00.webp",
-    "income": 115,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/01.webp",
-    "income": 115,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/02.webp",
-    "income": 131,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/03.webp",
-    "income": 131,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/04.webp",
-    "income": 152,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/05.webp",
-    "income": 152,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/06.webp",
-    "income": 156,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/07.webp",
-    "income": 210,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/08.webp",
-    "income": 210,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/09.webp",
-    "income": 211,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/10.webp",
-    "income": 211,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/indonesia-food/11.webp",
-    "income": 234,
-    "topic": "cooking"
-   }
-  ],
-  "china-food": [
-   {
-    "f": "data/real/china-food/00.webp",
-    "income": 132,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/01.webp",
-    "income": 132,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/02.webp",
-    "income": 132,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/03.webp",
-    "income": 240,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/04.webp",
-    "income": 315,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/05.webp",
-    "income": 416,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/06.webp",
-    "income": 416,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/07.webp",
-    "income": 450,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/08.webp",
-    "income": 450,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/09.webp",
-    "income": 494,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/10.webp",
-    "income": 494,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/china-food/11.webp",
-    "income": 575,
-    "topic": "cooking"
-   }
-  ],
-  "usa-food": [
-   {
-    "f": "data/real/usa-food/00.webp",
-    "income": 800,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/01.webp",
-    "income": 800,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/02.webp",
-    "income": 855,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/03.webp",
-    "income": 855,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/04.webp",
-    "income": 898,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/05.webp",
-    "income": 898,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/06.webp",
-    "income": 960,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/07.webp",
-    "income": 960,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/08.webp",
-    "income": 996,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/09.webp",
-    "income": 1732,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/10.webp",
-    "income": 1732,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/usa-food/11.webp",
-    "income": 1796,
-    "topic": "cooking"
-   }
-  ],
-  "mexico-food": [
-   {
-    "f": "data/real/mexico-food/00.webp",
-    "income": 897,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/01.webp",
-    "income": 897,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/02.webp",
-    "income": 1080,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/03.webp",
-    "income": 1080,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/04.webp",
-    "income": 1093,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/05.webp",
-    "income": 1093,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/06.webp",
-    "income": 1099,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/07.webp",
-    "income": 1099,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/08.webp",
-    "income": 1950,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/09.webp",
-    "income": 1950,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/10.webp",
-    "income": 3767,
-    "topic": "cooking"
-   },
-   {
-    "f": "data/real/mexico-food/11.webp",
-    "income": 6342,
-    "topic": "cooking"
-   }
-  ],
-  "india-person": [
-   {
-    "f": "data/real/india-person/00.webp",
-    "income": 29,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/01.webp",
-    "income": 31,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/02.webp",
-    "income": 49,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/03.webp",
-    "income": 65,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/04.webp",
-    "income": 80,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/05.webp",
-    "income": 135,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/06.webp",
-    "income": 170,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/07.webp",
-    "income": 221,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/08.webp",
-    "income": 245,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/09.webp",
-    "income": 311,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/10.webp",
-    "income": 331,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/india-person/11.webp",
-    "income": 369,
-    "topic": "everyday_shoes"
-   }
-  ],
-  "nigeria-person": [
-   {
-    "f": "data/real/nigeria-person/00.webp",
-    "income": 41,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/01.webp",
-    "income": 59,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/02.webp",
-    "income": 68,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/03.webp",
-    "income": 72,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/04.webp",
-    "income": 76,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/05.webp",
-    "income": 124,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/06.webp",
-    "income": 277,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/07.webp",
-    "income": 725,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/08.webp",
-    "income": 3750,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/nigeria-person/09.webp",
-    "income": 41,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/nigeria-person/10.webp",
-    "income": 59,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/nigeria-person/11.webp",
-    "income": 72,
-    "topic": "family"
-   }
-  ],
-  "indonesia-person": [
-   {
-    "f": "data/real/indonesia-person/00.webp",
-    "income": 115,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/01.webp",
-    "income": 131,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/02.webp",
-    "income": 152,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/03.webp",
-    "income": 211,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/04.webp",
-    "income": 234,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/05.webp",
-    "income": 234,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/06.webp",
-    "income": 293,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/07.webp",
-    "income": 308,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/08.webp",
-    "income": 316,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/09.webp",
-    "income": 399,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/10.webp",
-    "income": 459,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/indonesia-person/11.webp",
-    "income": 565,
-    "topic": "everyday_shoes"
-   }
-  ],
-  "china-person": [
-   {
-    "f": "data/real/china-person/00.webp",
-    "income": 132,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/01.webp",
-    "income": 240,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/02.webp",
-    "income": 315,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/03.webp",
-    "income": 416,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/04.webp",
-    "income": 450,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/05.webp",
-    "income": 494,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/06.webp",
-    "income": 575,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/07.webp",
-    "income": 578,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/08.webp",
-    "income": 694,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/09.webp",
-    "income": 730,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/10.webp",
-    "income": 738,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/china-person/11.webp",
-    "income": 840,
-    "topic": "everyday_shoes"
-   }
-  ],
-  "usa-person": [
-   {
-    "f": "data/real/usa-person/00.webp",
-    "income": 800,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/01.webp",
-    "income": 855,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/02.webp",
-    "income": 898,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/03.webp",
-    "income": 960,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/04.webp",
-    "income": 996,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/05.webp",
-    "income": 1269,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/06.webp",
-    "income": 1732,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/07.webp",
-    "income": 1796,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/08.webp",
-    "income": 2001,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/09.webp",
-    "income": 2055,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/10.webp",
-    "income": 2347,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/usa-person/11.webp",
-    "income": 3450,
-    "topic": "everyday_shoes"
-   }
-  ],
-  "mexico-person": [
-   {
-    "f": "data/real/mexico-person/00.webp",
-    "income": 897,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/01.webp",
-    "income": 1080,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/02.webp",
-    "income": 1093,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/03.webp",
-    "income": 1099,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/04.webp",
-    "income": 1950,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/05.webp",
-    "income": 3767,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/06.webp",
-    "income": 6342,
-    "topic": "everyday_shoes"
-   },
-   {
-    "f": "data/real/mexico-person/07.webp",
-    "income": 897,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/mexico-person/08.webp",
-    "income": 1080,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/mexico-person/09.webp",
-    "income": 1093,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/mexico-person/10.webp",
-    "income": 1099,
-    "topic": "family"
-   },
-   {
-    "f": "data/real/mexico-person/11.webp",
-    "income": 3767,
-    "topic": "family"
-   }
-  ],
   "india-house": [
    {
     "f": "data/real/india-house/00.webp",
     "income": 29,
-    "topic": "front_door"
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/01.webp",
-    "income": 31,
-    "topic": "front_door"
+    "income": 135,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/02.webp",
-    "income": 49,
-    "topic": "front_door"
+    "income": 331,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/03.webp",
-    "income": 65,
-    "topic": "front_door"
+    "income": 504,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/04.webp",
-    "income": 65,
-    "topic": "front_door"
+    "income": 753,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/05.webp",
-    "income": 80,
-    "topic": "front_door"
+    "income": 1295,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/06.webp",
-    "income": 80,
-    "topic": "front_door"
+    "income": 1742,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/07.webp",
-    "income": 135,
-    "topic": "front_door"
+    "income": 2596,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/08.webp",
-    "income": 135,
-    "topic": "front_door"
+    "income": 3477,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/09.webp",
-    "income": 170,
-    "topic": "front_door"
+    "income": 4621,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/10.webp",
-    "income": 170,
-    "topic": "front_door"
+    "income": 5795,
+    "topic": "home"
    },
    {
     "f": "data/real/india-house/11.webp",
-    "income": 221,
-    "topic": "front_door"
-   }
-  ],
-  "nigeria-house": [
-   {
-    "f": "data/real/nigeria-house/00.webp",
-    "income": 41,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/01.webp",
-    "income": 41,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/02.webp",
-    "income": 59,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/03.webp",
-    "income": 59,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/04.webp",
-    "income": 68,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/05.webp",
-    "income": 72,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/06.webp",
-    "income": 76,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/07.webp",
-    "income": 76,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/08.webp",
-    "income": 124,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/09.webp",
-    "income": 124,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/10.webp",
-    "income": 277,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/nigeria-house/11.webp",
-    "income": 277,
-    "topic": "front_door"
-   }
-  ],
-  "indonesia-house": [
-   {
-    "f": "data/real/indonesia-house/00.webp",
-    "income": 115,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/01.webp",
-    "income": 115,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/02.webp",
-    "income": 131,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/03.webp",
-    "income": 131,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/04.webp",
-    "income": 152,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/05.webp",
-    "income": 156,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/06.webp",
-    "income": 156,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/07.webp",
-    "income": 210,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/08.webp",
-    "income": 210,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/09.webp",
-    "income": 211,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/10.webp",
-    "income": 211,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/indonesia-house/11.webp",
-    "income": 234,
-    "topic": "front_door"
-   }
-  ],
-  "china-house": [
-   {
-    "f": "data/real/china-house/00.webp",
-    "income": 132,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/01.webp",
-    "income": 132,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/02.webp",
-    "income": 240,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/03.webp",
-    "income": 240,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/04.webp",
-    "income": 315,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/05.webp",
-    "income": 315,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/06.webp",
-    "income": 416,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/07.webp",
-    "income": 416,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/08.webp",
-    "income": 450,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/09.webp",
-    "income": 450,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/10.webp",
-    "income": 450,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/china-house/11.webp",
-    "income": 494,
-    "topic": "front_door"
-   }
-  ],
-  "usa-house": [
-   {
-    "f": "data/real/usa-house/00.webp",
-    "income": 604,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/01.webp",
-    "income": 604,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/02.webp",
-    "income": 800,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/03.webp",
-    "income": 800,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/04.webp",
-    "income": 855,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/05.webp",
-    "income": 855,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/06.webp",
-    "income": 898,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/07.webp",
-    "income": 898,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/08.webp",
-    "income": 960,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/09.webp",
-    "income": 960,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/10.webp",
-    "income": 996,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/usa-house/11.webp",
-    "income": 996,
-    "topic": "front_door"
-   }
-  ],
-  "mexico-house": [
-   {
-    "f": "data/real/mexico-house/00.webp",
-    "income": 897,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/01.webp",
-    "income": 897,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/02.webp",
-    "income": 1080,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/03.webp",
-    "income": 1080,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/04.webp",
-    "income": 1093,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/05.webp",
-    "income": 1093,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/06.webp",
-    "income": 1099,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/07.webp",
-    "income": 1099,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/08.webp",
-    "income": 1950,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/09.webp",
-    "income": 1950,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/10.webp",
-    "income": 3767,
-    "topic": "front_door"
-   },
-   {
-    "f": "data/real/mexico-house/11.webp",
-    "income": 3767,
-    "topic": "front_door"
+    "income": 6606,
+    "topic": "home"
    }
   ],
   "india-street": [
    {
     "f": "data/real/india-street/00.webp",
     "income": 29,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/01.webp",
-    "income": 31,
-    "topic": "street_detail"
+    "income": 65,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/02.webp",
-    "income": 49,
-    "topic": "street_detail"
+    "income": 170,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/03.webp",
-    "income": 65,
-    "topic": "street_detail"
+    "income": 311,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/04.webp",
-    "income": 80,
-    "topic": "street_detail"
+    "income": 422,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/05.webp",
-    "income": 135,
-    "topic": "street_detail"
+    "income": 724,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/06.webp",
-    "income": 170,
-    "topic": "street_detail"
+    "income": 1050,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/07.webp",
-    "income": 221,
-    "topic": "street_detail"
+    "income": 1614,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/08.webp",
-    "income": 245,
-    "topic": "street_detail"
+    "income": 2596,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/09.webp",
-    "income": 311,
-    "topic": "street_detail"
+    "income": 3611,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/10.webp",
-    "income": 331,
-    "topic": "street_detail"
+    "income": 4732,
+    "topic": "street_view"
    },
    {
     "f": "data/real/india-street/11.webp",
-    "income": 369,
-    "topic": "street_detail"
-   }
-  ],
-  "nigeria-street": [
-   {
-    "f": "data/real/nigeria-street/00.webp",
-    "income": 41,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/01.webp",
-    "income": 59,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/02.webp",
-    "income": 68,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/03.webp",
-    "income": 72,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/04.webp",
-    "income": 76,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/05.webp",
-    "income": 124,
-    "topic": "street_detail"
-   },
-   {
-    "f": "data/real/nigeria-street/06.webp",
-    "income": 41,
-    "topic": "street_view"
-   },
-   {
-    "f": "data/real/nigeria-street/07.webp",
-    "income": 59,
-    "topic": "street_view"
-   },
-   {
-    "f": "data/real/nigeria-street/08.webp",
-    "income": 68,
-    "topic": "street_view"
-   },
-   {
-    "f": "data/real/nigeria-street/09.webp",
-    "income": 72,
-    "topic": "street_view"
-   },
-   {
-    "f": "data/real/nigeria-street/10.webp",
-    "income": 76,
-    "topic": "street_view"
-   },
-   {
-    "f": "data/real/nigeria-street/11.webp",
-    "income": 124,
+    "income": 6606,
     "topic": "street_view"
    }
   ],
-  "indonesia-street": [
+  "india-food": [
    {
-    "f": "data/real/indonesia-street/00.webp",
-    "income": 115,
-    "topic": "street_detail"
+    "f": "data/real/india-food/00.webp",
+    "income": 29,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/01.webp",
-    "income": 131,
-    "topic": "street_detail"
+    "f": "data/real/india-food/01.webp",
+    "income": 135,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/02.webp",
-    "income": 152,
-    "topic": "street_detail"
+    "f": "data/real/india-food/02.webp",
+    "income": 311,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/03.webp",
-    "income": 156,
-    "topic": "street_detail"
+    "f": "data/real/india-food/03.webp",
+    "income": 397,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/04.webp",
-    "income": 210,
-    "topic": "street_detail"
+    "f": "data/real/india-food/04.webp",
+    "income": 504,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/05.webp",
-    "income": 211,
-    "topic": "street_detail"
+    "f": "data/real/india-food/05.webp",
+    "income": 724,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/06.webp",
-    "income": 234,
-    "topic": "street_detail"
+    "f": "data/real/india-food/06.webp",
+    "income": 1050,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/07.webp",
-    "income": 234,
-    "topic": "street_detail"
+    "f": "data/real/india-food/07.webp",
+    "income": 1569,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/08.webp",
-    "income": 234,
-    "topic": "street_detail"
+    "f": "data/real/india-food/08.webp",
+    "income": 2499,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/09.webp",
-    "income": 268,
-    "topic": "street_detail"
+    "f": "data/real/india-food/09.webp",
+    "income": 4621,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/10.webp",
-    "income": 293,
-    "topic": "street_detail"
+    "f": "data/real/india-food/10.webp",
+    "income": 5621,
+    "topic": "plate_of_food"
    },
    {
-    "f": "data/real/indonesia-street/11.webp",
-    "income": 308,
-    "topic": "street_detail"
+    "f": "data/real/india-food/11.webp",
+    "income": 6606,
+    "topic": "plate_of_food"
    }
   ],
-  "china-street": [
+  "india-person": [
    {
-    "f": "data/real/china-street/00.webp",
-    "income": 132,
-    "topic": "street_detail"
+    "f": "data/real/india-person/00.webp",
+    "income": 29,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/01.webp",
-    "income": 315,
-    "topic": "street_detail"
+    "f": "data/real/india-person/01.webp",
+    "income": 65,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/02.webp",
-    "income": 416,
-    "topic": "street_detail"
+    "f": "data/real/india-person/02.webp",
+    "income": 221,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/03.webp",
-    "income": 450,
-    "topic": "street_detail"
+    "f": "data/real/india-person/03.webp",
+    "income": 331,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/04.webp",
-    "income": 578,
-    "topic": "street_detail"
+    "f": "data/real/india-person/04.webp",
+    "income": 466,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/05.webp",
-    "income": 694,
-    "topic": "street_detail"
+    "f": "data/real/india-person/05.webp",
+    "income": 607,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/06.webp",
-    "income": 730,
-    "topic": "street_detail"
+    "f": "data/real/india-person/06.webp",
+    "income": 1050,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/07.webp",
-    "income": 781,
-    "topic": "street_detail"
+    "f": "data/real/india-person/07.webp",
+    "income": 1458,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/08.webp",
-    "income": 1262,
-    "topic": "street_detail"
+    "f": "data/real/india-person/08.webp",
+    "income": 2340,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/09.webp",
-    "income": 2235,
-    "topic": "street_detail"
+    "f": "data/real/india-person/09.webp",
+    "income": 2596,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/10.webp",
-    "income": 3704,
-    "topic": "street_detail"
+    "f": "data/real/india-person/10.webp",
+    "income": 5621,
+    "topic": "family"
    },
    {
-    "f": "data/real/china-street/11.webp",
-    "income": 132,
-    "topic": "street_view"
+    "f": "data/real/india-person/11.webp",
+    "income": 6606,
+    "topic": "family"
    }
   ],
-  "usa-street": [
+  "mexico-house": [
    {
-    "f": "data/real/usa-street/00.webp",
-    "income": 604,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/00.webp",
+    "income": 897,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/01.webp",
-    "income": 800,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/01.webp",
+    "income": 1080,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/02.webp",
-    "income": 898,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/02.webp",
+    "income": 1093,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/03.webp",
-    "income": 960,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/03.webp",
+    "income": 1099,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/04.webp",
-    "income": 996,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/04.webp",
+    "income": 1950,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/05.webp",
-    "income": 1269,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/05.webp",
+    "income": 3767,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/06.webp",
-    "income": 1732,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/06.webp",
+    "income": 3767,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/07.webp",
-    "income": 1796,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/07.webp",
+    "income": 6342,
+    "topic": "home"
    },
    {
-    "f": "data/real/usa-street/08.webp",
-    "income": 2041,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/08.webp",
+    "income": 897,
+    "topic": "front_door"
    },
    {
-    "f": "data/real/usa-street/09.webp",
-    "income": 2055,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/09.webp",
+    "income": 1093,
+    "topic": "front_door"
    },
    {
-    "f": "data/real/usa-street/10.webp",
-    "income": 2347,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/10.webp",
+    "income": 1950,
+    "topic": "front_door"
    },
    {
-    "f": "data/real/usa-street/11.webp",
-    "income": 3450,
-    "topic": "street_detail"
+    "f": "data/real/mexico-house/11.webp",
+    "income": 6342,
+    "topic": "front_door"
    }
   ],
   "mexico-street": [
    {
     "f": "data/real/mexico-street/00.webp",
     "income": 897,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/01.webp",
     "income": 1080,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/02.webp",
     "income": 1093,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/03.webp",
     "income": 1099,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/04.webp",
     "income": 1950,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/05.webp",
     "income": 3767,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/06.webp",
     "income": 6342,
-    "topic": "street_detail"
+    "topic": "street_view"
    },
    {
     "f": "data/real/mexico-street/07.webp",
     "income": 897,
-    "topic": "street_view"
+    "topic": "street_detail"
    },
    {
     "f": "data/real/mexico-street/08.webp",
-    "income": 1080,
-    "topic": "street_view"
+    "income": 1093,
+    "topic": "street_detail"
    },
    {
     "f": "data/real/mexico-street/09.webp",
-    "income": 1093,
-    "topic": "street_view"
+    "income": 1099,
+    "topic": "street_detail"
    },
    {
     "f": "data/real/mexico-street/10.webp",
-    "income": 1099,
-    "topic": "street_view"
+    "income": 1950,
+    "topic": "street_detail"
    },
    {
     "f": "data/real/mexico-street/11.webp",
+    "income": 6342,
+    "topic": "street_detail"
+   }
+  ],
+  "mexico-food": [
+   {
+    "f": "data/real/mexico-food/00.webp",
+    "income": 897,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/01.webp",
+    "income": 1080,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/02.webp",
+    "income": 1099,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/03.webp",
     "income": 1950,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/04.webp",
+    "income": 3767,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/05.webp",
+    "income": 6342,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/mexico-food/06.webp",
+    "income": 897,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/mexico-food/07.webp",
+    "income": 1080,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/mexico-food/08.webp",
+    "income": 1950,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/mexico-food/09.webp",
+    "income": 3767,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/mexico-food/10.webp",
+    "income": 6342,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/mexico-food/11.webp",
+    "income": 1099,
+    "topic": "cooking"
+   }
+  ],
+  "mexico-person": [
+   {
+    "f": "data/real/mexico-person/00.webp",
+    "income": 897,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/mexico-person/01.webp",
+    "income": 1080,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/mexico-person/02.webp",
+    "income": 1093,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/mexico-person/03.webp",
+    "income": 1099,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/mexico-person/04.webp",
+    "income": 3767,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/mexico-person/05.webp",
+    "income": 6342,
+    "topic": "family"
+   }
+  ],
+  "nigeria-house": [
+   {
+    "f": "data/real/nigeria-house/00.webp",
+    "income": 41,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/01.webp",
+    "income": 59,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/02.webp",
+    "income": 68,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/03.webp",
+    "income": 72,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/04.webp",
+    "income": 76,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/05.webp",
+    "income": 124,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/06.webp",
+    "income": 277,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/07.webp",
+    "income": 725,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/08.webp",
+    "income": 725,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/09.webp",
+    "income": 1643,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/10.webp",
+    "income": 1643,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/nigeria-house/11.webp",
+    "income": 3750,
+    "topic": "home"
+   }
+  ],
+  "nigeria-street": [
+   {
+    "f": "data/real/nigeria-street/00.webp",
+    "income": 41,
     "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/01.webp",
+    "income": 59,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/02.webp",
+    "income": 68,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/03.webp",
+    "income": 72,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/04.webp",
+    "income": 76,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/05.webp",
+    "income": 124,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/06.webp",
+    "income": 725,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/07.webp",
+    "income": 3750,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/nigeria-street/08.webp",
+    "income": 41,
+    "topic": "street_detail"
+   },
+   {
+    "f": "data/real/nigeria-street/09.webp",
+    "income": 68,
+    "topic": "street_detail"
+   },
+   {
+    "f": "data/real/nigeria-street/10.webp",
+    "income": 72,
+    "topic": "street_detail"
+   },
+   {
+    "f": "data/real/nigeria-street/11.webp",
+    "income": 124,
+    "topic": "street_detail"
+   }
+  ],
+  "nigeria-food": [
+   {
+    "f": "data/real/nigeria-food/00.webp",
+    "income": 41,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/01.webp",
+    "income": 59,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/02.webp",
+    "income": 72,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/03.webp",
+    "income": 76,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/04.webp",
+    "income": 124,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/05.webp",
+    "income": 277,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/06.webp",
+    "income": 725,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/07.webp",
+    "income": 3750,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/nigeria-food/08.webp",
+    "income": 59,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/nigeria-food/09.webp",
+    "income": 3750,
+    "topic": "table_with_food"
+   },
+   {
+    "f": "data/real/nigeria-food/10.webp",
+    "income": 41,
+    "topic": "cooking"
+   },
+   {
+    "f": "data/real/nigeria-food/11.webp",
+    "income": 3750,
+    "topic": "cooking"
+   }
+  ],
+  "nigeria-person": [
+   {
+    "f": "data/real/nigeria-person/00.webp",
+    "income": 41,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/01.webp",
+    "income": 59,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/02.webp",
+    "income": 72,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/03.webp",
+    "income": 76,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/04.webp",
+    "income": 124,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/05.webp",
+    "income": 124,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/06.webp",
+    "income": 277,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/07.webp",
+    "income": 725,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/08.webp",
+    "income": 725,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/09.webp",
+    "income": 1643,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/10.webp",
+    "income": 3750,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/nigeria-person/11.webp",
+    "income": 3750,
+    "topic": "family"
+   }
+  ],
+  "china-house": [
+   {
+    "f": "data/real/china-house/00.webp",
+    "income": 132,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/01.webp",
+    "income": 416,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/02.webp",
+    "income": 575,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/03.webp",
+    "income": 578,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/04.webp",
+    "income": 738,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/05.webp",
+    "income": 960,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/06.webp",
+    "income": 1278,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/07.webp",
+    "income": 1350,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/08.webp",
+    "income": 2235,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/09.webp",
+    "income": 2765,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/10.webp",
+    "income": 4609,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/china-house/11.webp",
+    "income": 10098,
+    "topic": "home"
+   }
+  ],
+  "china-street": [
+   {
+    "f": "data/real/china-street/00.webp",
+    "income": 132,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/01.webp",
+    "income": 315,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/02.webp",
+    "income": 416,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/03.webp",
+    "income": 575,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/04.webp",
+    "income": 578,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/05.webp",
+    "income": 730,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/06.webp",
+    "income": 781,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/07.webp",
+    "income": 1350,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/08.webp",
+    "income": 2235,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/09.webp",
+    "income": 3704,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/china-street/10.webp",
+    "income": 132,
+    "topic": "street_detail"
+   },
+   {
+    "f": "data/real/china-street/11.webp",
+    "income": 3704,
+    "topic": "street_detail"
+   }
+  ],
+  "china-food": [
+   {
+    "f": "data/real/china-food/00.webp",
+    "income": 315,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/01.webp",
+    "income": 416,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/02.webp",
+    "income": 450,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/03.webp",
+    "income": 494,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/04.webp",
+    "income": 694,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/05.webp",
+    "income": 781,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/06.webp",
+    "income": 1262,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/07.webp",
+    "income": 1278,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/08.webp",
+    "income": 1325,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/09.webp",
+    "income": 1350,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/10.webp",
+    "income": 3704,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/china-food/11.webp",
+    "income": 4734,
+    "topic": "plate_of_food"
+   }
+  ],
+  "china-person": [
+   {
+    "f": "data/real/china-person/00.webp",
+    "income": 132,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/01.webp",
+    "income": 416,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/02.webp",
+    "income": 575,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/03.webp",
+    "income": 738,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/04.webp",
+    "income": 840,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/05.webp",
+    "income": 1278,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/06.webp",
+    "income": 1325,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/07.webp",
+    "income": 1546,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/08.webp",
+    "income": 2765,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/09.webp",
+    "income": 3318,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/10.webp",
+    "income": 4734,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/china-person/11.webp",
+    "income": 10098,
+    "topic": "family"
+   }
+  ],
+  "indonesia-house": [
+   {
+    "f": "data/real/indonesia-house/00.webp",
+    "income": 115,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/01.webp",
+    "income": 152,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/02.webp",
+    "income": 156,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/03.webp",
+    "income": 210,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/04.webp",
+    "income": 234,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/05.webp",
+    "income": 234,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/06.webp",
+    "income": 293,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/07.webp",
+    "income": 308,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/08.webp",
+    "income": 399,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/09.webp",
+    "income": 459,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/10.webp",
+    "income": 1017,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/indonesia-house/11.webp",
+    "income": 2594,
+    "topic": "home"
+   }
+  ],
+  "indonesia-street": [
+   {
+    "f": "data/real/indonesia-street/00.webp",
+    "income": 115,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/01.webp",
+    "income": 152,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/02.webp",
+    "income": 156,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/03.webp",
+    "income": 211,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/04.webp",
+    "income": 234,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/05.webp",
+    "income": 268,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/06.webp",
+    "income": 293,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/07.webp",
+    "income": 308,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/08.webp",
+    "income": 316,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/09.webp",
+    "income": 459,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/10.webp",
+    "income": 565,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/indonesia-street/11.webp",
+    "income": 2594,
+    "topic": "street_view"
+   }
+  ],
+  "indonesia-food": [
+   {
+    "f": "data/real/indonesia-food/00.webp",
+    "income": 131,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/01.webp",
+    "income": 152,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/02.webp",
+    "income": 211,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/03.webp",
+    "income": 234,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/04.webp",
+    "income": 234,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/05.webp",
+    "income": 293,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/06.webp",
+    "income": 308,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/07.webp",
+    "income": 316,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/08.webp",
+    "income": 399,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/09.webp",
+    "income": 459,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/10.webp",
+    "income": 565,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/indonesia-food/11.webp",
+    "income": 2594,
+    "topic": "plate_of_food"
+   }
+  ],
+  "indonesia-person": [
+   {
+    "f": "data/real/indonesia-person/00.webp",
+    "income": 115,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/01.webp",
+    "income": 152,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/02.webp",
+    "income": 156,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/03.webp",
+    "income": 211,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/04.webp",
+    "income": 234,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/05.webp",
+    "income": 234,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/06.webp",
+    "income": 268,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/07.webp",
+    "income": 293,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/08.webp",
+    "income": 316,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/09.webp",
+    "income": 459,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/10.webp",
+    "income": 565,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/indonesia-person/11.webp",
+    "income": 2594,
+    "topic": "family"
+   }
+  ],
+  "usa-house": [
+   {
+    "f": "data/real/usa-house/00.webp",
+    "income": 604,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/01.webp",
+    "income": 855,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/02.webp",
+    "income": 960,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/03.webp",
+    "income": 1269,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/04.webp",
+    "income": 1796,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/05.webp",
+    "income": 2001,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/06.webp",
+    "income": 2055,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/07.webp",
+    "income": 3450,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/08.webp",
+    "income": 3450,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/09.webp",
+    "income": 4446,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/10.webp",
+    "income": 4559,
+    "topic": "home"
+   },
+   {
+    "f": "data/real/usa-house/11.webp",
+    "income": 5125,
+    "topic": "home"
+   }
+  ],
+  "usa-street": [
+   {
+    "f": "data/real/usa-street/00.webp",
+    "income": 800,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/01.webp",
+    "income": 855,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/02.webp",
+    "income": 960,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/03.webp",
+    "income": 996,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/04.webp",
+    "income": 1269,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/05.webp",
+    "income": 1796,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/06.webp",
+    "income": 2001,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/07.webp",
+    "income": 2055,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/08.webp",
+    "income": 3450,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/09.webp",
+    "income": 3478,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/10.webp",
+    "income": 4650,
+    "topic": "street_view"
+   },
+   {
+    "f": "data/real/usa-street/11.webp",
+    "income": 5125,
+    "topic": "street_view"
+   }
+  ],
+  "usa-food": [
+   {
+    "f": "data/real/usa-food/00.webp",
+    "income": 604,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/01.webp",
+    "income": 800,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/02.webp",
+    "income": 898,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/03.webp",
+    "income": 960,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/04.webp",
+    "income": 1732,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/05.webp",
+    "income": 1796,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/06.webp",
+    "income": 2041,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/07.webp",
+    "income": 2055,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/08.webp",
+    "income": 2347,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/09.webp",
+    "income": 3450,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/10.webp",
+    "income": 4650,
+    "topic": "plate_of_food"
+   },
+   {
+    "f": "data/real/usa-food/11.webp",
+    "income": 5125,
+    "topic": "plate_of_food"
+   }
+  ],
+  "usa-person": [
+   {
+    "f": "data/real/usa-person/00.webp",
+    "income": 604,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/01.webp",
+    "income": 800,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/02.webp",
+    "income": 898,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/03.webp",
+    "income": 960,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/04.webp",
+    "income": 1269,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/05.webp",
+    "income": 1732,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/06.webp",
+    "income": 2001,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/07.webp",
+    "income": 2055,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/08.webp",
+    "income": 3450,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/09.webp",
+    "income": 3478,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/10.webp",
+    "income": 4650,
+    "topic": "family"
+   },
+   {
+    "f": "data/real/usa-person/11.webp",
+    "income": 5125,
+    "topic": "family"
    }
   ]
  }
