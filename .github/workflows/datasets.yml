@@ -1,0 +1,42 @@
+name: Fetch datasets
+
+on:
+  workflow_dispatch:
+    inputs:
+      ddb_n:
+        description: "DiffusionDB images per country"
+        default: "24"
+      ds_n:
+        description: "Dollar Street photos per country and subject"
+        default: "12"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas pyarrow fsspec aiohttp requests remotezip huggingface_hub Pillow
+      - name: DiffusionDB
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/fetch_diffusiondb.py --n ${{ github.event.inputs.ddb_n }}
+      - name: Dollar Street
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/fetch_dollarstreet.py --n ${{ github.event.inputs.ds_n }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Add DiffusionDB and Dollar Street data" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
