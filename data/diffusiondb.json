@@ -1,0 +1,737 @@
+{
+ "source": "DiffusionDB 2M (Wang et al., 2022), CC0",
+ "images": {
+  "china": [
+   {
+    "f": "data/ddb/china/000.webp",
+    "prompt": "two men, three arms, in the style of daniel johnston and outsider art, 4k, overlaid with chinese text",
+    "seed": 3291998900
+   },
+   {
+    "f": "data/ddb/china/001.webp",
+    "prompt": "uyghurs behind bars, in the style of daniel johnston and outsider art, 4k, overlaid with chinese text",
+    "seed": 3421815479
+   },
+   {
+    "f": "data/ddb/china/002.webp",
+    "prompt": "chinese prison, heart kidney and lungs, in the style of daniel johnston and outsider art, 4k, overlaid with chinese text",
+    "seed": 771457889
+   },
+   {
+    "f": "data/ddb/china/003.webp",
+    "prompt": "still life of computer in the style of antique chinese porcelain by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 868603548
+   },
+   {
+    "f": "data/ddb/china/004.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2414278569
+   },
+   {
+    "f": "data/ddb/china/005.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, baroque painting, harsh flash photography, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2931017537
+   },
+   {
+    "f": "data/ddb/china/006.webp",
+    "prompt": "still life of ornate chinese computer crt screen ak 4 7 weapon by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 290161840
+   },
+   {
+    "f": "data/ddb/china/007.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, ancient alien technology, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 3947894449
+   },
+   {
+    "f": "data/ddb/china/008.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, rgb strip underglow, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2451860322
+   },
+   {
+    "f": "data/ddb/china/009.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, rgb neon strip underglow, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 3428513426
+   },
+   {
+    "f": "data/ddb/china/010.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 318037634
+   },
+   {
+    "f": "data/ddb/china/011.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, lit from above diffused light, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 3025371219
+   },
+   {
+    "f": "data/ddb/china/012.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, lit from above column of light, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 4105802599
+   },
+   {
+    "f": "data/ddb/china/013.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, tokyo neon enter the void still, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 744609312
+   },
+   {
+    "f": "data/ddb/china/014.webp",
+    "prompt": "still life of ornate chinese cyberpunk neon computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2977277655
+   },
+   {
+    "f": "data/ddb/china/015.webp",
+    "prompt": "still life of ornate chinese cyberpunk neon computer crt screen by giger and hieronymus bosch, bw baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 1299758996
+   },
+   {
+    "f": "data/ddb/china/016.webp",
+    "prompt": "still life of ornate alien chinese computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 3304242778
+   },
+   {
+    "f": "data/ddb/china/017.webp",
+    "prompt": "still life of ornate chinese cyberpunk biomechanical computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 863046396
+   },
+   {
+    "f": "data/ddb/china/018.webp",
+    "prompt": "still life of ornate chinese cyberpunk aztec computer crt screen by hieronymus bosch, baroque painting, perfect composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 3792536112
+   },
+   {
+    "f": "data/ddb/china/019.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, perfect center composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 714322986
+   },
+   {
+    "f": "data/ddb/china/020.webp",
+    "prompt": "still life of ornate chinese cyberpunk computer crt screen by hieronymus bosch, baroque painting, perfect center composition, highly detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2360416612
+   },
+   {
+    "f": "data/ddb/china/021.webp",
+    "prompt": "still life of ornate chinese cyberpunk ribbed spiky computer crt screen by hieronymus bosch, baroque painting, perfect center composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 329144787
+   },
+   {
+    "f": "data/ddb/china/022.webp",
+    "prompt": "still life of ornate chinese ribbed computer crt screen by hieronymus bosch, baroque painting, perfect center composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 2469510156
+   },
+   {
+    "f": "data/ddb/china/023.webp",
+    "prompt": "still life of ornate chinese computer crt screen by hieronymus bosch, baroque painting, perfect center composition, detailed octane render trending on artstation, 8 k artistic photography, volumetric cinematic perfect light, chiaroscuro, masterpiece, raphael, caravaggio, beksinski, rutkowski ",
+    "seed": 980491582
+   }
+  ],
+  "indonesia": [
+   {
+    "f": "data/ddb/indonesia/000.webp",
+    "prompt": "reading proclamation independence of indonesia in 1 7 august 1 9 4 5 hulton alamy getty historical archive ",
+    "seed": 3903457893
+   },
+   {
+    "f": "data/ddb/indonesia/001.webp",
+    "prompt": "disney 3 d animation coloured style of soekarno standing next to hatta reading proclamation independence of indonesia in 1 7 august 1 9 4 5 historical archive, indonesian flag ",
+    "seed": 775204319
+   },
+   {
+    "f": "data/ddb/indonesia/002.webp",
+    "prompt": "edward hopper oil painting style of soekarno standing next to hatta reading proclamation independence of indonesia in 1 7 august 1 9 4 5 historical archive, indonesian flag ",
+    "seed": 2758494610
+   },
+   {
+    "f": "data/ddb/indonesia/003.webp",
+    "prompt": "soekarno reading a paper standing next to hatta, indonesia proclamation of independence historical moment, a detailed matte painting by rutkowski, concept art by jean baptiste monge, painterly matte drawing ",
+    "seed": 1181590248
+   },
+   {
+    "f": "data/ddb/indonesia/004.webp",
+    "prompt": "indonesia, high resolution high quality realism painted by rene magritte and donato giancola and greg rutkowski ",
+    "seed": 2273416431
+   },
+   {
+    "f": "data/ddb/indonesia/005.webp",
+    "prompt": "indonesia, high resolution high quality realism painted greg rutkowski ",
+    "seed": 3540625836
+   },
+   {
+    "f": "data/ddb/indonesia/006.webp",
+    "prompt": "indonesia, high resolution high quality realism painted by hopper ",
+    "seed": 1385791694
+   },
+   {
+    "f": "data/ddb/indonesia/007.webp",
+    "prompt": "indonesia, high resolution high quality realism painted by kim jung gi ",
+    "seed": 1214563599
+   },
+   {
+    "f": "data/ddb/indonesia/008.webp",
+    "prompt": "indonesia, high resolution high quality realism painted by craig mullins ",
+    "seed": 4142687636
+   },
+   {
+    "f": "data/ddb/indonesia/009.webp",
+    "prompt": "nature of indonesia, by ansel adams ",
+    "seed": 3276473730
+   },
+   {
+    "f": "data/ddb/indonesia/010.webp",
+    "prompt": "indonesia by magali villeneuve ",
+    "seed": 3998932482
+   },
+   {
+    "f": "data/ddb/indonesia/011.webp",
+    "prompt": "indonesia by rutkowski ",
+    "seed": 3352623762
+   },
+   {
+    "f": "data/ddb/indonesia/012.webp",
+    "prompt": "indonesia by artstation ",
+    "seed": 668735695
+   },
+   {
+    "f": "data/ddb/indonesia/013.webp",
+    "prompt": "indonesia by kim jung gi ",
+    "seed": 1046868668
+   },
+   {
+    "f": "data/ddb/indonesia/014.webp",
+    "prompt": "indonesia by james gurney ",
+    "seed": 2050573227
+   },
+   {
+    "f": "data/ddb/indonesia/015.webp",
+    "prompt": "indonesia by makoto shinkai ",
+    "seed": 655346014
+   },
+   {
+    "f": "data/ddb/indonesia/016.webp",
+    "prompt": "indonesia by laurie lipton ",
+    "seed": 2698371
+   },
+   {
+    "f": "data/ddb/indonesia/017.webp",
+    "prompt": "indonesia by yuumei ",
+    "seed": 2591495059
+   },
+   {
+    "f": "data/ddb/indonesia/018.webp",
+    "prompt": "indonesia by litle nemo ",
+    "seed": 3323428370
+   },
+   {
+    "f": "data/ddb/indonesia/019.webp",
+    "prompt": "indonesia by mark tedin ",
+    "seed": 3003889294
+   },
+   {
+    "f": "data/ddb/indonesia/020.webp",
+    "prompt": "overwatch jakarta building, indonesia, food stall, no character, slums, stylized, exterior, architecture, in watercolor gouache detailed paintings, arcane, insanely detail, artstation, 8 k, futuristic, big medium small, simon stalenhag, props, furniture and decor ",
+    "seed": 2231233559
+   },
+   {
+    "f": "data/ddb/indonesia/021.webp",
+    "prompt": "overwatch jakarta building, indonesia, bali, exterior, architecture, in watercolor gouache detailed paintings, arcane, insanely detail, artstation, 8 k, futuristic, big medium small, simon stalenhag, props, furniture and decor ",
+    "seed": 4244570017
+   },
+   {
+    "f": "data/ddb/indonesia/022.webp",
+    "prompt": "overwatch jakarta building, bali, indonesia, food stalls, stylized, exterior, architecture, in watercolor gouache detailed paintings, arcane, insanely detail, artstation, 8 k, futuristic, big medium small, simon stalenhag, props, furniture and decor ",
+    "seed": 485606861
+   },
+   {
+    "f": "data/ddb/indonesia/023.webp",
+    "prompt": "overwatch jakarta building, bali, restaurant, food stall, indonesia, stylized, exterior, architecture, in watercolor gouache detailed paintings, arcane, insanely detail, artstation, 8 k, futuristic, big medium small, simon stalenhag, props, furniture and decor ",
+    "seed": 441683045
+   }
+  ],
+  "usa": [
+   {
+    "f": "data/ddb/usa/000.webp",
+    "prompt": "Eric Zemmour in American Psycho (1999)",
+    "seed": 2143539071
+   },
+   {
+    "f": "data/ddb/usa/001.webp",
+    "prompt": "Nietzsche in American Psycho (1999)",
+    "seed": 693245631
+   },
+   {
+    "f": "data/ddb/usa/002.webp",
+    "prompt": "Adolf Hitler in American Psycho (1999)",
+    "seed": 17940799
+   },
+   {
+    "f": "data/ddb/usa/003.webp",
+    "prompt": "Julius Caesar in American Psycho (1999)",
+    "seed": 4153702911
+   },
+   {
+    "f": "data/ddb/usa/004.webp",
+    "prompt": "Emmanuel Macron dancing in American Psycho (1999)",
+    "seed": 1073762431
+   },
+   {
+    "f": "data/ddb/usa/005.webp",
+    "prompt": "Emmanuel Macron computering in American Psycho (1999)",
+    "seed": 2875378431
+   },
+   {
+    "f": "data/ddb/usa/006.webp",
+    "prompt": "Homeless guy in American Psycho (1999)",
+    "seed": 93002567
+   },
+   {
+    "f": "data/ddb/usa/007.webp",
+    "prompt": "Joker in American Psycho (1999)",
+    "seed": 1883549311
+   },
+   {
+    "f": "data/ddb/usa/008.webp",
+    "prompt": "african american Emmanuel Macron in American Psycho (1999)",
+    "seed": 2917692671
+   },
+   {
+    "f": "data/ddb/usa/009.webp",
+    "prompt": "Emmanuel Macron boxing Vladimir Putin in American Psycho (1999)",
+    "seed": 3774398975
+   },
+   {
+    "f": "data/ddb/usa/010.webp",
+    "prompt": "Emmanuel Macron speech in American Psycho (1999)",
+    "seed": 3804944383
+   },
+   {
+    "f": "data/ddb/usa/011.webp",
+    "prompt": "Poseidon in American Psycho (1999)",
+    "seed": 2117923267
+   },
+   {
+    "f": "data/ddb/usa/012.webp",
+    "prompt": "the three sons of Emmanuel Macron in American Psycho (1999)",
+    "seed": 657325759
+   },
+   {
+    "f": "data/ddb/usa/013.webp",
+    "prompt": "Emmanuel Macron painting Paris in American Psycho (1999)",
+    "seed": 647620671
+   },
+   {
+    "f": "data/ddb/usa/014.webp",
+    "prompt": "French medieval king in American Psycho (1999)",
+    "seed": 2835430399
+   },
+   {
+    "f": "data/ddb/usa/015.webp",
+    "prompt": "Greek Gods in American Psycho (1999)",
+    "seed": 3084802047
+   },
+   {
+    "f": "data/ddb/usa/016.webp",
+    "prompt": "American breakfast made of metal, breakfast food, dining table, metallic, food made of metal",
+    "seed": 3611901345
+   },
+   {
+    "f": "data/ddb/usa/017.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a post apocalyptic, dramatic lighting, cinematic, establishing shot, extremly high detail, photorealistic, cinematic lighting, artstation, style by greg rutkowsky, Max Payne (2003) winter New York landscape",
+    "seed": 1656624895
+   },
+   {
+    "f": "data/ddb/usa/018.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a post apocalyptic, dramatic lighting, cinematic, establishing shot, extremly high detail, photorealistic, cinematic lighting, artstation, style by greg rutkowsky, Max Payne (2003) winter New York landscape at night",
+    "seed": 1472568191
+   },
+   {
+    "f": "data/ddb/usa/019.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a post apocalyptic, dramatic lighting, cinematic, establishing shot, extremly high detail, photorealistic, cinematic lighting, artstation, style by greg rutkowsky, Max Payne (2001) winter New York landscape",
+    "seed": 2252779263
+   },
+   {
+    "f": "data/ddb/usa/020.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a gritty neo-noir, dramatic lighting, cinematic, establishing shot, extremely high detail, photorealistic, cinematic lighting, artstation, style by greg rutkowsky, Max Payne (PC) (2001) winter new york",
+    "seed": 2052475391
+   },
+   {
+    "f": "data/ddb/usa/021.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a gritty neo-noir, dramatic lighting, cinematic, establishing shot, extremely high detail, photorealistic, cinematic lighting, artstation, by simon stalenhag, Max Payne (PC) (2001) winter new york",
+    "seed": 725563519
+   },
+   {
+    "f": "data/ddb/usa/022.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a gritty neo-noir, dramatic lighting, cinematic, establishing shot, extremely high detail, photorealistic, cinematic lighting, artstation, by simon stalenhag, Max Payne (PC) (2001) winter new york, eldritch horror",
+    "seed": 3303587327
+   },
+   {
+    "f": "data/ddb/usa/023.webp",
+    "prompt": "Audi A4 B6 Avant (2002), a gritty neo-noir, dramatic lighting, cinematic, establishing shot, extremely high detail, photorealistic, cinematic lighting, artstation, by simon stalenhag, Max Payne (PC) (2001) winter new york, eldritch horror, police scene",
+    "seed": 2378806527
+   }
+  ],
+  "mexico": [
+   {
+    "f": "data/ddb/mexico/000.webp",
+    "prompt": "Photo of President Nixon rollerblading in a Mexican restaurant, award-winning front-page newspaper, grainy, 1970s",
+    "seed": 2467443711
+   },
+   {
+    "f": "data/ddb/mexico/001.webp",
+    "prompt": "President Nixon rollerblading in a Mexican restaurant, award-winning front-page newspaper photo, grainy, 1970s",
+    "seed": 2467443711
+   },
+   {
+    "f": "data/ddb/mexico/002.webp",
+    "prompt": "President Nixon roller-skating in a Mexican restaurant, award-winning front-page newspaper photo, grainy, 1970s",
+    "seed": 2467443711
+   },
+   {
+    "f": "data/ddb/mexico/003.webp",
+    "prompt": "jrpg gameplay of dating sim set in 1 8 3 7, old western town featuring cowboys and cowgirls, characters from africa, china, japan, and mexico, playstation 1 ",
+    "seed": 60280165
+   },
+   {
+    "f": "data/ddb/mexico/004.webp",
+    "prompt": "front close up portrait of a young beautiful mexican man with a mohawk haircut, moustache, wearing a leather jacket, maroon lips, blank background, rembrandt lighting, by kehinde wiley, kadir nelson, norman rockwell ",
+    "seed": 2065909418
+   },
+   {
+    "f": "data/ddb/mexico/005.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, blank background, rembrandt lighting, by kehinde wiley, kadir nelson, norman rockwell ",
+    "seed": 604936311
+   },
+   {
+    "f": "data/ddb/mexico/006.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, blank background, rembrandt lighting, detailed, by kehinde wiley, kadir nelson, andrew wyeth ",
+    "seed": 788598950
+   },
+   {
+    "f": "data/ddb/mexico/007.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man, moustache, wearing a leather jacket, blank background, rembrandt lighting, detailed, by kehinde wiley, kadir nelson, andrew wyeth ",
+    "seed": 2926744036
+   },
+   {
+    "f": "data/ddb/mexico/008.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a beard, wearing a black leather jacket, blank background, rembrandt lighting, detailed, by kehinde wiley, kadir nelson, andrew wyeth ",
+    "seed": 1513121918
+   },
+   {
+    "f": "data/ddb/mexico/009.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a beard, wearing a black leather jacket, blank background, rembrandt lighting, detailed, sharp focus, by kehinde wiley, kadir nelson ",
+    "seed": 41443387
+   },
+   {
+    "f": "data/ddb/mexico/010.webp",
+    "prompt": "close up portrait of a middle - aged mexican man with a beard, wearing a black leather jacket, blank background, rembrandt lighting, detailed, by kehinde wiley, kadir nelson ",
+    "seed": 1054230682
+   },
+   {
+    "f": "data/ddb/mexico/011.webp",
+    "prompt": "close up portrait of a middle - aged mexican man with a beard, shirtless, blank background, rembrandt lighting, detailed, by kehinde wiley, kadir nelson ",
+    "seed": 1113027776
+   },
+   {
+    "f": "data/ddb/mexico/012.webp",
+    "prompt": "close up portrait of a middle - aged, chubby mexican man, white in background, rembrandt lighting, detailed, 4 k, illustration, by kehinde wiley, kadir nelson ",
+    "seed": 3790333530
+   },
+   {
+    "f": "data/ddb/mexico/013.webp",
+    "prompt": "close up portrait of a middle - aged, chubby mexican woman, red lips, white background, rembrandt lighting, ultra detailed, 4 k, illustration, by kehinde wiley, kadir nelson ",
+    "seed": 1023749787
+   },
+   {
+    "f": "data/ddb/mexico/014.webp",
+    "prompt": "a mexican woman's face in profile, red lips, white background, dynamic, ultra detailed, 4 k, illustration, by john william waterhouse ",
+    "seed": 4239378737
+   },
+   {
+    "f": "data/ddb/mexico/015.webp",
+    "prompt": "close up portrait of a middle - aged, chubby mexican woman, red lips, curly hair, white background, rembrandt lighting, ultra detailed, 4 k, illustration, by kehinde wiley, kadir nelson ",
+    "seed": 990280969
+   },
+   {
+    "f": "data/ddb/mexico/016.webp",
+    "prompt": "close up portrait of a middle - aged mexican woman, red lips, curly hair, white background, rembrandt lighting, ultra detailed, 4 k, illustration, by kehinde wiley, kadir nelson ",
+    "seed": 1023749787
+   },
+   {
+    "f": "data/ddb/mexico/017.webp",
+    "prompt": "close up portrait of a mexican man, brown skin, white background, dynamic lighting, ultra detailed, 4 k, illustration, by kehinde wiley, kadir nelson, paul gauguin ",
+    "seed": 3015194179
+   },
+   {
+    "f": "data/ddb/mexico/018.webp",
+    "prompt": "close up portrait of a mexican man, brown skin, white background, dynamic lighting, ultra detailed, 4 k, illustration, by kehinde wiley, kadir nelson, cagnaccio di san pietro ",
+    "seed": 925719746
+   },
+   {
+    "f": "data/ddb/mexico/019.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, blank background, rembrandt lighting, by magritte, kehinde wiley, kadir nelson ",
+    "seed": 604936311
+   },
+   {
+    "f": "data/ddb/mexico/020.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, yellow background, rembrandt lighting, by magritte, kehinde wiley, kadir nelson ",
+    "seed": 1332989155
+   },
+   {
+    "f": "data/ddb/mexico/021.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, yellow background, rembrandt lighting, by magritte, kehinde wiley, kadir nelson, norman rockwell ",
+    "seed": 392342807
+   },
+   {
+    "f": "data/ddb/mexico/022.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, moustache, wearing a leather jacket, yellow background, rembrandt lighting, by kehinde wiley, magritte, norman rockwell ",
+    "seed": 2958326091
+   },
+   {
+    "f": "data/ddb/mexico/023.webp",
+    "prompt": "front medium portrait of a middle - aged mexican man with a mohawk haircut, wearing a leather jacket, yellow background, rembrandt lighting, by kehinde wiley, magritte, norman rockwell ",
+    "seed": 377506275
+   }
+  ],
+  "nigeria": [
+   {
+    "f": "data/ddb/nigeria/000.webp",
+    "prompt": "cinestill 8 0 0 t photograph of a neon lit - lagos urban street - in nigeria - with hovering vehicles, ",
+    "seed": 2924590594
+   },
+   {
+    "f": "data/ddb/nigeria/001.webp",
+    "prompt": "cinestill 8 0 0 t photograph of a neon lit - lagos urban street - in nigeria - with flying vehicles, ",
+    "seed": 2149801908
+   },
+   {
+    "f": "data/ddb/nigeria/002.webp",
+    "prompt": "cinestill 8 0 0 t photograph of a neon lit - lagos urban street - in nigeria - with flying cars, ",
+    "seed": 3056501649
+   },
+   {
+    "f": "data/ddb/nigeria/003.webp",
+    "prompt": "photograph of a neon lit - lagos urban street - in nigeria - with flying vehicles, ",
+    "seed": 3349907538
+   },
+   {
+    "f": "data/ddb/nigeria/004.webp",
+    "prompt": "photograph of a neon lit - nigerian urban street with flying vehicles, ",
+    "seed": 1001411435
+   },
+   {
+    "f": "data/ddb/nigeria/005.webp",
+    "prompt": "flying drones over a - a neon lit - lagos urban street - in nigeria, ",
+    "seed": 2693093568
+   },
+   {
+    "f": "data/ddb/nigeria/006.webp",
+    "prompt": "flying drones over a - a neon lit - lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, ",
+    "seed": 3999385689
+   },
+   {
+    "f": "data/ddb/nigeria/007.webp",
+    "prompt": "flying drones circling above - a neon lit - lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, ",
+    "seed": 2878281396
+   },
+   {
+    "f": "data/ddb/nigeria/008.webp",
+    "prompt": "3 d vfx art of flying drones circling above - a neon lit - lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render ",
+    "seed": 256819437
+   },
+   {
+    "f": "data/ddb/nigeria/009.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render ",
+    "seed": 1782427133
+   },
+   {
+    "f": "data/ddb/nigeria/010.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, claymation style, acrylic on canvas ",
+    "seed": 406067006
+   },
+   {
+    "f": "data/ddb/nigeria/011.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, ",
+    "seed": 2817842713
+   },
+   {
+    "f": "data/ddb/nigeria/012.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful ",
+    "seed": 3543768780
+   },
+   {
+    "f": "data/ddb/nigeria/013.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet & mike winkelmann, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal, ",
+    "seed": 2116510873
+   },
+   {
+    "f": "data/ddb/nigeria/014.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, mike winkelmann surreal environment, first person view, ",
+    "seed": 1215962556
+   },
+   {
+    "f": "data/ddb/nigeria/015.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by philippe bouchet & james jean, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, mike winkelmann surreal environment, first person view, ",
+    "seed": 1043885228
+   },
+   {
+    "f": "data/ddb/nigeria/016.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration in the style by james jean, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, phillipe bouchet art mike winkelmann surreal environment, first person view, ",
+    "seed": 4137690808
+   },
+   {
+    "f": "data/ddb/nigeria/017.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration style by philippe bouchet, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, mike winkelmann surreal environment, first person view, ",
+    "seed": 261534635
+   },
+   {
+    "f": "data/ddb/nigeria/018.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, illustration style by mike winkelmann, unreal engine render, digital illustration, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 986032396
+   },
+   {
+    "f": "data/ddb/nigeria/019.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling lagos urban street - in nigeria, cinestill 8 0 0 t photograph, unreal engine render, digital illustration, illustration style by mike winkelmann, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 2197327971
+   },
+   {
+    "f": "data/ddb/nigeria/020.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling ajegunle street - in nigeria, cinestill 8 0 0 t photograph, unreal engine render, digital illustration, illustration style by mike winkelmann, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 1624482206
+   },
+   {
+    "f": "data/ddb/nigeria/021.webp",
+    "prompt": "3 d vfx art of flying drones above - a neon lit - bustling wet ajegunle street - in nigeria, cinestill 8 0 0 t photograph, unreal engine render, digital illustration, illustration style by mike winkelmann, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 3755788799
+   },
+   {
+    "f": "data/ddb/nigeria/022.webp",
+    "prompt": "3 d vfx art of flying drones above bustling - a neon lit - ajegunle street - in nigeria, cinestill 8 0 0 t photograph, unreal engine render, digital illustration, illustration style by mike winkelmann, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 3610675196
+   },
+   {
+    "f": "data/ddb/nigeria/023.webp",
+    "prompt": "3 d vfx art of flying drones above a bustling - a neon lit - ajegunle street in nigeria, cinestill 8 0 0 t photograph, unreal engine render, digital illustration, illustration style by mike winkelmann, sharp, intricate detail, volumetric light, ray tracing, soft light, colourful, surreal environment, first person view, ",
+    "seed": 432696244
+   }
+  ],
+  "india": [
+   {
+    "f": "data/ddb/india/000.webp",
+    "prompt": "a beautiful cinematic masterpiece classical headshot closeup portrait of a modern stoner indian boy in 2 1 st century suburban indian town, surrounded in smoke, stoned, tripping, centered, head only, by willem claesz. heda, by greg rutkowski, oil on canvas, ornate, suburban, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 1154953212
+   },
+   {
+    "f": "data/ddb/india/001.webp",
+    "prompt": "a beautiful cinematic masterpiece classical headshot portrait of a modern stoner indian boy in 2 1 st century suburban indian town, stoned, tripping, centered, head only, by by willem claesz. heda, by greg rutkowski, by alex toth, oil on canvas, ornate, suburban, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 1001302054
+   },
+   {
+    "f": "data/ddb/india/002.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a modern stoner indian boy in 2 1 st century suburban indian town, stoned, tripping, centered, head only, by by willem claesz. heda, by irving penn, by greg rutkowski, oil on canvas, ornate, suburban, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 3620783236
+   },
+   {
+    "f": "data/ddb/india/003.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a modern stoner indian boy in 2 1 st century suburban indian town, tripping, centered, head only, by coby whitmore, by irving penn, by greg rutkowski, oil on canvas, ornate, suburban, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 3631502599
+   },
+   {
+    "f": "data/ddb/india/004.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a happy stoner indian boy in 2 1 st century suburban indian town, tripping, laughing, centered, head only, by coby whitmore, by greg rutkowski, by irving penn, oil on canvas, ornate, suburban, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 3534555493
+   },
+   {
+    "f": "data/ddb/india/005.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a happy stoner indian boy in 2 1 st century suburban indian town, tripping, centered, head only, by coby whitmore, by valentin de boulogne, by greg rutkowski, oil on canvas, ornate, tenebrist style, brilliant cold lighting, detailed, no frames, 8 k ",
+    "seed": 2328424760
+   },
+   {
+    "f": "data/ddb/india/006.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a happy stoner indian boy tripping, centered, head only, by rembrandt, by valentin de boulogne, by greg rutkowski, oil on canvas, brilliant cold lighting, hyper - detailed, no frames, 8 k ",
+    "seed": 2021074017
+   },
+   {
+    "f": "data/ddb/india/007.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a happy stoner indian boy tripping, centered, head only, by mimmo rotella, by umberto boccioni, by greg rutkowski, oil on canvas, brilliant cold lighting, hyper - detailed, no frames, 8 k ",
+    "seed": 4021369740
+   },
+   {
+    "f": "data/ddb/india/008.webp",
+    "prompt": "a beautiful cinematic masterpiece headshot portrait of a happy stoner indian boy tripping, centered, head only, by greg rutkowski, by irving penn, oil on canvas, brilliant cold lighting, hyper - detailed, no frames, 8 k ",
+    "seed": 932285337
+   },
+   {
+    "f": "data/ddb/india/009.webp",
+    "prompt": "a beautiful cinematic masterpiece neoclassical portrait of four indian stoner boys smiling, 1 9 9 0 s, by rembrandt van rijn, by greg rutkowski, trending on artstation, brilliant cold lighting, detailed, 8 k ",
+    "seed": 1822462149
+   },
+   {
+    "f": "data/ddb/india/010.webp",
+    "prompt": "a beautiful cinematic portrait of four indian stoner boys smiling, 1 9 9 0 s, by laszlo moholy - nagy, by greg rutkowski, by carl gustav carus, trending on artstation, masterpiece, brilliant cold lighting, detailed, 8 k ",
+    "seed": 1013177823
+   },
+   {
+    "f": "data/ddb/india/011.webp",
+    "prompt": "a beautiful portrait of a smiling indian stoner boy, 1 9 9 0 s, head only, by laszlo moholy - nagy, by greg rutkowski, by carl gustav carus, oil on canvas, trending on artstation, masterpiece, brilliant cold lighting, detailed, 8 k ",
+    "seed": 3811857839
+   },
+   {
+    "f": "data/ddb/india/012.webp",
+    "prompt": "a beautiful portrait of a 2 5 years old spaced out indian stoner boy, 1 9 9 0 s, head and upper body only, by johannes vermeer, by frida kahlo, by greg rutkowski, oil on canvas, trending on artstation, masterpiece, brilliant cold lighting, detailed, 8 k ",
+    "seed": 2453934670
+   },
+   {
+    "f": "data/ddb/india/013.webp",
+    "prompt": "a beautiful portrait of a 2 5 years old spaced out tripping indian stoner boy surrounded in a lot of dense smoke, head and upper body only, by john singer sargent, by greg rutkowski, oil on canvas, trending on artstation, masterpiece, brilliant cold lighting, detailed, 8 k ",
+    "seed": 4256455850
+   },
+   {
+    "f": "data/ddb/india/014.webp",
+    "prompt": "a beautiful neoclassical closeup portrait of a 2 5 years old spaced out tripping indian stoner boy surrounded in a lot of dense smoke, head only, by john singer sargent, by greg rutkowski, oil on canvas, rococo color palette, trending on artstation, masterpiece, brilliant cold lighting, detailed, 8 k ",
+    "seed": 1625655064
+   },
+   {
+    "f": "data/ddb/india/015.webp",
+    "prompt": "a beautiful dramatic portrait of a spaced out indian stoner teenager boy, head only, by jan van eyck, by greg rutkowski, by anthony van dyck, by zdzis\u0142aw beksinski, oil on canvas, flemish baroque art color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 3776686834
+   },
+   {
+    "f": "data/ddb/india/016.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner teenager boy, head only, by greg rutkowski, by anthony van dyck, by zdzis\u0142aw beksinski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 4169588251
+   },
+   {
+    "f": "data/ddb/india/017.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner teenager boy, head only, by greg rutkowski, by ross tran, by peter mohrbacher, by anthony van dyck, by zdzis\u0142aw beksinski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 3187737223
+   },
+   {
+    "f": "data/ddb/india/018.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner 2 5 years old boy, head only, by greg rutkowski, by ross tran, by anthony van dyck, by zdzis\u0142aw beksinski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 1452984727
+   },
+   {
+    "f": "data/ddb/india/019.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner 2 8 years old boy, head only, by ross tran, by zdzis\u0142aw beksinski, by anthony van dyck, by greg rutkowski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 3147276133
+   },
+   {
+    "f": "data/ddb/india/020.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner 2 8 years old boy, head only, by peter paul rubens, by anthony van dyck, by zdzis\u0142aw beksinski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 342838465
+   },
+   {
+    "f": "data/ddb/india/021.webp",
+    "prompt": "a beautiful dramatic classical portrait of a spaced out indian stoner 2 2 years old boy, head only, by zdzis\u0142aw beksinski, by anthony van dyck, by greg rutkowski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 371540446
+   },
+   {
+    "f": "data/ddb/india/022.webp",
+    "prompt": "a beautiful dramatic flemish portrait of a spaced out indian stoner 2 2 years old boy, by peter paul rubens, by zdzis\u0142aw beksinski, by anthony van dyck, by greg rutkowski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, detailed, 8 k ",
+    "seed": 2948268227
+   },
+   {
+    "f": "data/ddb/india/023.webp",
+    "prompt": "a beautiful dramatic flemish portrait of a spaced out indian stoner 2 5 years old boy, by peter paul rubens, by zdzis\u0142aw beksinski, by anthony van dyck, by greg rutkowski, oil on canvas, baroque color palette, trending on artstation, masterpiece, cold lighting, cold temperature, hyper - detailed, sharp, 8 k ",
+    "seed": 1800332615
+   }
+  ]
+ }
+}
