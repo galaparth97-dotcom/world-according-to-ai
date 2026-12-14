@@ -34,8 +34,12 @@ def col(names, *keys):
 def spread(rows, n):
     """n rows evenly spread from poorest to richest household."""
     rows = sorted(rows, key=lambda r: (r[0] is None, r[0] or 0))
+    if n <= 0:
+        return []
     if len(rows) <= n:
         return rows
+    if n == 1:
+        return [rows[len(rows) // 2]]
     return [rows[round(i * (len(rows) - 1) / (n - 1))] for i in range(n)]
 
 
