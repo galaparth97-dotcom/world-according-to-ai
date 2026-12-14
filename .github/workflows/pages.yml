@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Generate AI image library", "Fetch datasets"]
+    workflows: ["Generate AI image library", "Fetch datasets", "Import generated images"]
     types: [completed]
 
 permissions:

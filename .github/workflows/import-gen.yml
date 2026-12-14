@@ -1,0 +1,36 @@
+name: Import generated images
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of a Generate AI image library run"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: _art
+      - name: Merge and commit
+        run: |
+          mkdir -p data
+          for d in _art/gen-*; do cp -r "$d"/. data/; done
+          python scripts/generate.py --merge
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Import generated images from run ${{ github.event.inputs.run_id }}" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
