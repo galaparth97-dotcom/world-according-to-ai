@@ -9,6 +9,9 @@ on:
       ds_n:
         description: "Dollar Street photos per country and subject"
         default: "12"
+      only:
+        description: "all, diffusiondb or dollarstreet"
+        default: "all"
 
 permissions:
   contents: write
@@ -24,11 +27,13 @@ jobs:
           python-version: "3.11"
       - run: pip install pandas pyarrow fsspec aiohttp requests remotezip huggingface_hub Pillow
       - name: DiffusionDB
+        if: github.event.inputs.only != 'dollarstreet'
         continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: python scripts/fetch_diffusiondb.py --n ${{ github.event.inputs.ddb_n }}
       - name: Dollar Street
+        if: github.event.inputs.only != 'diffusiondb'
         continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
