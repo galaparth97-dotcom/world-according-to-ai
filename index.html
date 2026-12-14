@@ -152,7 +152,9 @@ section{position:relative}
 .fact .n{font:300 40px/1 "Inter Tight",sans-serif;color:var(--rose)}
 
 /* loop */
-.loop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;margin-top:48px}
+.loop-pin{position:relative;height:420vh;margin-top:24px}
+.loop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center;position:sticky;top:64px;min-height:calc(100vh - 64px)}
+.loop-bar{position:absolute;left:0;right:0;bottom:28px;height:2px;background:var(--line)}.loop-bar i{display:block;height:100%;width:0;background:var(--sun)}
 .fig{position:relative;aspect-ratio:1;max-width:520px;width:100%}
 .fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .node{cursor:pointer}
@@ -161,7 +163,8 @@ section{position:relative}
 .node text.n{font:400 20px "Inter Tight",sans-serif;fill:var(--ink)}
 .node.on circle{fill:var(--sun);stroke:var(--sun)}.node.on text.n{fill:var(--on)}.node.on text{fill:var(--ink)}
 .ring{fill:none;stroke:var(--line2);stroke-width:1.5;stroke-dasharray:3 7}
-.ring2{fill:none;stroke:var(--sun);stroke-width:2;stroke-linecap:round;transition:stroke-dashoffset .6s ease-out}
+.ring2{fill:none;stroke:var(--sun);stroke-width:2;stroke-linecap:round}
+.detail>*{transition:opacity .35s ease-out,transform .35s ease-out}.detail.swap>*:not(.ctrl):not(.small){opacity:0;transform:translateY(10px)}
 .detail .num{font:400 80px/1 "Inter Tight",sans-serif;color:var(--sun);margin:18px 0 8px;letter-spacing:-.02em}
 .detail h3{font-size:28px;font-weight:400}
 .detail p.t{color:var(--soft);font-size:17px;max-width:44ch}
@@ -193,6 +196,7 @@ footer p{color:var(--soft);margin-top:16px;max-width:56ch}
 @media(max-width:1080px){.studio{grid-template-columns:minmax(0,1fr)}.side{position:static;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.atlas{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:820px){.wrap{padding:0 20px}.links{display:none}.compare,.why,.loop,.stock,.method{grid-template-columns:minmax(0,1fr);gap:40px}.do{grid-template-columns:minmax(0,1fr)}.studio-head{flex-direction:column;align-items:stretch}.results{grid-template-columns:repeat(3,minmax(0,1fr))}.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.bar label{display:none}.sec{padding:80px 0}}
 @media(max-width:520px){.bar{flex-wrap:wrap;border-radius:24px;padding:12px}.bar .gen{width:100%;justify-content:center}.results{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas{grid-template-columns:repeat(2,minmax(0,1fr))}.fact{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(max-width:820px){.node.on .nl{opacity:0}.loop{gap:12px;align-content:center}.fig{max-width:min(300px,42vh);margin:0 auto}.detail .num{font-size:48px;margin:8px 0 4px}.detail h3{font-size:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -306,6 +310,7 @@ footer p{color:var(--soft);margin-top:16px;max-width:56ch}
 <section class="sec" id="loop"><div class="wrap">
   <h2>Today’s cliché, tomorrow’s training data</h2>
   <p class="lede">Generated images are sold as stock, used by designers in real products, and scraped into the training data of the next model.</p>
+  <div class="loop-pin" id="loopPin">
   <div class="loop">
     <div class="fig"><svg id="ring" viewBox="0 0 400 400" role="img" aria-label="Five steps in a loop from scraped web data back to the next model"></svg></div>
     <div class="detail" aria-live="polite">
@@ -315,6 +320,8 @@ footer p{color:var(--soft);margin-top:16px;max-width:56ch}
       <p class="t" id="dTxt" style="margin-top:10px"></p>
       <div class="ctrl"><button class="btn" id="prev">Previous</button><button class="btn fill" id="next">Next step</button></div>
     </div>
+    <div class="loop-bar" aria-hidden="true"><i id="loopBar"></i></div>
+  </div>
   </div>
   <div class="stock">
     <div><h3>AI images on Adobe Stock</h3><p class="soft" style="margin-top:10px">Share of the whole image library. Contributor Robert Kneschke’s tracking via PetaPixel; 14% via Bloomberg. Adobe disputes the exact 2025 share.</p></div>
@@ -586,23 +593,37 @@ const L=[['Scraped web','5.85B','image–text pairs in LAION-5B, 2.3B of them in
  ['Sold as stock','313M','AI images on Adobe Stock by April 2025, against 342M real photos.'],
  ['Shipped by designers','1 click','Image generators are built into Photoshop and Figma, so a stereotyped image is one click away from an ad or a slide.'],
  ['Re-ingested','~5%','of Adobe Firefly’s training images were AI-made, Midjourney’s included. Models trained on their own output lose rare details first (Nature, 2024).']];
-const R=150,CX=200,pos=L.map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/L.length;return[CX+R*Math.cos(a),CX+R*Math.sin(a)]});const circ=2*Math.PI*R;
-$('#ring').innerHTML=`<circle class="ring" cx="200" cy="200" r="${R}"/><circle class="ring2" id="arc" cx="200" cy="200" r="${R}" transform="rotate(-90 200 200)" stroke-dasharray="${circ}" stroke-dashoffset="${circ}"/>`+pos.map(([x,y],i)=>`<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="Step ${i+1}: ${esc(L[i][0])}"><circle cx="${x}" cy="${y}" r="30"/><text class="n" x="${x}" y="${y+7}">${i+1}</text><text x="${x}" y="${y+(y<200?-44:54)}">${esc(L[i][0])}</text></g>`).join('');
-let step=0,auto=null;
-function show(i){step=(i+L.length)%L.length;const s=L[step];document.querySelectorAll('.node').forEach(n=>n.classList.toggle('on',+n.dataset.i===step));
- $('#arc').setAttribute('stroke-dashoffset',circ*(1-step/L.length));$('#dStep').textContent=`Step ${step+1} of ${L.length}`;$('#dNum').textContent=s[1];$('#dTitle').textContent=s[0];$('#dTxt').textContent=s[2];$('#next').textContent=step===L.length-1?'Back to start':'Next step'}
-const stop=()=>{if(auto){clearInterval(auto);auto=null}};
-$('#ring').addEventListener('click',e=>{const n=e.target.closest('.node');if(n){stop();show(+n.dataset.i)}});
-$('#ring').addEventListener('keydown',e=>{const n=e.target.closest('.node');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();stop();show(+n.dataset.i)}});
-$('#next').addEventListener('click',()=>{stop();show(step+1)});$('#prev').addEventListener('click',()=>{stop();show(step-1)});
-show(0);
+const R=128,CX=200,N=L.length,circ=2*Math.PI*R;
+$('#ring').innerHTML=`<circle class="ring" cx="200" cy="200" r="${R}"/><circle class="ring2" id="arc" cx="200" cy="200" r="${R}" stroke-dasharray="${circ}" stroke-dashoffset="${circ}"/>`+L.map((s,i)=>`<g class="node" data-i="${i}" tabindex="0" role="button" aria-label="Step ${i+1}: ${esc(s[0])}"><circle r="30"/><text class="n" y="7">${i+1}</text><text class="nl">${esc(s[0])}</text></g>`).join('');
+const nodes=[...document.querySelectorAll('#ring .node')];
+let step=-1,auto=null;const stop=()=>{};
+/* k = position along the loop (0..N-1); the active step turns to face the text on the right */
+function place(k){const off=-(-Math.PI/2+k*2*Math.PI/N);
+ nodes.forEach((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/N+off,x=CX+R*Math.cos(a),y=CX+R*Math.sin(a),lx=CX+(R+44)*Math.cos(a),ly=CX+(R+44)*Math.sin(a)+5;
+  n.firstElementChild.setAttribute('cx',x.toFixed(1));n.firstElementChild.setAttribute('cy',y.toFixed(1));
+  const t=n.children[1];t.setAttribute('x',x.toFixed(1));t.setAttribute('y',(y+7).toFixed(1));
+  const lb=n.children[2];lb.setAttribute('x',lx.toFixed(1));lb.setAttribute('y',ly.toFixed(1));lb.style.textAnchor=Math.cos(a)>.35?'start':Math.cos(a)<-.35?'end':'middle'});
+ const a0=(-Math.PI/2+off)*180/Math.PI;$('#arc').setAttribute('transform',`rotate(${a0.toFixed(2)} 200 200)`);$('#arc').setAttribute('stroke-dashoffset',(circ*(1-k/N)).toFixed(1));
+ $('#loopBar').style.width=(k/(N-1)*100).toFixed(1)+'%'}
+function show(i){i=Math.max(0,Math.min(N-1,i));if(i===step)return;step=i;const s=L[step];nodes.forEach(n=>n.classList.toggle('on',+n.dataset.i===step));
+ const d=$('.detail');d.classList.add('swap');setTimeout(()=>{$('#dStep').textContent=`Step ${step+1} of ${N}`;$('#dNum').textContent=s[1];$('#dTitle').textContent=s[0];$('#dTxt').textContent=s[2];$('#next').textContent=step===N-1?'Continue':'Next step';$('#prev').disabled=step===0;d.classList.remove('swap')},reduce?0:160)}
+const pin=$('#loopPin');
+function loopScroll(){const r=pin.getBoundingClientRect(),span=r.height-innerHeight,p=Math.max(0,Math.min(1,-r.top/span)),k=p*(N-1);place(k);show(Math.round(k))}
+function goStep(i){const r=pin.getBoundingClientRect(),top=scrollY+r.top,span=r.height-innerHeight;
+ if(i>=N){scrollTo({top:top+r.height,behavior:reduce?'auto':'smooth'});return}
+ scrollTo({top:top+span*Math.max(0,i)/(N-1)+1,behavior:reduce?'auto':'smooth'})}
+let lt=0;addEventListener('scroll',()=>{if(!lt)lt=requestAnimationFrame(()=>{lt=0;loopScroll()})},{passive:true});addEventListener('resize',loopScroll);
+$('#ring').addEventListener('click',e=>{const n=e.target.closest('.node');if(n)goStep(+n.dataset.i)});
+$('#ring').addEventListener('keydown',e=>{const n=e.target.closest('.node');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();goStep(+n.dataset.i)}});
+$('#next').addEventListener('click',()=>goStep(step+1));$('#prev').addEventListener('click',()=>goStep(step-1));
+loopScroll();
 
 /* bars + observers */
 const B=[['May 2023',2.5,'2.5%'],['Apr 2024',14,'14%'],['Apr 2025',47.85,'~48%']];
 $('#bars').innerHTML=B.map(([l,v,t])=>`<div class="r"><span>${l}</span><div class="track"><div class="fill" data-w="${v}"></div></div><b>${t}</b></div>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.target.id==='bars'&&en.isIntersecting)document.querySelectorAll('#bars .fill').forEach(b=>b.style.width=b.dataset.w+'%');
- if(en.target.id==='ring'){if(en.isIntersecting&&!auto&&!reduce)auto=setInterval(()=>show(step+1),3600);else if(!en.isIntersecting)stop()}}),{threshold:.4});
-io.observe($('#bars'));io.observe($('#ring'));
+}),{threshold:.4});
+io.observe($('#bars'));
 addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>40),{passive:true});
 
 run(false);
