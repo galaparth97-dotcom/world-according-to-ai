@@ -1,0 +1,67 @@
+name: Generate AI image library
+
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "Images per prompt"
+        default: "12"
+      model:
+        description: "Hugging Face model id"
+        default: "stabilityai/sd-turbo"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        country: [india, mexico, nigeria, china, indonesia, usa]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install (CPU only)
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -r scripts/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ github.event.inputs.model }}
+      - name: Generate
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python scripts/generate.py --countries ${{ matrix.country }} --n ${{ github.event.inputs.n }} --model ${{ github.event.inputs.model }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gen-${{ matrix.country }}
+          path: |
+            data/gen
+            data/parts
+
+  commit:
+    needs: generate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: _art
+      - name: Merge shards
+        run: |
+          mkdir -p data
+          for d in _art/gen-*; do cp -r "$d"/. data/; done
+          python scripts/generate.py --merge
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Generate AI image library (${{ github.event.inputs.model }}, n=${{ github.event.inputs.n }})" || exit 0
+          git push
