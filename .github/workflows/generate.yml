@@ -43,7 +43,7 @@ jobs:
           name: gen-${{ matrix.country }}
           path: |
             data/gen
-            data/parts
+            data/parts/${{ matrix.country }}.json
 
   commit:
     needs: generate

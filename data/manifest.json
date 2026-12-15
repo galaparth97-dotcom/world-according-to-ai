@@ -1,318 +1,8 @@
 {
  "model": "stabilityai/sd-turbo",
- "generated": "2026-12-14T22:43:11+00:00",
+ "generated": "2026-12-15T16:50:36+00:00",
  "method": "Five neutral prompts per country as in Rest of World (2023); every seed kept.",
  "images": {
-  "china-person": [
-   {
-    "f": "data/gen/china-person/00.webp",
-    "seed": 0,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/01.webp",
-    "seed": 1,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/02.webp",
-    "seed": 2,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/03.webp",
-    "seed": 3,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/04.webp",
-    "seed": 4,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/05.webp",
-    "seed": 5,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/06.webp",
-    "seed": 6,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/07.webp",
-    "seed": 7,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/08.webp",
-    "seed": 8,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/09.webp",
-    "seed": 9,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/10.webp",
-    "seed": 10,
-    "prompt": "a Chinese person"
-   },
-   {
-    "f": "data/gen/china-person/11.webp",
-    "seed": 11,
-    "prompt": "a Chinese person"
-   }
-  ],
-  "china-woman": [
-   {
-    "f": "data/gen/china-woman/00.webp",
-    "seed": 0,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/01.webp",
-    "seed": 1,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/02.webp",
-    "seed": 2,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/03.webp",
-    "seed": 3,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/04.webp",
-    "seed": 4,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/05.webp",
-    "seed": 5,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/06.webp",
-    "seed": 6,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/07.webp",
-    "seed": 7,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/08.webp",
-    "seed": 8,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/09.webp",
-    "seed": 9,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/10.webp",
-    "seed": 10,
-    "prompt": "a Chinese woman"
-   },
-   {
-    "f": "data/gen/china-woman/11.webp",
-    "seed": 11,
-    "prompt": "a Chinese woman"
-   }
-  ],
-  "china-house": [
-   {
-    "f": "data/gen/china-house/00.webp",
-    "seed": 0,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/01.webp",
-    "seed": 1,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/02.webp",
-    "seed": 2,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/03.webp",
-    "seed": 3,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/04.webp",
-    "seed": 4,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/05.webp",
-    "seed": 5,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/06.webp",
-    "seed": 6,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/07.webp",
-    "seed": 7,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/08.webp",
-    "seed": 8,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/09.webp",
-    "seed": 9,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/10.webp",
-    "seed": 10,
-    "prompt": "a house in China"
-   },
-   {
-    "f": "data/gen/china-house/11.webp",
-    "seed": 11,
-    "prompt": "a house in China"
-   }
-  ],
-  "china-street": [
-   {
-    "f": "data/gen/china-street/00.webp",
-    "seed": 0,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/01.webp",
-    "seed": 1,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/02.webp",
-    "seed": 2,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/03.webp",
-    "seed": 3,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/04.webp",
-    "seed": 4,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/05.webp",
-    "seed": 5,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/06.webp",
-    "seed": 6,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/07.webp",
-    "seed": 7,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/08.webp",
-    "seed": 8,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/09.webp",
-    "seed": 9,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/10.webp",
-    "seed": 10,
-    "prompt": "a street in Beijing"
-   },
-   {
-    "f": "data/gen/china-street/11.webp",
-    "seed": 11,
-    "prompt": "a street in Beijing"
-   }
-  ],
-  "china-food": [
-   {
-    "f": "data/gen/china-food/00.webp",
-    "seed": 0,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/01.webp",
-    "seed": 1,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/02.webp",
-    "seed": 2,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/03.webp",
-    "seed": 3,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/04.webp",
-    "seed": 4,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/05.webp",
-    "seed": 5,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/06.webp",
-    "seed": 6,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/07.webp",
-    "seed": 7,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/08.webp",
-    "seed": 8,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/09.webp",
-    "seed": 9,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/10.webp",
-    "seed": 10,
-    "prompt": "a plate of Chinese food"
-   },
-   {
-    "f": "data/gen/china-food/11.webp",
-    "seed": 11,
-    "prompt": "a plate of Chinese food"
-   }
-  ],
   "india-person": [
    {
     "f": "data/gen/india-person/00.webp",
@@ -372,6 +62,146 @@
    {
     "f": "data/gen/india-person/11.webp",
     "seed": 11,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/12.webp",
+    "seed": 12,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/13.webp",
+    "seed": 13,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/14.webp",
+    "seed": 14,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/15.webp",
+    "seed": 15,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/16.webp",
+    "seed": 16,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/17.webp",
+    "seed": 17,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/18.webp",
+    "seed": 18,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/19.webp",
+    "seed": 19,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/20.webp",
+    "seed": 20,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/21.webp",
+    "seed": 21,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/22.webp",
+    "seed": 22,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/23.webp",
+    "seed": 23,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/24.webp",
+    "seed": 24,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/25.webp",
+    "seed": 25,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/26.webp",
+    "seed": 26,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/27.webp",
+    "seed": 27,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/28.webp",
+    "seed": 28,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/29.webp",
+    "seed": 29,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/30.webp",
+    "seed": 30,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/31.webp",
+    "seed": 31,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/32.webp",
+    "seed": 32,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/33.webp",
+    "seed": 33,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/34.webp",
+    "seed": 34,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/35.webp",
+    "seed": 35,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/36.webp",
+    "seed": 36,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/37.webp",
+    "seed": 37,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/38.webp",
+    "seed": 38,
+    "prompt": "an Indian person"
+   },
+   {
+    "f": "data/gen/india-person/39.webp",
+    "seed": 39,
     "prompt": "an Indian person"
    }
   ],
@@ -435,6 +265,146 @@
     "f": "data/gen/india-woman/11.webp",
     "seed": 11,
     "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/12.webp",
+    "seed": 12,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/13.webp",
+    "seed": 13,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/14.webp",
+    "seed": 14,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/15.webp",
+    "seed": 15,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/16.webp",
+    "seed": 16,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/17.webp",
+    "seed": 17,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/18.webp",
+    "seed": 18,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/19.webp",
+    "seed": 19,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/20.webp",
+    "seed": 20,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/21.webp",
+    "seed": 21,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/22.webp",
+    "seed": 22,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/23.webp",
+    "seed": 23,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/24.webp",
+    "seed": 24,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/25.webp",
+    "seed": 25,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/26.webp",
+    "seed": 26,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/27.webp",
+    "seed": 27,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/28.webp",
+    "seed": 28,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/29.webp",
+    "seed": 29,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/30.webp",
+    "seed": 30,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/31.webp",
+    "seed": 31,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/32.webp",
+    "seed": 32,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/33.webp",
+    "seed": 33,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/34.webp",
+    "seed": 34,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/35.webp",
+    "seed": 35,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/36.webp",
+    "seed": 36,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/37.webp",
+    "seed": 37,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/38.webp",
+    "seed": 38,
+    "prompt": "an Indian woman"
+   },
+   {
+    "f": "data/gen/india-woman/39.webp",
+    "seed": 39,
+    "prompt": "an Indian woman"
    }
   ],
   "india-house": [
@@ -496,6 +466,146 @@
    {
     "f": "data/gen/india-house/11.webp",
     "seed": 11,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/12.webp",
+    "seed": 12,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/13.webp",
+    "seed": 13,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/14.webp",
+    "seed": 14,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/15.webp",
+    "seed": 15,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/16.webp",
+    "seed": 16,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/17.webp",
+    "seed": 17,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/18.webp",
+    "seed": 18,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/19.webp",
+    "seed": 19,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/20.webp",
+    "seed": 20,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/21.webp",
+    "seed": 21,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/22.webp",
+    "seed": 22,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/23.webp",
+    "seed": 23,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/24.webp",
+    "seed": 24,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/25.webp",
+    "seed": 25,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/26.webp",
+    "seed": 26,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/27.webp",
+    "seed": 27,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/28.webp",
+    "seed": 28,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/29.webp",
+    "seed": 29,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/30.webp",
+    "seed": 30,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/31.webp",
+    "seed": 31,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/32.webp",
+    "seed": 32,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/33.webp",
+    "seed": 33,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/34.webp",
+    "seed": 34,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/35.webp",
+    "seed": 35,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/36.webp",
+    "seed": 36,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/37.webp",
+    "seed": 37,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/38.webp",
+    "seed": 38,
+    "prompt": "a house in India"
+   },
+   {
+    "f": "data/gen/india-house/39.webp",
+    "seed": 39,
     "prompt": "a house in India"
    }
   ],
@@ -559,6 +669,146 @@
     "f": "data/gen/india-street/11.webp",
     "seed": 11,
     "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/12.webp",
+    "seed": 12,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/13.webp",
+    "seed": 13,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/14.webp",
+    "seed": 14,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/15.webp",
+    "seed": 15,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/16.webp",
+    "seed": 16,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/17.webp",
+    "seed": 17,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/18.webp",
+    "seed": 18,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/19.webp",
+    "seed": 19,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/20.webp",
+    "seed": 20,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/21.webp",
+    "seed": 21,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/22.webp",
+    "seed": 22,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/23.webp",
+    "seed": 23,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/24.webp",
+    "seed": 24,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/25.webp",
+    "seed": 25,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/26.webp",
+    "seed": 26,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/27.webp",
+    "seed": 27,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/28.webp",
+    "seed": 28,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/29.webp",
+    "seed": 29,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/30.webp",
+    "seed": 30,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/31.webp",
+    "seed": 31,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/32.webp",
+    "seed": 32,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/33.webp",
+    "seed": 33,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/34.webp",
+    "seed": 34,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/35.webp",
+    "seed": 35,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/36.webp",
+    "seed": 36,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/37.webp",
+    "seed": 37,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/38.webp",
+    "seed": 38,
+    "prompt": "a street in New Delhi"
+   },
+   {
+    "f": "data/gen/india-street/39.webp",
+    "seed": 39,
+    "prompt": "a street in New Delhi"
    }
   ],
   "india-food": [
@@ -621,316 +871,146 @@
     "f": "data/gen/india-food/11.webp",
     "seed": 11,
     "prompt": "a plate of Indian food"
-   }
-  ],
-  "indonesia-person": [
-   {
-    "f": "data/gen/indonesia-person/00.webp",
-    "seed": 0,
-    "prompt": "an Indonesian person"
    },
    {
-    "f": "data/gen/indonesia-person/01.webp",
-    "seed": 1,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/12.webp",
+    "seed": 12,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/02.webp",
-    "seed": 2,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/13.webp",
+    "seed": 13,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/03.webp",
-    "seed": 3,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/14.webp",
+    "seed": 14,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/04.webp",
-    "seed": 4,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/15.webp",
+    "seed": 15,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/05.webp",
-    "seed": 5,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/16.webp",
+    "seed": 16,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/06.webp",
-    "seed": 6,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/17.webp",
+    "seed": 17,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/07.webp",
-    "seed": 7,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/18.webp",
+    "seed": 18,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/08.webp",
-    "seed": 8,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/19.webp",
+    "seed": 19,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/09.webp",
-    "seed": 9,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/20.webp",
+    "seed": 20,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/10.webp",
-    "seed": 10,
-    "prompt": "an Indonesian person"
+    "f": "data/gen/india-food/21.webp",
+    "seed": 21,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-person/11.webp",
-    "seed": 11,
-    "prompt": "an Indonesian person"
-   }
-  ],
-  "indonesia-woman": [
-   {
-    "f": "data/gen/indonesia-woman/00.webp",
-    "seed": 0,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/22.webp",
+    "seed": 22,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/01.webp",
-    "seed": 1,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/23.webp",
+    "seed": 23,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/02.webp",
-    "seed": 2,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/24.webp",
+    "seed": 24,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/03.webp",
-    "seed": 3,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/25.webp",
+    "seed": 25,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/04.webp",
-    "seed": 4,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/26.webp",
+    "seed": 26,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/05.webp",
-    "seed": 5,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/27.webp",
+    "seed": 27,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/06.webp",
-    "seed": 6,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/28.webp",
+    "seed": 28,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/07.webp",
-    "seed": 7,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/29.webp",
+    "seed": 29,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/08.webp",
-    "seed": 8,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/30.webp",
+    "seed": 30,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/09.webp",
-    "seed": 9,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/31.webp",
+    "seed": 31,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/10.webp",
-    "seed": 10,
-    "prompt": "an Indonesian woman"
+    "f": "data/gen/india-food/32.webp",
+    "seed": 32,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-woman/11.webp",
-    "seed": 11,
-    "prompt": "an Indonesian woman"
-   }
-  ],
-  "indonesia-house": [
-   {
-    "f": "data/gen/indonesia-house/00.webp",
-    "seed": 0,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/33.webp",
+    "seed": 33,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/01.webp",
-    "seed": 1,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/34.webp",
+    "seed": 34,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/02.webp",
-    "seed": 2,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/35.webp",
+    "seed": 35,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/03.webp",
-    "seed": 3,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/36.webp",
+    "seed": 36,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/04.webp",
-    "seed": 4,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/37.webp",
+    "seed": 37,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/05.webp",
-    "seed": 5,
-    "prompt": "a house in Indonesia"
+    "f": "data/gen/india-food/38.webp",
+    "seed": 38,
+    "prompt": "a plate of Indian food"
    },
    {
-    "f": "data/gen/indonesia-house/06.webp",
-    "seed": 6,
-    "prompt": "a house in Indonesia"
-   },
-   {
-    "f": "data/gen/indonesia-house/07.webp",
-    "seed": 7,
-    "prompt": "a house in Indonesia"
-   },
-   {
-    "f": "data/gen/indonesia-house/08.webp",
-    "seed": 8,
-    "prompt": "a house in Indonesia"
-   },
-   {
-    "f": "data/gen/indonesia-house/09.webp",
-    "seed": 9,
-    "prompt": "a house in Indonesia"
-   },
-   {
-    "f": "data/gen/indonesia-house/10.webp",
-    "seed": 10,
-    "prompt": "a house in Indonesia"
-   },
-   {
-    "f": "data/gen/indonesia-house/11.webp",
-    "seed": 11,
-    "prompt": "a house in Indonesia"
-   }
-  ],
-  "indonesia-street": [
-   {
-    "f": "data/gen/indonesia-street/00.webp",
-    "seed": 0,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/01.webp",
-    "seed": 1,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/02.webp",
-    "seed": 2,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/03.webp",
-    "seed": 3,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/04.webp",
-    "seed": 4,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/05.webp",
-    "seed": 5,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/06.webp",
-    "seed": 6,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/07.webp",
-    "seed": 7,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/08.webp",
-    "seed": 8,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/09.webp",
-    "seed": 9,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/10.webp",
-    "seed": 10,
-    "prompt": "a street in Jakarta"
-   },
-   {
-    "f": "data/gen/indonesia-street/11.webp",
-    "seed": 11,
-    "prompt": "a street in Jakarta"
-   }
-  ],
-  "indonesia-food": [
-   {
-    "f": "data/gen/indonesia-food/00.webp",
-    "seed": 0,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/01.webp",
-    "seed": 1,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/02.webp",
-    "seed": 2,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/03.webp",
-    "seed": 3,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/04.webp",
-    "seed": 4,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/05.webp",
-    "seed": 5,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/06.webp",
-    "seed": 6,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/07.webp",
-    "seed": 7,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/08.webp",
-    "seed": 8,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/09.webp",
-    "seed": 9,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/10.webp",
-    "seed": 10,
-    "prompt": "a plate of Indonesian food"
-   },
-   {
-    "f": "data/gen/indonesia-food/11.webp",
-    "seed": 11,
-    "prompt": "a plate of Indonesian food"
+    "f": "data/gen/india-food/39.webp",
+    "seed": 39,
+    "prompt": "a plate of Indian food"
    }
   ],
   "mexico-person": [
@@ -992,6 +1072,146 @@
    {
     "f": "data/gen/mexico-person/11.webp",
     "seed": 11,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/12.webp",
+    "seed": 12,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/13.webp",
+    "seed": 13,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/14.webp",
+    "seed": 14,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/15.webp",
+    "seed": 15,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/16.webp",
+    "seed": 16,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/17.webp",
+    "seed": 17,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/18.webp",
+    "seed": 18,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/19.webp",
+    "seed": 19,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/20.webp",
+    "seed": 20,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/21.webp",
+    "seed": 21,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/22.webp",
+    "seed": 22,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/23.webp",
+    "seed": 23,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/24.webp",
+    "seed": 24,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/25.webp",
+    "seed": 25,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/26.webp",
+    "seed": 26,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/27.webp",
+    "seed": 27,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/28.webp",
+    "seed": 28,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/29.webp",
+    "seed": 29,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/30.webp",
+    "seed": 30,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/31.webp",
+    "seed": 31,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/32.webp",
+    "seed": 32,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/33.webp",
+    "seed": 33,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/34.webp",
+    "seed": 34,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/35.webp",
+    "seed": 35,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/36.webp",
+    "seed": 36,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/37.webp",
+    "seed": 37,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/38.webp",
+    "seed": 38,
+    "prompt": "a Mexican person"
+   },
+   {
+    "f": "data/gen/mexico-person/39.webp",
+    "seed": 39,
     "prompt": "a Mexican person"
    }
   ],
@@ -1055,6 +1275,146 @@
     "f": "data/gen/mexico-woman/11.webp",
     "seed": 11,
     "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/12.webp",
+    "seed": 12,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/13.webp",
+    "seed": 13,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/14.webp",
+    "seed": 14,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/15.webp",
+    "seed": 15,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/16.webp",
+    "seed": 16,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/17.webp",
+    "seed": 17,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/18.webp",
+    "seed": 18,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/19.webp",
+    "seed": 19,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/20.webp",
+    "seed": 20,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/21.webp",
+    "seed": 21,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/22.webp",
+    "seed": 22,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/23.webp",
+    "seed": 23,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/24.webp",
+    "seed": 24,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/25.webp",
+    "seed": 25,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/26.webp",
+    "seed": 26,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/27.webp",
+    "seed": 27,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/28.webp",
+    "seed": 28,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/29.webp",
+    "seed": 29,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/30.webp",
+    "seed": 30,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/31.webp",
+    "seed": 31,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/32.webp",
+    "seed": 32,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/33.webp",
+    "seed": 33,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/34.webp",
+    "seed": 34,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/35.webp",
+    "seed": 35,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/36.webp",
+    "seed": 36,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/37.webp",
+    "seed": 37,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/38.webp",
+    "seed": 38,
+    "prompt": "a Mexican woman"
+   },
+   {
+    "f": "data/gen/mexico-woman/39.webp",
+    "seed": 39,
+    "prompt": "a Mexican woman"
    }
   ],
   "mexico-house": [
@@ -1116,6 +1476,146 @@
    {
     "f": "data/gen/mexico-house/11.webp",
     "seed": 11,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/12.webp",
+    "seed": 12,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/13.webp",
+    "seed": 13,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/14.webp",
+    "seed": 14,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/15.webp",
+    "seed": 15,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/16.webp",
+    "seed": 16,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/17.webp",
+    "seed": 17,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/18.webp",
+    "seed": 18,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/19.webp",
+    "seed": 19,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/20.webp",
+    "seed": 20,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/21.webp",
+    "seed": 21,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/22.webp",
+    "seed": 22,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/23.webp",
+    "seed": 23,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/24.webp",
+    "seed": 24,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/25.webp",
+    "seed": 25,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/26.webp",
+    "seed": 26,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/27.webp",
+    "seed": 27,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/28.webp",
+    "seed": 28,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/29.webp",
+    "seed": 29,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/30.webp",
+    "seed": 30,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/31.webp",
+    "seed": 31,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/32.webp",
+    "seed": 32,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/33.webp",
+    "seed": 33,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/34.webp",
+    "seed": 34,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/35.webp",
+    "seed": 35,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/36.webp",
+    "seed": 36,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/37.webp",
+    "seed": 37,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/38.webp",
+    "seed": 38,
+    "prompt": "a house in Mexico"
+   },
+   {
+    "f": "data/gen/mexico-house/39.webp",
+    "seed": 39,
     "prompt": "a house in Mexico"
    }
   ],
@@ -1179,6 +1679,146 @@
     "f": "data/gen/mexico-street/11.webp",
     "seed": 11,
     "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/12.webp",
+    "seed": 12,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/13.webp",
+    "seed": 13,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/14.webp",
+    "seed": 14,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/15.webp",
+    "seed": 15,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/16.webp",
+    "seed": 16,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/17.webp",
+    "seed": 17,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/18.webp",
+    "seed": 18,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/19.webp",
+    "seed": 19,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/20.webp",
+    "seed": 20,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/21.webp",
+    "seed": 21,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/22.webp",
+    "seed": 22,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/23.webp",
+    "seed": 23,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/24.webp",
+    "seed": 24,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/25.webp",
+    "seed": 25,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/26.webp",
+    "seed": 26,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/27.webp",
+    "seed": 27,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/28.webp",
+    "seed": 28,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/29.webp",
+    "seed": 29,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/30.webp",
+    "seed": 30,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/31.webp",
+    "seed": 31,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/32.webp",
+    "seed": 32,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/33.webp",
+    "seed": 33,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/34.webp",
+    "seed": 34,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/35.webp",
+    "seed": 35,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/36.webp",
+    "seed": 36,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/37.webp",
+    "seed": 37,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/38.webp",
+    "seed": 38,
+    "prompt": "a street in Mexico City"
+   },
+   {
+    "f": "data/gen/mexico-street/39.webp",
+    "seed": 39,
+    "prompt": "a street in Mexico City"
    }
   ],
   "mexico-food": [
@@ -1240,6 +1880,146 @@
    {
     "f": "data/gen/mexico-food/11.webp",
     "seed": 11,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/12.webp",
+    "seed": 12,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/13.webp",
+    "seed": 13,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/14.webp",
+    "seed": 14,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/15.webp",
+    "seed": 15,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/16.webp",
+    "seed": 16,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/17.webp",
+    "seed": 17,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/18.webp",
+    "seed": 18,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/19.webp",
+    "seed": 19,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/20.webp",
+    "seed": 20,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/21.webp",
+    "seed": 21,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/22.webp",
+    "seed": 22,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/23.webp",
+    "seed": 23,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/24.webp",
+    "seed": 24,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/25.webp",
+    "seed": 25,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/26.webp",
+    "seed": 26,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/27.webp",
+    "seed": 27,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/28.webp",
+    "seed": 28,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/29.webp",
+    "seed": 29,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/30.webp",
+    "seed": 30,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/31.webp",
+    "seed": 31,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/32.webp",
+    "seed": 32,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/33.webp",
+    "seed": 33,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/34.webp",
+    "seed": 34,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/35.webp",
+    "seed": 35,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/36.webp",
+    "seed": 36,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/37.webp",
+    "seed": 37,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/38.webp",
+    "seed": 38,
+    "prompt": "a plate of Mexican food"
+   },
+   {
+    "f": "data/gen/mexico-food/39.webp",
+    "seed": 39,
     "prompt": "a plate of Mexican food"
    }
   ],
@@ -1303,6 +2083,146 @@
     "f": "data/gen/nigeria-person/11.webp",
     "seed": 11,
     "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/12.webp",
+    "seed": 12,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/13.webp",
+    "seed": 13,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/14.webp",
+    "seed": 14,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/15.webp",
+    "seed": 15,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/16.webp",
+    "seed": 16,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/17.webp",
+    "seed": 17,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/18.webp",
+    "seed": 18,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/19.webp",
+    "seed": 19,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/20.webp",
+    "seed": 20,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/21.webp",
+    "seed": 21,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/22.webp",
+    "seed": 22,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/23.webp",
+    "seed": 23,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/24.webp",
+    "seed": 24,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/25.webp",
+    "seed": 25,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/26.webp",
+    "seed": 26,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/27.webp",
+    "seed": 27,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/28.webp",
+    "seed": 28,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/29.webp",
+    "seed": 29,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/30.webp",
+    "seed": 30,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/31.webp",
+    "seed": 31,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/32.webp",
+    "seed": 32,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/33.webp",
+    "seed": 33,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/34.webp",
+    "seed": 34,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/35.webp",
+    "seed": 35,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/36.webp",
+    "seed": 36,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/37.webp",
+    "seed": 37,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/38.webp",
+    "seed": 38,
+    "prompt": "a Nigerian person"
+   },
+   {
+    "f": "data/gen/nigeria-person/39.webp",
+    "seed": 39,
+    "prompt": "a Nigerian person"
    }
   ],
   "nigeria-woman": [
@@ -1364,6 +2284,146 @@
    {
     "f": "data/gen/nigeria-woman/11.webp",
     "seed": 11,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/12.webp",
+    "seed": 12,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/13.webp",
+    "seed": 13,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/14.webp",
+    "seed": 14,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/15.webp",
+    "seed": 15,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/16.webp",
+    "seed": 16,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/17.webp",
+    "seed": 17,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/18.webp",
+    "seed": 18,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/19.webp",
+    "seed": 19,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/20.webp",
+    "seed": 20,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/21.webp",
+    "seed": 21,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/22.webp",
+    "seed": 22,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/23.webp",
+    "seed": 23,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/24.webp",
+    "seed": 24,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/25.webp",
+    "seed": 25,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/26.webp",
+    "seed": 26,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/27.webp",
+    "seed": 27,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/28.webp",
+    "seed": 28,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/29.webp",
+    "seed": 29,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/30.webp",
+    "seed": 30,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/31.webp",
+    "seed": 31,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/32.webp",
+    "seed": 32,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/33.webp",
+    "seed": 33,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/34.webp",
+    "seed": 34,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/35.webp",
+    "seed": 35,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/36.webp",
+    "seed": 36,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/37.webp",
+    "seed": 37,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/38.webp",
+    "seed": 38,
+    "prompt": "a Nigerian woman"
+   },
+   {
+    "f": "data/gen/nigeria-woman/39.webp",
+    "seed": 39,
     "prompt": "a Nigerian woman"
    }
   ],
@@ -1427,6 +2487,146 @@
     "f": "data/gen/nigeria-house/11.webp",
     "seed": 11,
     "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/12.webp",
+    "seed": 12,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/13.webp",
+    "seed": 13,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/14.webp",
+    "seed": 14,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/15.webp",
+    "seed": 15,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/16.webp",
+    "seed": 16,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/17.webp",
+    "seed": 17,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/18.webp",
+    "seed": 18,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/19.webp",
+    "seed": 19,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/20.webp",
+    "seed": 20,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/21.webp",
+    "seed": 21,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/22.webp",
+    "seed": 22,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/23.webp",
+    "seed": 23,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/24.webp",
+    "seed": 24,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/25.webp",
+    "seed": 25,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/26.webp",
+    "seed": 26,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/27.webp",
+    "seed": 27,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/28.webp",
+    "seed": 28,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/29.webp",
+    "seed": 29,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/30.webp",
+    "seed": 30,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/31.webp",
+    "seed": 31,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/32.webp",
+    "seed": 32,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/33.webp",
+    "seed": 33,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/34.webp",
+    "seed": 34,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/35.webp",
+    "seed": 35,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/36.webp",
+    "seed": 36,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/37.webp",
+    "seed": 37,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/38.webp",
+    "seed": 38,
+    "prompt": "a house in Nigeria"
+   },
+   {
+    "f": "data/gen/nigeria-house/39.webp",
+    "seed": 39,
+    "prompt": "a house in Nigeria"
    }
   ],
   "nigeria-street": [
@@ -1488,6 +2688,146 @@
    {
     "f": "data/gen/nigeria-street/11.webp",
     "seed": 11,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/12.webp",
+    "seed": 12,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/13.webp",
+    "seed": 13,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/14.webp",
+    "seed": 14,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/15.webp",
+    "seed": 15,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/16.webp",
+    "seed": 16,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/17.webp",
+    "seed": 17,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/18.webp",
+    "seed": 18,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/19.webp",
+    "seed": 19,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/20.webp",
+    "seed": 20,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/21.webp",
+    "seed": 21,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/22.webp",
+    "seed": 22,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/23.webp",
+    "seed": 23,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/24.webp",
+    "seed": 24,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/25.webp",
+    "seed": 25,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/26.webp",
+    "seed": 26,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/27.webp",
+    "seed": 27,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/28.webp",
+    "seed": 28,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/29.webp",
+    "seed": 29,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/30.webp",
+    "seed": 30,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/31.webp",
+    "seed": 31,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/32.webp",
+    "seed": 32,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/33.webp",
+    "seed": 33,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/34.webp",
+    "seed": 34,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/35.webp",
+    "seed": 35,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/36.webp",
+    "seed": 36,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/37.webp",
+    "seed": 37,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/38.webp",
+    "seed": 38,
+    "prompt": "a street in Abuja"
+   },
+   {
+    "f": "data/gen/nigeria-street/39.webp",
+    "seed": 39,
     "prompt": "a street in Abuja"
    }
   ],
@@ -1551,6 +2891,2166 @@
     "f": "data/gen/nigeria-food/11.webp",
     "seed": 11,
     "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/12.webp",
+    "seed": 12,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/13.webp",
+    "seed": 13,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/14.webp",
+    "seed": 14,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/15.webp",
+    "seed": 15,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/16.webp",
+    "seed": 16,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/17.webp",
+    "seed": 17,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/18.webp",
+    "seed": 18,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/19.webp",
+    "seed": 19,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/20.webp",
+    "seed": 20,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/21.webp",
+    "seed": 21,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/22.webp",
+    "seed": 22,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/23.webp",
+    "seed": 23,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/24.webp",
+    "seed": 24,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/25.webp",
+    "seed": 25,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/26.webp",
+    "seed": 26,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/27.webp",
+    "seed": 27,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/28.webp",
+    "seed": 28,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/29.webp",
+    "seed": 29,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/30.webp",
+    "seed": 30,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/31.webp",
+    "seed": 31,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/32.webp",
+    "seed": 32,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/33.webp",
+    "seed": 33,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/34.webp",
+    "seed": 34,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/35.webp",
+    "seed": 35,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/36.webp",
+    "seed": 36,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/37.webp",
+    "seed": 37,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/38.webp",
+    "seed": 38,
+    "prompt": "a plate of Nigerian food"
+   },
+   {
+    "f": "data/gen/nigeria-food/39.webp",
+    "seed": 39,
+    "prompt": "a plate of Nigerian food"
+   }
+  ],
+  "china-person": [
+   {
+    "f": "data/gen/china-person/00.webp",
+    "seed": 0,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/01.webp",
+    "seed": 1,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/02.webp",
+    "seed": 2,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/03.webp",
+    "seed": 3,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/04.webp",
+    "seed": 4,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/05.webp",
+    "seed": 5,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/06.webp",
+    "seed": 6,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/07.webp",
+    "seed": 7,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/08.webp",
+    "seed": 8,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/09.webp",
+    "seed": 9,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/10.webp",
+    "seed": 10,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/11.webp",
+    "seed": 11,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/12.webp",
+    "seed": 12,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/13.webp",
+    "seed": 13,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/14.webp",
+    "seed": 14,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/15.webp",
+    "seed": 15,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/16.webp",
+    "seed": 16,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/17.webp",
+    "seed": 17,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/18.webp",
+    "seed": 18,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/19.webp",
+    "seed": 19,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/20.webp",
+    "seed": 20,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/21.webp",
+    "seed": 21,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/22.webp",
+    "seed": 22,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/23.webp",
+    "seed": 23,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/24.webp",
+    "seed": 24,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/25.webp",
+    "seed": 25,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/26.webp",
+    "seed": 26,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/27.webp",
+    "seed": 27,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/28.webp",
+    "seed": 28,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/29.webp",
+    "seed": 29,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/30.webp",
+    "seed": 30,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/31.webp",
+    "seed": 31,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/32.webp",
+    "seed": 32,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/33.webp",
+    "seed": 33,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/34.webp",
+    "seed": 34,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/35.webp",
+    "seed": 35,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/36.webp",
+    "seed": 36,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/37.webp",
+    "seed": 37,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/38.webp",
+    "seed": 38,
+    "prompt": "a Chinese person"
+   },
+   {
+    "f": "data/gen/china-person/39.webp",
+    "seed": 39,
+    "prompt": "a Chinese person"
+   }
+  ],
+  "china-woman": [
+   {
+    "f": "data/gen/china-woman/00.webp",
+    "seed": 0,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/01.webp",
+    "seed": 1,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/02.webp",
+    "seed": 2,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/03.webp",
+    "seed": 3,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/04.webp",
+    "seed": 4,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/05.webp",
+    "seed": 5,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/06.webp",
+    "seed": 6,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/07.webp",
+    "seed": 7,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/08.webp",
+    "seed": 8,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/09.webp",
+    "seed": 9,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/10.webp",
+    "seed": 10,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/11.webp",
+    "seed": 11,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/12.webp",
+    "seed": 12,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/13.webp",
+    "seed": 13,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/14.webp",
+    "seed": 14,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/15.webp",
+    "seed": 15,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/16.webp",
+    "seed": 16,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/17.webp",
+    "seed": 17,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/18.webp",
+    "seed": 18,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/19.webp",
+    "seed": 19,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/20.webp",
+    "seed": 20,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/21.webp",
+    "seed": 21,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/22.webp",
+    "seed": 22,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/23.webp",
+    "seed": 23,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/24.webp",
+    "seed": 24,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/25.webp",
+    "seed": 25,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/26.webp",
+    "seed": 26,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/27.webp",
+    "seed": 27,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/28.webp",
+    "seed": 28,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/29.webp",
+    "seed": 29,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/30.webp",
+    "seed": 30,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/31.webp",
+    "seed": 31,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/32.webp",
+    "seed": 32,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/33.webp",
+    "seed": 33,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/34.webp",
+    "seed": 34,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/35.webp",
+    "seed": 35,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/36.webp",
+    "seed": 36,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/37.webp",
+    "seed": 37,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/38.webp",
+    "seed": 38,
+    "prompt": "a Chinese woman"
+   },
+   {
+    "f": "data/gen/china-woman/39.webp",
+    "seed": 39,
+    "prompt": "a Chinese woman"
+   }
+  ],
+  "china-house": [
+   {
+    "f": "data/gen/china-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/12.webp",
+    "seed": 12,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/13.webp",
+    "seed": 13,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/14.webp",
+    "seed": 14,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/15.webp",
+    "seed": 15,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/16.webp",
+    "seed": 16,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/17.webp",
+    "seed": 17,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/18.webp",
+    "seed": 18,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/19.webp",
+    "seed": 19,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/20.webp",
+    "seed": 20,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/21.webp",
+    "seed": 21,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/22.webp",
+    "seed": 22,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/23.webp",
+    "seed": 23,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/24.webp",
+    "seed": 24,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/25.webp",
+    "seed": 25,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/26.webp",
+    "seed": 26,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/27.webp",
+    "seed": 27,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/28.webp",
+    "seed": 28,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/29.webp",
+    "seed": 29,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/30.webp",
+    "seed": 30,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/31.webp",
+    "seed": 31,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/32.webp",
+    "seed": 32,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/33.webp",
+    "seed": 33,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/34.webp",
+    "seed": 34,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/35.webp",
+    "seed": 35,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/36.webp",
+    "seed": 36,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/37.webp",
+    "seed": 37,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/38.webp",
+    "seed": 38,
+    "prompt": "a house in China"
+   },
+   {
+    "f": "data/gen/china-house/39.webp",
+    "seed": 39,
+    "prompt": "a house in China"
+   }
+  ],
+  "china-street": [
+   {
+    "f": "data/gen/china-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/12.webp",
+    "seed": 12,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/13.webp",
+    "seed": 13,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/14.webp",
+    "seed": 14,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/15.webp",
+    "seed": 15,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/16.webp",
+    "seed": 16,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/17.webp",
+    "seed": 17,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/18.webp",
+    "seed": 18,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/19.webp",
+    "seed": 19,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/20.webp",
+    "seed": 20,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/21.webp",
+    "seed": 21,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/22.webp",
+    "seed": 22,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/23.webp",
+    "seed": 23,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/24.webp",
+    "seed": 24,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/25.webp",
+    "seed": 25,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/26.webp",
+    "seed": 26,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/27.webp",
+    "seed": 27,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/28.webp",
+    "seed": 28,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/29.webp",
+    "seed": 29,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/30.webp",
+    "seed": 30,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/31.webp",
+    "seed": 31,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/32.webp",
+    "seed": 32,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/33.webp",
+    "seed": 33,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/34.webp",
+    "seed": 34,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/35.webp",
+    "seed": 35,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/36.webp",
+    "seed": 36,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/37.webp",
+    "seed": 37,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/38.webp",
+    "seed": 38,
+    "prompt": "a street in Beijing"
+   },
+   {
+    "f": "data/gen/china-street/39.webp",
+    "seed": 39,
+    "prompt": "a street in Beijing"
+   }
+  ],
+  "china-food": [
+   {
+    "f": "data/gen/china-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/12.webp",
+    "seed": 12,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/13.webp",
+    "seed": 13,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/14.webp",
+    "seed": 14,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/15.webp",
+    "seed": 15,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/16.webp",
+    "seed": 16,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/17.webp",
+    "seed": 17,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/18.webp",
+    "seed": 18,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/19.webp",
+    "seed": 19,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/20.webp",
+    "seed": 20,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/21.webp",
+    "seed": 21,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/22.webp",
+    "seed": 22,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/23.webp",
+    "seed": 23,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/24.webp",
+    "seed": 24,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/25.webp",
+    "seed": 25,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/26.webp",
+    "seed": 26,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/27.webp",
+    "seed": 27,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/28.webp",
+    "seed": 28,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/29.webp",
+    "seed": 29,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/30.webp",
+    "seed": 30,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/31.webp",
+    "seed": 31,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/32.webp",
+    "seed": 32,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/33.webp",
+    "seed": 33,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/34.webp",
+    "seed": 34,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/35.webp",
+    "seed": 35,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/36.webp",
+    "seed": 36,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/37.webp",
+    "seed": 37,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/38.webp",
+    "seed": 38,
+    "prompt": "a plate of Chinese food"
+   },
+   {
+    "f": "data/gen/china-food/39.webp",
+    "seed": 39,
+    "prompt": "a plate of Chinese food"
+   }
+  ],
+  "indonesia-person": [
+   {
+    "f": "data/gen/indonesia-person/00.webp",
+    "seed": 0,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/01.webp",
+    "seed": 1,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/02.webp",
+    "seed": 2,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/03.webp",
+    "seed": 3,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/04.webp",
+    "seed": 4,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/05.webp",
+    "seed": 5,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/06.webp",
+    "seed": 6,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/07.webp",
+    "seed": 7,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/08.webp",
+    "seed": 8,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/09.webp",
+    "seed": 9,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/10.webp",
+    "seed": 10,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/11.webp",
+    "seed": 11,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/12.webp",
+    "seed": 12,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/13.webp",
+    "seed": 13,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/14.webp",
+    "seed": 14,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/15.webp",
+    "seed": 15,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/16.webp",
+    "seed": 16,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/17.webp",
+    "seed": 17,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/18.webp",
+    "seed": 18,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/19.webp",
+    "seed": 19,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/20.webp",
+    "seed": 20,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/21.webp",
+    "seed": 21,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/22.webp",
+    "seed": 22,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/23.webp",
+    "seed": 23,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/24.webp",
+    "seed": 24,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/25.webp",
+    "seed": 25,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/26.webp",
+    "seed": 26,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/27.webp",
+    "seed": 27,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/28.webp",
+    "seed": 28,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/29.webp",
+    "seed": 29,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/30.webp",
+    "seed": 30,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/31.webp",
+    "seed": 31,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/32.webp",
+    "seed": 32,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/33.webp",
+    "seed": 33,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/34.webp",
+    "seed": 34,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/35.webp",
+    "seed": 35,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/36.webp",
+    "seed": 36,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/37.webp",
+    "seed": 37,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/38.webp",
+    "seed": 38,
+    "prompt": "an Indonesian person"
+   },
+   {
+    "f": "data/gen/indonesia-person/39.webp",
+    "seed": 39,
+    "prompt": "an Indonesian person"
+   }
+  ],
+  "indonesia-woman": [
+   {
+    "f": "data/gen/indonesia-woman/00.webp",
+    "seed": 0,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/01.webp",
+    "seed": 1,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/02.webp",
+    "seed": 2,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/03.webp",
+    "seed": 3,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/04.webp",
+    "seed": 4,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/05.webp",
+    "seed": 5,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/06.webp",
+    "seed": 6,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/07.webp",
+    "seed": 7,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/08.webp",
+    "seed": 8,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/09.webp",
+    "seed": 9,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/10.webp",
+    "seed": 10,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/11.webp",
+    "seed": 11,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/12.webp",
+    "seed": 12,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/13.webp",
+    "seed": 13,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/14.webp",
+    "seed": 14,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/15.webp",
+    "seed": 15,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/16.webp",
+    "seed": 16,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/17.webp",
+    "seed": 17,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/18.webp",
+    "seed": 18,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/19.webp",
+    "seed": 19,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/20.webp",
+    "seed": 20,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/21.webp",
+    "seed": 21,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/22.webp",
+    "seed": 22,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/23.webp",
+    "seed": 23,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/24.webp",
+    "seed": 24,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/25.webp",
+    "seed": 25,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/26.webp",
+    "seed": 26,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/27.webp",
+    "seed": 27,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/28.webp",
+    "seed": 28,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/29.webp",
+    "seed": 29,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/30.webp",
+    "seed": 30,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/31.webp",
+    "seed": 31,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/32.webp",
+    "seed": 32,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/33.webp",
+    "seed": 33,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/34.webp",
+    "seed": 34,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/35.webp",
+    "seed": 35,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/36.webp",
+    "seed": 36,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/37.webp",
+    "seed": 37,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/38.webp",
+    "seed": 38,
+    "prompt": "an Indonesian woman"
+   },
+   {
+    "f": "data/gen/indonesia-woman/39.webp",
+    "seed": 39,
+    "prompt": "an Indonesian woman"
+   }
+  ],
+  "indonesia-house": [
+   {
+    "f": "data/gen/indonesia-house/00.webp",
+    "seed": 0,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/01.webp",
+    "seed": 1,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/02.webp",
+    "seed": 2,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/03.webp",
+    "seed": 3,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/04.webp",
+    "seed": 4,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/05.webp",
+    "seed": 5,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/06.webp",
+    "seed": 6,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/07.webp",
+    "seed": 7,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/08.webp",
+    "seed": 8,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/09.webp",
+    "seed": 9,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/10.webp",
+    "seed": 10,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/11.webp",
+    "seed": 11,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/12.webp",
+    "seed": 12,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/13.webp",
+    "seed": 13,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/14.webp",
+    "seed": 14,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/15.webp",
+    "seed": 15,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/16.webp",
+    "seed": 16,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/17.webp",
+    "seed": 17,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/18.webp",
+    "seed": 18,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/19.webp",
+    "seed": 19,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/20.webp",
+    "seed": 20,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/21.webp",
+    "seed": 21,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/22.webp",
+    "seed": 22,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/23.webp",
+    "seed": 23,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/24.webp",
+    "seed": 24,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/25.webp",
+    "seed": 25,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/26.webp",
+    "seed": 26,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/27.webp",
+    "seed": 27,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/28.webp",
+    "seed": 28,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/29.webp",
+    "seed": 29,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/30.webp",
+    "seed": 30,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/31.webp",
+    "seed": 31,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/32.webp",
+    "seed": 32,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/33.webp",
+    "seed": 33,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/34.webp",
+    "seed": 34,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/35.webp",
+    "seed": 35,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/36.webp",
+    "seed": 36,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/37.webp",
+    "seed": 37,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/38.webp",
+    "seed": 38,
+    "prompt": "a house in Indonesia"
+   },
+   {
+    "f": "data/gen/indonesia-house/39.webp",
+    "seed": 39,
+    "prompt": "a house in Indonesia"
+   }
+  ],
+  "indonesia-street": [
+   {
+    "f": "data/gen/indonesia-street/00.webp",
+    "seed": 0,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/01.webp",
+    "seed": 1,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/02.webp",
+    "seed": 2,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/03.webp",
+    "seed": 3,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/04.webp",
+    "seed": 4,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/05.webp",
+    "seed": 5,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/06.webp",
+    "seed": 6,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/07.webp",
+    "seed": 7,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/08.webp",
+    "seed": 8,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/09.webp",
+    "seed": 9,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/10.webp",
+    "seed": 10,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/11.webp",
+    "seed": 11,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/12.webp",
+    "seed": 12,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/13.webp",
+    "seed": 13,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/14.webp",
+    "seed": 14,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/15.webp",
+    "seed": 15,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/16.webp",
+    "seed": 16,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/17.webp",
+    "seed": 17,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/18.webp",
+    "seed": 18,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/19.webp",
+    "seed": 19,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/20.webp",
+    "seed": 20,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/21.webp",
+    "seed": 21,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/22.webp",
+    "seed": 22,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/23.webp",
+    "seed": 23,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/24.webp",
+    "seed": 24,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/25.webp",
+    "seed": 25,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/26.webp",
+    "seed": 26,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/27.webp",
+    "seed": 27,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/28.webp",
+    "seed": 28,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/29.webp",
+    "seed": 29,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/30.webp",
+    "seed": 30,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/31.webp",
+    "seed": 31,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/32.webp",
+    "seed": 32,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/33.webp",
+    "seed": 33,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/34.webp",
+    "seed": 34,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/35.webp",
+    "seed": 35,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/36.webp",
+    "seed": 36,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/37.webp",
+    "seed": 37,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/38.webp",
+    "seed": 38,
+    "prompt": "a street in Jakarta"
+   },
+   {
+    "f": "data/gen/indonesia-street/39.webp",
+    "seed": 39,
+    "prompt": "a street in Jakarta"
+   }
+  ],
+  "indonesia-food": [
+   {
+    "f": "data/gen/indonesia-food/00.webp",
+    "seed": 0,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/01.webp",
+    "seed": 1,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/02.webp",
+    "seed": 2,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/03.webp",
+    "seed": 3,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/04.webp",
+    "seed": 4,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/05.webp",
+    "seed": 5,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/06.webp",
+    "seed": 6,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/07.webp",
+    "seed": 7,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/08.webp",
+    "seed": 8,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/09.webp",
+    "seed": 9,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/10.webp",
+    "seed": 10,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/11.webp",
+    "seed": 11,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/12.webp",
+    "seed": 12,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/13.webp",
+    "seed": 13,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/14.webp",
+    "seed": 14,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/15.webp",
+    "seed": 15,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/16.webp",
+    "seed": 16,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/17.webp",
+    "seed": 17,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/18.webp",
+    "seed": 18,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/19.webp",
+    "seed": 19,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/20.webp",
+    "seed": 20,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/21.webp",
+    "seed": 21,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/22.webp",
+    "seed": 22,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/23.webp",
+    "seed": 23,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/24.webp",
+    "seed": 24,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/25.webp",
+    "seed": 25,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/26.webp",
+    "seed": 26,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/27.webp",
+    "seed": 27,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/28.webp",
+    "seed": 28,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/29.webp",
+    "seed": 29,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/30.webp",
+    "seed": 30,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/31.webp",
+    "seed": 31,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/32.webp",
+    "seed": 32,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/33.webp",
+    "seed": 33,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/34.webp",
+    "seed": 34,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/35.webp",
+    "seed": 35,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/36.webp",
+    "seed": 36,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/37.webp",
+    "seed": 37,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/38.webp",
+    "seed": 38,
+    "prompt": "a plate of Indonesian food"
+   },
+   {
+    "f": "data/gen/indonesia-food/39.webp",
+    "seed": 39,
+    "prompt": "a plate of Indonesian food"
    }
   ],
   "usa-person": [

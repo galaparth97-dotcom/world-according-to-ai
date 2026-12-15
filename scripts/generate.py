@@ -70,12 +70,18 @@ def generate(countries, n, model, steps, size):
         (PARTS / f"{c}.json").write_text(json.dumps({"model": model, "images": part}, indent=1))
 
 
-def merge():
-    images, model = {}, ""
+def merge(model="stabilityai/sd-turbo"):
+    """Rebuild the manifest from the image folders, so it always matches what is on disk."""
     for f in sorted(PARTS.glob("*.json")):
-        j = json.loads(f.read_text())
-        model = j.get("model", model)
-        images.update(j["images"])
+        model = json.loads(f.read_text()).get("model", model)
+    images = {}
+    for c in COUNTRIES:
+        for s in SUBJECTS:
+            key = f"{c}-{s}"
+            files = sorted((GEN / key).glob("*.webp"))
+            if files:
+                p = prompt_for(c, s)
+                images[key] = [{"f": f"data/gen/{key}/{f.name}", "seed": int(f.stem), "prompt": p} for f in files]
     manifest = {
         "model": model,
         "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
