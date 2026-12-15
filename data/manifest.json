@@ -1,6 +1,6 @@
 {
  "model": "stabilityai/sd-turbo",
- "generated": "2026-12-15T16:50:36+00:00",
+ "generated": "2026-12-14T22:43:11+00:00",
  "method": "Five neutral prompts per country as in Rest of World (2023); every seed kept.",
  "images": {
   "india-person": [
