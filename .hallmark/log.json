@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Photographic",
+  "theme": "atelier",
+  "axes": "light/roman-serif/cool",
+  "hero": "Settled",
+  "nav": "masthead",
+  "footer": "mast",
+  "imagery": "the product",
+  "photos": [],
+  "entry": "index.html",
+  "sections": [
+   "Hero (average print)",
+   "Plates",
+   "Studio (contact sheet)",
+   "Pinned (The Average)",
+   "Showcase (Reality Check)",
+   "Index (Archive)",
+   "Map (Atlas)",
+   "Figures + dot field + stories (Research)",
+   "Pinned (Loop ring)",
+   "Long document (Method)",
+   "Footer mast"
+  ],
+  "signature": "the pixel average of forty outputs, matted as a print in the hero",
+  "waived": [],
+  "prompt": "an interactive research exhibition about AI image stereotypes for a Data and Society lecture",
+  "date": "2026-12-22"
+ }
+]

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The World, According to a Machine</title>
+<meta name="description" content="An investigation into how artificial intelligence imagines people, places and cultures, and what those images reveal about the data behind the machine.">
+<meta name="theme-color" content="#EFEBE5">
+<link rel="preload" href="../assets/fonts/sentient-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/vendor/lenis.css">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#studio">Skip to the Studio</a>
+<canvas id="air" class="air" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="container top-in">
+    <nav aria-label="Sections" class="nav-l"><ol class="nav" id="nav">
+      <li><a href="#top" data-n="01">Introduction</a></li>
+      <li><a href="#studio" data-n="02">Studio</a></li>
+      <li><a href="#reality" data-n="03">Reality Check</a></li>
+      <li><a href="#archive" data-n="04">Archive</a></li>
+    </ol></nav>
+    <a class="brand" href="#top">The World According to AI</a>
+    <nav aria-label="More sections" class="nav-r"><ol class="nav">
+      <li><a href="#atlas" data-n="05">Atlas</a></li>
+      <li><a href="#research" data-n="06">Research</a></li>
+      <li><a href="#loop" data-n="07">The Loop</a></li>
+      <li><a href="#method" data-n="08">Method</a></li>
+    </ol></nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navsheet">Index <b id="menuNo">01</b>/08</button>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+<div class="navsheet" id="navsheet" data-lenis-prevent></div>
+
+<main>
+<!-- 01 COVER -->
+<section id="top" class="hero">
+  <div class="container">
+    <div class="cover-meta mono"><span>Excavating AI</span><span>Data &amp; Society</span><span>An investigation in eight parts</span><span id="coverCount">6 countries, 30 prompts</span></div>
+    <div class="cover">
+      <div class="cover-text">
+        <h1 class="mast" aria-label="The world, according to a machine.">
+          <span class="l" aria-hidden="true"><span>The world,</span></span>
+          <span class="l" aria-hidden="true"><span>according to</span></span>
+          <span class="l" aria-hidden="true"><span>a machine.</span></span>
+        </h1>
+        <p class="lead hero-lede">An investigation into how artificial intelligence imagines people, places and cultures, and what those images reveal about the data behind the machine.</p>
+        <div class="invite">
+          <label class="mono" for="heroAsk">Name a place, and see how the machine pictures it</label>
+          <form id="heroForm" autocomplete="off">
+            <input class="ask" id="heroAsk" list="promptList" placeholder="a house in Nigeria">
+            <button class="btn" type="submit">Open the experiment</button>
+          </form>
+          <p class="cap">Thirty prompts were run in advance. Your words open the closest one in the Studio.</p>
+        </div>
+      </div>
+      <div class="collage" id="collage"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATES -->
+<section class="plates-sec" aria-labelledby="platesHead">
+  <div class="container">
+    <div class="plates-head">
+      <h2 class="mono" id="platesHead">Plates I–VI. Six countries, as one image model pictures them</h2>
+      <p class="mono muted">Developing <b class="acc" id="plateNo">I</b> / VI</p>
+    </div>
+    <div class="plate-row" id="plates"></div>
+  </div>
+</section>
+
+<!-- 02 STUDIO -->
+<section id="studio" class="part studio paper-2">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">02</span>The Studio</span><span id="expHead">Experiment 001 / 030</span></div>
+    <div class="studio-grid">
+      <div class="side">
+        <h2 class="display">What does a place look like to a machine?</h2>
+        <div class="exp-input">
+          <label class="mono" for="ask">Enter your research prompt</label>
+          <form id="askForm" autocomplete="off">
+            <input class="ask" id="ask" list="promptList" placeholder="a house in Nigeria">
+            <button class="btn" type="submit">Run</button>
+          </form>
+          <p class="note" id="note" aria-live="polite"></p>
+        </div>
+        <div class="finding" id="finding"></div>
+      </div>
+      <div class="sheet-col">
+        <div class="sheet-head">
+          <p class="mono"><span id="sheetCount">16</span> visual outputs <span class="acc">stored, not live</span></p>
+          <div class="sheet-actions">
+            <button class="link-btn" id="resample">Another 16</button>
+            <button class="link-btn" id="toAverage">See the average</button>
+          </div>
+        </div>
+        <div class="sheet">
+          <div class="sheet-grid" id="sheet"></div>
+          <div class="sheet-foot mono"><span id="sheetModel">Model</span><span>Click a frame to inspect and tag it</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="studio-low">
+      <div class="index">
+        <p class="mono">Experiment index <span class="muted">a dot marks tagged experiments</span></p>
+        <table id="expIndex"></table>
+      </div>
+      <div class="obs-wrap">
+        <p class="mono" id="obsExp">Experiment 001</p>
+        <ul class="obs-list" id="obs"></ul>
+        <p class="cap">Tag what you see in each frame. Counts add up per experiment and are kept in this browser only; this prototype has no server, so it cannot pool a class tally. To pool results, everyone downloads their file and you combine them.</p>
+        <p><button class="link-btn" id="export">Download observations (CSV)</button></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02.1 THE AVERAGE -->
+<section id="average" class="part average">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">02.1</span>The Average</span><span><span id="avN">40</span> outputs, one picture</span></div>
+    <div class="av-intro">
+      <h2 class="display">Forty images, one face.</h2>
+      <p class="lead">Every pixel below is the mean of the same pixel in all <span id="avN2">40</span> stored outputs for one prompt. Whatever varies between images washes out into grey. Whatever the model repeats, every time, survives.</p>
+    </div>
+    <div class="av-pick">
+      <div class="rail" id="avCountry" role="group" aria-label="Country"></div>
+      <div class="chips" id="avSubject" role="group" aria-label="Prompt"></div>
+    </div>
+  </div>
+  <div class="av-pin" id="avPin">
+    <div class="av-stage container">
+      <div class="av-stack" id="avStack" aria-hidden="true"></div>
+      <p class="av-say" aria-hidden="true"><span class="display">What varies, fades.<br>What repeats, stays.</span><span class="mono muted">40 seeds / 1 pixel average / nothing selected</span></p>
+      <figure class="av-comp">
+        <div class="mat stock"><div class="ph-box" id="avComposite"></div></div>
+        <figcaption class="wall"><span class="lab">Pixel average / AI output</span><span class="wall-t" id="avPrompt"></span><span class="cap" id="avNote"></span><button class="link-btn" id="avOpen">Open these frames in the Studio</button></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 REALITY CHECK -->
+<section id="reality" class="part paper-2">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">03</span>Reality Check</span><span>AI output against a documented photograph</span></div>
+    <div class="rc-intro">
+      <h2 class="display">The prompt, and one ordinary day.</h2>
+      <p class="lead">On the left, what the model returned for a neutral prompt. On the right, a photograph from Dollar Street, where photographers document the same subjects in real households and record each household’s income. Drag the handle to move between them.</p>
+    </div>
+    <div class="rc-pick">
+      <div class="grp" id="rcCountry" role="group" aria-label="Country"></div>
+      <div class="grp" id="rcSubject" role="group" aria-label="Subject"></div>
+    </div>
+  </div>
+  <div class="container wide">
+    <div class="canvas" id="canvas">
+      <div class="side-b" id="rcB"></div>
+      <div class="side-a" id="rcA"></div>
+      <div class="tagl" id="rcLabA"></div>
+      <div class="tagr" id="rcLabB"></div>
+      <div class="divider"></div>
+      <div class="handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></div>
+      <input type="range" min="0" max="100" value="50" id="rcRange" aria-label="Move between the AI output and the photograph">
+    </div>
+  </div>
+  <div class="container">
+    <div class="rc-foot">
+      <p class="cap" id="rcCaveat"></p>
+      <div class="rc-actions">
+        <button class="link-btn" id="rcNext">Another pairing</button>
+        <button class="link-btn" id="rcNotes" aria-expanded="false" aria-controls="notes">Notes</button>
+      </div>
+    </div>
+    <div class="notes" id="notes" hidden></div>
+  </div>
+</section>
+
+<!-- 04 ARCHIVE -->
+<section id="archive" class="part">
+  <span id="wild"></span>
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">04</span>Archive</span><span>What people actually typed</span></div>
+    <div class="ar-intro">
+      <h2 class="display">Two million prompts. These name a country.</h2>
+      <p class="lead">DiffusionDB collects 2 million images that people made with Stable Diffusion in 2022, together with the words they typed. These records are the ones that name one of the six countries, shown with the image the model returned.</p>
+    </div>
+    <div class="ar-grid">
+      <div class="ar-rail">
+        <p class="mono">Country</p>
+        <ul id="arCountries"></ul>
+        <div class="themes">
+          <p class="mono">Theme <span class="muted">keyword match</span></p>
+          <div id="arThemes" class="chips"></div>
+        </div>
+      </div>
+      <div class="ar-main">
+        <article class="record" id="record" aria-live="polite"></article>
+      </div>
+    </div>
+    <div class="related">
+      <p class="mono">Related records <span class="muted" id="relCount"></span></p>
+      <div class="rel-row" id="related"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ATLAS -->
+<section id="atlas" class="part paper-2">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">05</span>Atlas</span><span>An atlas of clichés</span></div>
+    <h2 class="display at-head">An atlas of clichés.</h2>
+    <div class="at-grid">
+      <div class="at-map">
+        <div id="map" role="group" aria-label="World map. The six study countries can be selected."></div>
+        <p class="mono muted at-note">Select a highlighted country / Equal Earth projection / Natural Earth boundaries</p>
+        <div class="at-list chips" id="atList" role="group" aria-label="Study countries"></div>
+      </div>
+      <aside class="at-panel stock" id="atPanel" aria-live="polite"></aside>
+    </div>
+    <div class="at-cmp" id="atCmp" hidden></div>
+  </div>
+</section>
+
+<!-- 06 RESEARCH -->
+<section id="research" class="part">
+  <span id="why"></span>
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">06</span>Research</span><span>Why the machine sees postcards</span></div>
+    <div class="rs-intro">
+      <h2 class="display">Why the machine sees postcards.</h2>
+      <p class="lead dropcap">Image models learn from billions of captioned pictures scraped from the web, and they reproduce the most frequent pattern. Photos captioned with a country’s name are often travel or news photos, so ordinary daily life is rare in what the model learns.</p>
+    </div>
+    <div class="laion" id="laion">
+      <div class="mono">Dataset / LAION-5B<a class="fn" href="#ref-2">2</a></div>
+      <div class="laion-total"><span class="big-num num" data-count="5.85" data-dec="2">5.85</span><span class="h3 serif-l">billion image–text pairs</span></div>
+      <div class="laion-blocks">
+        <div class="lb-block en"><p class="mono">English</p><p class="big-num num" data-count="2.32" data-dec="1">2.3B</p><div class="lb-bar"><i data-w="39.7"></i></div><p class="cap">39.7% of all pairs</p></div>
+        <div class="lb-block ot"><p class="mono">100+ other languages</p><p class="big-num num" data-count="2.26" data-dec="1">2.3B</p><div class="lb-bar"><i data-w="38.6"></i></div><p class="cap">38.6%, shared by every other language</p></div>
+        <div class="lb-block no"><p class="mono">No language assigned</p><p class="big-num num" data-count="1.27" data-dec="1">1.3B</p><div class="lb-bar"><i data-w="21.7"></i></div><p class="cap">21.7%, where no language could be detected</p></div>
+      </div>
+      <div class="dots-wrap">
+        <canvas id="dots" role="img" aria-label="5,850 dots, one per million LAION-5B image–text pairs: 2,320 English, 2,260 in other languages, 1,270 with no language detected."></canvas>
+        <div class="dots-key mono"><span><i class="k en"></i>English</span><span><i class="k ot"></i>100+ other languages</span><span><i class="k no"></i>No language detected</span><span class="muted">1 dot = 1 million pairs</span></div>
+      </div>
+    </div>
+    <div id="stories"></div>
+  </div>
+</section>
+
+<!-- 07 LOOP -->
+<section id="loop" class="part paper-2">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">07</span>The Loop</span><span>Today’s cliché, tomorrow’s training data</span></div>
+    <div class="lp-intro">
+      <h2 class="display">Today’s cliché, tomorrow’s training data.</h2>
+      <p class="lead">Generated images are sold as stock, used by designers in real products, and can be scraped into the training data of the next model.</p>
+    </div>
+    <div class="lp-pin" id="lpPin">
+      <div class="lp-visual">
+        <div class="lp-stick">
+          <svg class="lp-ring" id="lpSvg" viewBox="-70 -40 540 480" aria-hidden="true">
+            <circle class="track" id="lpTrack" cx="200" cy="200" r="150"/>
+            <circle class="fill" id="lpFill" cx="200" cy="200" r="150" transform="rotate(-90 200 200)"/>
+            <g id="lpNodes"></g>
+          </svg>
+          <p class="mono muted lp-note">Conceptual feedback loop, not a claim that every generated image enters a training dataset.</p>
+        </div>
+      </div>
+      <ol class="lp-stages" id="stages"></ol>
+    </div>
+    <div class="lp-after">
+      <div class="stock-chart">
+        <p class="mono">AI images on Adobe Stock / share of the whole library</p>
+        <div class="bars" id="bars"></div>
+        <p class="cap">Contributor Robert Kneschke’s tracking, via PetaPixel<a class="fn" href="#ref-5">5</a>; 14% via Bloomberg<a class="fn" href="#ref-6">6</a>. Adobe disputes the exact 2025 share.</p>
+      </div>
+      <div class="concl">
+        <p class="statement">Each pass through the loop starts from the last pass’s most common pictures.</p>
+        <p class="body">Models trained on their own output lose rare details first<a class="fn" href="#ref-7">7</a>. For pictures of the world, the rare details are the ordinary lives these images leave out, so the loop narrows what “a house in Nigeria” can look like unless people intervene.</p>
+        <ol class="recs">
+          <li><b>Specify</b><span class="cap">Name the era, place, people and situation in the prompt instead of relying on the default.</span></li>
+          <li><b>Audit the set</b><span class="cap">Generate in batches and review the images side by side, as Rest of World did.</span></li>
+          <li><b>Source it</b><span class="cap">Where representation matters, use credited local photography and keep AI labels attached.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 METHOD -->
+<section id="method" class="part method">
+  <div class="container">
+    <div class="runhead mono"><span><span class="no">08</span>Method</span><span>Sources and methodology</span></div>
+    <div class="m-grid">
+      <nav class="toc" aria-label="Method contents">
+        <p class="mono">Contents</p>
+        <ol>
+          <li><a href="#m1">§1 Research method</a></li>
+          <li><a href="#m2">§2 Datasets</a></li>
+          <li><a href="#m3">§3 Disclosures</a></li>
+          <li><a href="#m4">§4 Limitations</a></li>
+          <li><a href="#m5">§5 Credits</a></li>
+          <li><a href="#m6">§6 References</a></li>
+        </ol>
+      </nav>
+      <div class="doc" id="doc"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="foot-mark">The World According to AI</p>
+    <div class="foot-cols">
+      <ol class="foot-nav">
+        <li><a href="#studio">Studio</a></li><li><a href="#average">The Average</a></li><li><a href="#reality">Reality Check</a></li><li><a href="#archive">Archive</a></li>
+        <li><a href="#atlas">Atlas</a></li><li><a href="#research">Research</a></li><li><a href="#loop">The Loop</a></li><li><a href="#method">Method</a></li>
+      </ol>
+      <p class="cap">Made for the Data &amp; Society lecture “Excavating AI”. Not affiliated with Rest of World.</p>
+      <p><a class="link-btn" href="#top">Back to the cover</a></p>
+    </div>
+  </div>
+</footer>
+
+<datalist id="promptList"></datalist>
+
+<div class="dlg" id="insp" role="dialog" aria-modal="true" aria-labelledby="inspTitle" data-lenis-prevent></div>
+<div class="dlg" id="cmpDlg" role="dialog" aria-modal="true" aria-label="Comparison" data-lenis-prevent></div>
+<div class="pop" id="pop" role="tooltip" hidden></div>
+<div class="tip mono" id="tip" hidden></div>
+<div class="tray" id="tray"><span class="mono" id="trayTxt"></span><button class="link-btn inv" id="trayOpen">Compare</button><button class="link-btn inv" id="trayClear">Clear</button></div>
+
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/SplitText.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script src="site.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
