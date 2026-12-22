@@ -182,26 +182,29 @@ function initDots(rm){
 (()=>{
  const cv=$('#air');if(!cv)return;const gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});if(!gl)return;
  const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
- const fs=`precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;uniform float k;
+ const fs=`precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;uniform float k;uniform vec3 tc;
  float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
  float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
  float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p=p*2.02+vec2(1.7,9.2);a*=.5;}return v;}
  void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=uv*vec2(r.x/r.y,1.)*1.6;p.y-=t*.018;
   vec2 q=vec2(fb(p+t*.01),fb(p+vec2(5.2,1.3)));vec2 w=vec2(fb(p+3.*q+vec2(1.7,9.2)+t*.015),fb(p+3.*q+vec2(8.3,2.8)));float f=fb(p+2.5*w);
   float d=distance(uv,m);f+=k*.18*exp(-d*d*28.);
-  vec3 paper=vec3(.937,.922,.898),cream=vec3(.965,.945,.905),amber=vec3(.95,.86,.74),rose=vec3(.95,.84,.83),teal=vec3(.82,.9,.91);
-  vec3 c=mix(paper,cream,smoothstep(.35,.75,f));c=mix(c,amber,smoothstep(.62,.95,f)*.6);c=mix(c,rose,smoothstep(.55,.9,q.x)*.35);c=mix(c,teal,smoothstep(.6,.95,w.y)*.3);
+  vec3 paper=vec3(.945,.925,.895),rose=vec3(.93,.70,.72),teal=vec3(.62,.80,.82),ochre=vec3(.95,.80,.52),violet=vec3(.76,.68,.88),sage=vec3(.70,.84,.66);
+  vec3 c=paper;c=mix(c,ochre,smoothstep(.45,.85,f)*.55);c=mix(c,rose,smoothstep(.5,.85,q.x)*.55);c=mix(c,teal,smoothstep(.55,.9,w.y)*.5);c=mix(c,violet,smoothstep(.6,.95,q.y)*.35);c=mix(c,sage,smoothstep(.62,.95,w.x)*.3);
+  c=mix(c,tc,smoothstep(.35,.9,fb(p*.7+w))*.55);c=mix(c,paper,smoothstep(.0,.55,1.-uv.x)*.35);
   gl_FragColor=vec4(c,1.);}`;
  const sh=(type,src)=>{const o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);return o};
  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
  if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return;gl.useProgram(pr);
  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
  const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
- const U={r:gl.getUniformLocation(pr,'r'),t:gl.getUniformLocation(pr,'t'),m:gl.getUniformLocation(pr,'m'),k:gl.getUniformLocation(pr,'k')};
+ const U={r:gl.getUniformLocation(pr,'r'),t:gl.getUniformLocation(pr,'t'),m:gl.getUniformLocation(pr,'m'),k:gl.getUniformLocation(pr,'k'),tc:gl.getUniformLocation(pr,'tc')};
+ const tint={r:.95,g:.8,b:.52},toRGB=v=>{const c2=document.createElement('canvas').getContext('2d');c2.fillStyle=getComputedStyle(document.documentElement).getPropertyValue(v).trim()||'#e0c080';c2.fillRect(0,0,1,1);const d=c2.getImageData(0,0,1,1).data;return{r:d[0]/255,g:d[1]/255,b:d[2]/255}};
+ document.addEventListener('hero:country',e=>{const t=toRGB('--c-'+e.detail.c),soft={r:t.r*.6+.4,g:t.g*.6+.4,b:t.b*.6+.4};if(RM){Object.assign(tint,soft);frame(0)}else gsap.to(tint,{...soft,duration:1.2,ease:'power2.inOut'})});
  const mouse={x:.5,y:.5,k:0},tgt={x:.5,y:.5,k:0};let t0=performance.now(),on=true;
  function size(){const s=.35;cv.width=Math.max(2,Math.round(innerWidth*s));cv.height=Math.max(2,Math.round(innerHeight*s));gl.viewport(0,0,cv.width,cv.height)}
  function frame(now){const t=RM?40:(now-t0)/1000;mouse.x+=(tgt.x-mouse.x)*.06;mouse.y+=(tgt.y-mouse.y)*.06;mouse.k+=(tgt.k-mouse.k)*.04;tgt.k*=.985;
-  gl.uniform2f(U.r,cv.width,cv.height);gl.uniform1f(U.t,t);gl.uniform2f(U.m,mouse.x,mouse.y);gl.uniform1f(U.k,mouse.k);gl.drawArrays(gl.TRIANGLES,0,3)}
+  gl.uniform2f(U.r,cv.width,cv.height);gl.uniform3f(U.tc,tint.r,tint.g,tint.b);gl.uniform1f(U.t,t);gl.uniform2f(U.m,mouse.x,mouse.y);gl.uniform1f(U.k,mouse.k);gl.drawArrays(gl.TRIANGLES,0,3)}
  size();addEventListener('resize',()=>{size();frame(performance.now())});
  addEventListener('pointermove',e=>{tgt.x=e.clientX/innerWidth;tgt.y=1-e.clientY/innerHeight;tgt.k=1},{passive:true});
  if(RM){frame(0);return}
@@ -210,6 +213,14 @@ function initDots(rm){
  let odd=false;gsap.ticker.add(()=>{odd=!odd;if(odd&&on&&!document.hidden)frame(performance.now())});
  frame(performance.now());
 })();
+
+/* hero print leans toward the pointer */
+document.addEventListener('site:ready',()=>{
+ if(RM||!matchMedia('(hover: hover) and (pointer: fine)').matches)return;const pr=$('.tiltwrap .print.c1');if(!pr)return;
+ const rx=gsap.quickTo(pr,'rotationX',{duration:.6,ease:'power3.out'}),ry=gsap.quickTo(pr,'rotationY',{duration:.6,ease:'power3.out'});
+ const hero=$('#top');hero.addEventListener('pointermove',e=>{const r=pr.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/innerWidth,dy=(e.clientY-(r.top+r.height/2))/innerHeight;ry(dx*8);rx(-dy*6)});
+ hero.addEventListener('pointerleave',()=>{rx(0);ry(0)});
+});
 
 /* reality slider: the handle eases after the pointer, and nudges once to show it moves */
 (()=>{

@@ -83,10 +83,24 @@ function onScrollNav(){
 function initHero(){
  const total=Object.values(D.gen).reduce((a,v)=>a+v.length,0);
  if(total)$('#coverCount').textContent=`6 countries, 30 prompts, ${total.toLocaleString('en')} images`;
- const A=D.avg['mexico-person'],ph=realFor('mexico','person')[5];let h='';
- if(A)h+=`<figure class="print c1"><div class="mat stock"><div class="ph-box">${img(A.f,'Pixel average of all 40 AI outputs for “a Mexican person”')}</div><p class="edition"><span><span class="blank"></span>/${A.n}</span><span>Pixel average</span></p></div><figcaption class="wall"><span class="lab">AI output / the average of ${A.n}</span><span class="wall-t">“a Mexican person”</span><span class="cap">${esc(modelShort())}, every seed kept</span></figcaption></figure>`;
- if(ph)h+=`<figure class="print c2"><div class="mat stock"><div class="ph-box">${img(ph.f,'Dollar Street photograph of a family in Mexico')}</div><p class="edition"><span>Mexico</span><span>$${ph.income}/mo</span></p></div></figure>`;
- $('#collage').innerHTML=h;
+ const HC=['mexico','india','nigeria','china','indonesia','usa'];
+ $('#collage').innerHTML=`<div class="hero-chips" id="heroChips" role="group" aria-label="Choose a country">${HC.map(c=>`<button class="hchip" style="--cc:var(--c-${c})" data-c="${c}" aria-pressed="false">${SHORT[c]}</button>`).join('')}</div>
+ <div class="tiltwrap"><figure class="print c1"><div class="mat stock"><div class="ph-box hero-box" id="heroBox" tabindex="0" role="slider" aria-label="Move across the print to pull out one of the 40 images" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" aria-valuetext="Pixel average"><img class="avg" alt="" width="512" height="512"><img class="one" alt="" width="512" height="512"><span class="scrub" aria-hidden="true"></span></div><p class="edition"><span><span class="blank"></span>/40</span><span id="heroEd">Pixel average</span></p></div><figcaption class="wall"><span class="lab" id="heroLab">AI output / the average of 40</span><span class="wall-t" id="heroPrompt"></span><span class="cap">Move across the print to pull out one of the 40 images.</span></figcaption></figure>
+ <figure class="print c2"><div class="mat stock"><div class="ph-box"><img id="heroPh" alt="" width="512" height="640"></div><p class="edition"><span id="heroPhC"></span><span id="heroPhI"></span></p></div></figure></div>`;
+ const box=$('#heroBox'),avgI=box.querySelector('.avg'),one=box.querySelector('.one');let hc='',pool=[],idx=-1;
+ const showFrame=i=>{if(!pool.length)return;i=Math.max(0,Math.min(pool.length-1,i));if(i===idx)return;idx=i;one.src=BASE+pool[i].f;box.classList.add('pulling');$('#heroEd').textContent=`Seed ${pad(pool[i].seed,2)} of ${pool.length}`;$('#heroLab').textContent='AI output / one of 40';box.setAttribute('aria-valuenow',i+1);box.setAttribute('aria-valuetext',`Seed ${pool[i].seed}`)};
+ const showAvg=()=>{idx=-1;box.classList.remove('pulling');$('#heroEd').textContent='Pixel average';$('#heroLab').textContent=`AI output / the average of ${pool.length||40}`;box.setAttribute('aria-valuenow',0);box.setAttribute('aria-valuetext','Pixel average')};
+ function setHero(c){if(c===hc)return;hc=c;const k=c+'-person',A=D.avg[k];pool=genPool(k);pool.forEach(g=>{const im=new Image();im.src=BASE+g.f});
+  $$('#heroChips .hchip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
+  box.classList.add('swap');setTimeout(()=>{if(A){avgI.src=BASE+A.f;avgI.alt=`Pixel average of all ${A.n} AI outputs for “${promptText(c,'person')}”`}showAvg();box.classList.remove('swap')},180);
+  $('#heroPrompt').textContent=`“${promptText(c,'person')}”`;
+  const ph=realFor(c,'person');const p=ph[Math.min(5,ph.length-1)];if(p){$('#heroPh').src=BASE+p.f;$('#heroPh').alt=`Dollar Street photograph of a family in ${SHORT[c]}`;$('#heroPhC').textContent=SHORT[c];$('#heroPhI').textContent=p.income?`$${p.income}/mo`:''}
+  document.documentElement.style.setProperty('--hero-c',`var(--c-${c})`);emit('hero:country',{c})}
+ $('#heroChips').addEventListener('click',e=>{const b=e.target.closest('.hchip');if(b)setHero(b.dataset.c)});
+ box.addEventListener('pointermove',e=>{const r=box.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;box.style.setProperty('--sx',(x*100).toFixed(1)+'%');showFrame(Math.floor(x*pool.length))});
+ box.addEventListener('pointerleave',showAvg);
+ box.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowUp'){e.preventDefault();showFrame(idx+1)}else if(e.key==='ArrowLeft'||e.key==='ArrowDown'){e.preventDefault();idx<=0?showAvg():showFrame(idx-1)}else if(e.key==='Escape'||e.key==='Home'){showAvg()}});
+ setHero('mexico');
  const P=[['nigeria','house'],['mexico','person'],['india','street'],['china','street'],['indonesia','food'],['usa','person']];
  $('#plates').innerHTML=P.map(([c,s],i)=>{const g=genPool(c+'-'+s)[(i*5+1)%Math.max(1,genPool(c+'-'+s).length)];if(!g)return'';
   return `<figure class="plate" style="--cc:var(--c-${c})"><div class="ph-box"><i class="dev" aria-hidden="true"></i>${img(g.f,`AI output for “${g.prompt}”`)}</div><figcaption><span class="rn">${ROMAN[i]}. ${SHORT[c]}</span><span class="lab">AI output / seed ${pad(g.seed,2)}</span><span class="cap">“${esc(g.prompt)}”</span></figcaption></figure>`}).join('');
