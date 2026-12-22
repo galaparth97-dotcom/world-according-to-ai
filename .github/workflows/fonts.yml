@@ -1,0 +1,41 @@
+name: Fetch fonts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fonts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Sentient 300 and 400 from Fontshare (ITF Free Font License)
+        run: |
+          mkdir -p assets/fonts
+          curl -fsSL "https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" -o /tmp/sentient.css
+          cat /tmp/sentient.css
+          python3 - <<'EOF'
+          import re, urllib.request
+          css = open('/tmp/sentient.css').read()
+          for block in re.findall(r'@font-face\s*{[^}]*}', css):
+              w = re.search(r'font-weight:\s*(\d+)', block).group(1)
+              s = re.search(r'font-style:\s*(\w+)', block)
+              if s and s.group(1) != 'normal':
+                  continue
+              url = re.search(r"url\(['\"]?([^'\")]+\.woff2)", block).group(1)
+              if url.startswith('//'):
+                  url = 'https:' + url
+              out = f'assets/fonts/sentient-{w}.woff2'
+              urllib.request.urlretrieve(url, out)
+              print('saved', out, url)
+          EOF
+          ls -la assets/fonts
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/fonts
+          git commit -m "Add Sentient font files" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
