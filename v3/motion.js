@@ -14,9 +14,10 @@ const OUT='expo.out',OUT3='power3.out',IO='power3.inOut';
 
 /* ---------- smooth scroll ---------- */
 document.documentElement.style.scrollBehavior='auto';
-const lenis=new Lenis({autoRaf:false,anchors:{offset:-64,duration:1.1},stopInertiaOnNavigate:true});
+const lenis=new Lenis({autoRaf:false,lerp:0.085,wheelMultiplier:0.9,anchors:{offset:-80,duration:1.2},stopInertiaOnNavigate:true});
 window.lenis=lenis;
 lenis.on('scroll',ScrollTrigger.update);
+const progEl=document.getElementById('prog');lenis.on('scroll',({progress})=>{if(progEl)progEl.style.transform=`scaleX(${(progress||0).toFixed(4)})`});
 gsap.ticker.add(t=>lenis.raf(t*1000));
 gsap.ticker.lagSmoothing(0);
 document.addEventListener('dlg:open',e=>{lenis.stop();flipIn(e.detail)});
@@ -78,12 +79,21 @@ document.addEventListener('site:ready',async()=>{
      onUpdate:s=>{const n=Math.min(5,Math.floor(s.progress*6.0001));const el=$('#plateNo');if(el&&el.textContent!==ROMAN[n])el.textContent=ROMAN[n]}}});
    plates.forEach((p,i)=>{const box=p.querySelector('.ph-box'),im=box.querySelector('img');
     tl.fromTo(box,{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'power2.out',duration:.6},i*.42)
-      .fromTo(im,{filter:'grayscale(1) contrast(.8) brightness(1.3)',scale:1.14},{filter:'grayscale(0) contrast(1) brightness(1)',scale:1,ease:'power1.out',duration:1},i*.42)
+      .fromTo(box.querySelector('.dev'),{opacity:1},{opacity:0,ease:'power1.out',duration:1},i*.42).fromTo(im,{scale:1.12},{scale:1,ease:'power1.out',duration:1},i*.42)
       .from(p.querySelector('figcaption'),{opacity:0,y:8,duration:.35},i*.42+.3)});
   }
 
   /* reality check: the canvas opens from a slit to full width */
   if(desk&&!rm)gsap.fromTo('#canvas',{clipPath:'inset(0% 36% 0% 36%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',scrollTrigger:{trigger:'#canvas',start:'top 92%',end:'top 22%',scrub:true}});
+
+  /* active section in the nav, from cached triggers instead of per-frame reads */
+  const SEC=['top','studio','reality','archive','atlas','research','loop','method'];
+  SEC.forEach((id,i)=>{const el=document.getElementById(id);if(!el)return;ScrollTrigger.create({trigger:el,start:'top 40%',end:'bottom 40%',onToggle:s=>{if(!s.isActive)return;$$('.nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+id));const n=$('#menuNo');if(n)n.textContent=String(i+1).padStart(2,'0')}})});
+  /* the loop: one panel active at a time, the ring fills with the scroll */
+  const fp=$('#lpFill');if(fp){const L=fp.getTotalLength();fp.style.strokeDasharray=L;fp.style.strokeDashoffset=rm?0:L;
+   if(!rm)gsap.to(fp,{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#lpPin',start:'top 55%',end:'bottom 55%',scrub:true}});
+   $$('.stage').forEach((st,i)=>ScrollTrigger.create({trigger:st,start:'top 55%',end:'bottom 55%',onToggle:s=>{if(!s.isActive)return;$$('.stage').forEach((x,j)=>x.classList.toggle('on',j===i));$$('#lpNodes .nd').forEach((n,j)=>n.classList.toggle('on',j===i))}}));
+   const first=$('.stage');first&&first.classList.add('on');const n0=$('#lpNodes .nd');n0&&n0.classList.add('on')}
 
   /* dot field */
   initDots(rm);
@@ -158,7 +168,7 @@ document.addEventListener('average:render',()=>{if(!ready)return;buildAverage();
 function initDots(rm){
  const cv=$('#dots');if(!cv||cv.dataset.on)return;cv.dataset.on=1;
  const COLS=117,ROWS=50,N=5850,EN=2320,OT=2260,ctx=cv.getContext('2d');
- const css=getComputedStyle(document.documentElement),col={en:css.getPropertyValue('--color-accent').trim(),ot:css.getPropertyValue('--color-ink').trim(),no:css.getPropertyValue('--color-muted').trim(),off:css.getPropertyValue('--color-paper-3').trim()};
+ const css=getComputedStyle(document.documentElement),probe=v=>{const d=document.createElement('i');d.style.color=`var(${v})`;document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c},col={en:probe('--data-en'),ot:probe('--data-ot'),no:probe('--data-no'),off:probe('--color-paper-3')};
  let lit=-1,W=0;
  function size(){const w=cv.parentElement.clientWidth,dpr=Math.min(2,devicePixelRatio||1);W=w;const h=Math.round(w/COLS*ROWS);cv.width=w*dpr;cv.height=h*dpr;cv.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);draw(lit<0?0:lit,true)}
  function draw(n,force){if(n===lit&&!force)return;lit=n;const c=W/COLS,d=Math.max(1.5,c*.62),o=(c-d)/2;ctx.clearRect(0,0,W,c*ROWS);
@@ -179,8 +189,8 @@ function initDots(rm){
  void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=uv*vec2(r.x/r.y,1.)*1.6;p.y-=t*.018;
   vec2 q=vec2(fb(p+t*.01),fb(p+vec2(5.2,1.3)));vec2 w=vec2(fb(p+3.*q+vec2(1.7,9.2)+t*.015),fb(p+3.*q+vec2(8.3,2.8)));float f=fb(p+2.5*w);
   float d=distance(uv,m);f+=k*.18*exp(-d*d*28.);
-  vec3 paper=vec3(.937,.922,.898),cream=vec3(.965,.945,.905),amber=vec3(.93,.87,.78);
-  vec3 c=mix(paper,cream,smoothstep(.35,.75,f));c=mix(c,amber,smoothstep(.62,.95,f)*.55);
+  vec3 paper=vec3(.937,.922,.898),cream=vec3(.965,.945,.905),amber=vec3(.95,.86,.74),rose=vec3(.95,.84,.83),teal=vec3(.82,.9,.91);
+  vec3 c=mix(paper,cream,smoothstep(.35,.75,f));c=mix(c,amber,smoothstep(.62,.95,f)*.6);c=mix(c,rose,smoothstep(.55,.9,q.x)*.35);c=mix(c,teal,smoothstep(.6,.95,w.y)*.3);
   gl_FragColor=vec4(c,1.);}`;
  const sh=(type,src)=>{const o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);return o};
  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);
@@ -189,7 +199,7 @@ function initDots(rm){
  const loc=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
  const U={r:gl.getUniformLocation(pr,'r'),t:gl.getUniformLocation(pr,'t'),m:gl.getUniformLocation(pr,'m'),k:gl.getUniformLocation(pr,'k')};
  const mouse={x:.5,y:.5,k:0},tgt={x:.5,y:.5,k:0};let t0=performance.now(),on=true;
- function size(){const s=.5;cv.width=Math.max(2,Math.round(innerWidth*s));cv.height=Math.max(2,Math.round(innerHeight*s));gl.viewport(0,0,cv.width,cv.height)}
+ function size(){const s=.35;cv.width=Math.max(2,Math.round(innerWidth*s));cv.height=Math.max(2,Math.round(innerHeight*s));gl.viewport(0,0,cv.width,cv.height)}
  function frame(now){const t=RM?40:(now-t0)/1000;mouse.x+=(tgt.x-mouse.x)*.06;mouse.y+=(tgt.y-mouse.y)*.06;mouse.k+=(tgt.k-mouse.k)*.04;tgt.k*=.985;
   gl.uniform2f(U.r,cv.width,cv.height);gl.uniform1f(U.t,t);gl.uniform2f(U.m,mouse.x,mouse.y);gl.uniform1f(U.k,mouse.k);gl.drawArrays(gl.TRIANGLES,0,3)}
  size();addEventListener('resize',()=>{size();frame(performance.now())});
@@ -197,7 +207,7 @@ function initDots(rm){
  if(RM){frame(0);return}
  const zones=[$('#top'),$('#avPin')].filter(Boolean),vis=new Set();
  const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));on=vis.size>0},{rootMargin:'0px'});zones.forEach(z=>io.observe(z));
- gsap.ticker.add(()=>{if(on&&!document.hidden)frame(performance.now())});
+ let odd=false;gsap.ticker.add(()=>{odd=!odd;if(odd&&on&&!document.hidden)frame(performance.now())});
  frame(performance.now());
 })();
 

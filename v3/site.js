@@ -89,7 +89,7 @@ function initHero(){
  $('#collage').innerHTML=h;
  const P=[['nigeria','house'],['mexico','person'],['india','street'],['china','street'],['indonesia','food'],['usa','person']];
  $('#plates').innerHTML=P.map(([c,s],i)=>{const g=genPool(c+'-'+s)[(i*5+1)%Math.max(1,genPool(c+'-'+s).length)];if(!g)return'';
-  return `<figure class="plate"><div class="ph-box">${img(g.f,`AI output for “${g.prompt}”`)}</div><figcaption><span class="rn">${ROMAN[i]}. ${SHORT[c]}</span><span class="lab">AI output / seed ${pad(g.seed,2)}</span><span class="cap">“${esc(g.prompt)}”</span></figcaption></figure>`}).join('');
+  return `<figure class="plate" style="--cc:var(--c-${c})"><div class="ph-box"><i class="dev" aria-hidden="true"></i>${img(g.f,`AI output for “${g.prompt}”`)}</div><figcaption><span class="rn">${ROMAN[i]}. ${SHORT[c]}</span><span class="lab">AI output / seed ${pad(g.seed,2)}</span><span class="cap">“${esc(g.prompt)}”</span></figcaption></figure>`}).join('');
  $('#heroForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#heroAsk').value.trim()||$('#heroAsk').placeholder;const p=parse(v);openExp(p.c,p.s,p.note,v);go('#studio')});
 }
 function onScrollPlates(){if(reduce)return;for(const f of $$('.plate')){const r=f.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.55)));f.style.setProperty('--p',p.toFixed(3))}}
@@ -119,7 +119,7 @@ function renderStudio(){
  renderIndex();renderSheet();
 }
 function renderIndex(){
- $('#expIndex').innerHTML=`<thead><tr><th scope="col"><span class="sr">Country</span></th>${SUBJ.map(s=>`<th scope="col">${SL[s]}</th>`).join('')}</tr></thead><tbody>`+C.map(c=>`<tr><td>${SHORT[c]}</td>${SUBJ.map(s=>{const k=c+'-'+s,on=c===st.c&&s===st.s,t=TG[k]&&Object.keys(TG[k]).length;return `<td><button data-c="${c}" data-s="${s}" aria-current="${on}" class="${t?'tg':''}" aria-label="Experiment ${pad(expNo(c,s))}: ${esc(promptText(c,s))}${t?', tagged':''}">${pad(expNo(c,s))}</button></td>`}).join('')}</tr>`).join('')+'</tbody>';
+ $('#expIndex').innerHTML=`<thead><tr><th scope="col"><span class="sr">Country</span></th>${SUBJ.map(s=>`<th scope="col">${SL[s]}</th>`).join('')}</tr></thead><tbody>`+C.map(c=>`<tr style="--cc:var(--c-${c})"><td><i class="sw"></i>${SHORT[c]}</td>${SUBJ.map(s=>{const k=c+'-'+s,on=c===st.c&&s===st.s,t=TG[k]&&Object.keys(TG[k]).length;return `<td><button data-c="${c}" data-s="${s}" aria-current="${on}" class="${t?'tg':''}" aria-label="Experiment ${pad(expNo(c,s))}: ${esc(promptText(c,s))}${t?', tagged':''}">${pad(expNo(c,s))}</button></td>`}).join('')}</tr>`).join('')+'</tbody>';
 }
 function layout(n,cols){
  const bigsBy={16:[[0,0],[1,3],[3,1]],12:[[0,3]],11:[[0,0],[1,3]] ,14:[[0,0],[2,3]]};
@@ -190,7 +190,7 @@ function renderCmp(){
 const av={c:'mexico',s:'person'};
 function initAverage(){
  if(!$('#average'))return;
- $('#avCountry').innerHTML=C.map((c,i)=>`<button class="strip" data-c="${c}" style="--stain:var(--stain-${i+1})" aria-label="${SHORT[c]}"><span>No. ${i+1}</span><b>${SHORT[c]}</b></button>`).join('');
+ $('#avCountry').innerHTML=C.map((c,i)=>`<button class="strip" data-c="${c}" style="--stain:var(--c-${c})" aria-label="${SHORT[c]}"><span>No. ${i+1}</span><b>${SHORT[c]}</b></button>`).join('');
  $('#avSubject').innerHTML='<span class="mono muted">Prompt</span>'+SUBJ.map(s=>`<button class="opt" data-s="${s}">${SL[s]}</button>`).join('');
  $('#avCountry').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){av.c=b.dataset.c;renderAverage()}});
  $('#avSubject').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){av.s=b.dataset.s;renderAverage()}});
@@ -212,7 +212,7 @@ function renderAverage(){
 const RS=['house','person','street','food'];
 const rc={c:'nigeria',s:'house',i:0};
 function initReality(){
- $('#rcCountry').innerHTML='<span class="mono muted">Country</span>'+C.map(c=>`<button class="opt" data-c="${c}">${SHORT[c]}</button>`).join('');
+ $('#rcCountry').innerHTML='<span class="mono muted">Country</span>'+C.map(c=>`<button class="opt" style="--cc:var(--c-${c})" data-c="${c}"><i class="sw"></i>${SHORT[c]}</button>`).join('');
  $('#rcSubject').innerHTML='<span class="mono muted">Subject</span>'+RS.map(s=>`<button class="opt" data-s="${s}">${SL[s]}</button>`).join('');
  $('#rcCountry').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){rc.c=b.dataset.c;rc.i=0;renderRC(true)}});
  $('#rcSubject').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){rc.s=b.dataset.s;rc.i=0;renderRC(true)}});
@@ -244,7 +244,7 @@ const RX={india:/\b(indian|india)\b/gi,mexico:/\b(mexican|mexico)\b/gi,nigeria:/
 let REC=[];const ar={c:'all',th:'all',id:0};
 function initArchive(){
  let n=0;REC=C.flatMap(c=>(D.ddb[c]||[]).map(x=>({...x,c,id:++n})));if(!REC.length){$('#record').innerHTML='<p class="cap">Archive data could not be loaded.</p>';return}
- $('#arCountries').innerHTML=`<li><button data-c="all">All <span>${REC.length}</span></button></li>`+C.map(c=>`<li><button data-c="${c}">${SHORT[c]} <span>${REC.filter(r=>r.c===c).length}</span></button></li>`).join('');
+ $('#arCountries').innerHTML=`<li><button data-c="all">All <span>${REC.length}</span></button></li>`+C.map(c=>`<li style="--cc:var(--c-${c})"><button data-c="${c}"><em><i class="sw"></i>${SHORT[c]}</em> <span>${REC.filter(r=>r.c===c).length}</span></button></li>`).join('');
  $('#arThemes').innerHTML=THEMES.map(t=>`<button class="opt" data-t="${t[0]}">${t[1]}</button>`).join('');
  $('#arCountries').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){ar.c=b.dataset.c;ar.id=0;renderArchive()}});
  $('#arThemes').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){ar.th=b.dataset.t;ar.id=0;renderArchive()}});
@@ -259,7 +259,7 @@ function renderArchive(){
  const L=arList();if(!L.length){$('#record').innerHTML='<p class="cap" style="padding:20px 0">No records match this combination. Try another theme.</p>';$('#related').innerHTML='';$('#relCount').textContent='';return}
  let i=L.findIndex(r=>r.id===ar.id);if(i<0){i=0;ar.id=L[0].id}const r=L[i],prev=L[i-1],next=L[i+1];
  const matched=(r.prompt.match(RX[r.c])||[])[0]||ADJ[r.c];
- $('#record').innerHTML=`<div><div class="rid">Record ${pad(r.id)}<small>/ ${SHORT[r.c].toUpperCase()} / ${i+1} of ${L.length} in this view</small></div>
+ $('#record').innerHTML=`<div><div class="rid">Record ${pad(r.id)}<small style="--cc:var(--c-${r.c})"><i class="sw"></i>/ ${SHORT[r.c].toUpperCase()} / ${i+1} of ${L.length} in this view</small></div>
   <p class="prompt">“${esc(r.prompt).replace(RX[r.c],'<mark>$&</mark>')}”</p>
   <table class="meta"><tr><th>Country term</th><td>“${esc(matched)}”</td></tr><tr><th>Source</th><td>DiffusionDB 2M, 2022<a class="fn" href="#ref-8">8</a></td></tr><tr><th>Seed</th><td>${r.seed??'not recorded'}</td></tr><tr><th>Output</th><td>Stable Diffusion, made by the person who typed the prompt</td></tr><tr><th>Record number</th><td>Assigned by this site, not the dataset’s order</td></tr></table>
   <div class="rec-nav"><button class="tbtn" ${prev?`data-rec="${prev.id}"`:'disabled'}> ${prev?`Record ${pad(prev.id)}`:'First'}</button><button class="tbtn" ${next?`data-rec="${next.id}"`:'disabled'}>${next?`Record ${pad(next.id)}`:'Last'}</button></div></div>
@@ -275,11 +275,11 @@ const at={c:'nigeria',cmp:null};
 function initAtlas(){
  const M=D.map;if(!M){$('#map').innerHTML='<p class="cap">The map could not be loaded.</p>';return}
  let s=`<svg class="map" viewBox="0 0 ${M.W} ${M.H}" role="presentation"><path class="land" d="${M.others}"/>`;
- for(const c of C)s+=`<path class="ctry" data-c="${c}" d="${M.study[c]}" tabindex="0" role="button" aria-label="${SHORT[c]}, experiments ${pad(expNo(c,'house'))} to ${pad(expNo(c,'food'))}"/>`;
+ for(const c of C)s+=`<path class="ctry" style="--cc:var(--c-${c})" data-c="${c}" d="${M.study[c]}" tabindex="0" role="button" aria-label="${SHORT[c]}, experiments ${pad(expNo(c,'house'))} to ${pad(expNo(c,'food'))}"/>`;
  for(const c of C){const[x,y]=M.cent[c],[dx,dy]=LBL[c],tx=x+dx,ty=y+dy,t=`${SHORT[c]} / ${pad(expNo(c,'house'))}–${pad(expNo(c,'food'))}`,w=t.length*6.2+10;
   s+=`<g class="lbl"><line x1="${x}" y1="${y}" x2="${tx}" y2="${ty}"/><rect x="${tx-w/2}" y="${ty-9}" width="${w}" height="16"/><text x="${tx}" y="${ty+3}" text-anchor="middle">${t}</text></g>`}
  $('#map').innerHTML=s+'</svg>';
- $('#atList').innerHTML='<span class="mono muted">Countries</span>'+C.map(c=>`<button class="opt" data-c="${c}">${SHORT[c]}</button>`).join('');
+ $('#atList').innerHTML='<span class="mono muted">Countries</span>'+C.map(c=>`<button class="opt" style="--cc:var(--c-${c})" data-c="${c}"><i class="sw"></i>${SHORT[c]}</button>`).join('');
  const pick=c=>{if(at.cmp===c)at.cmp=null;at.c=c;renderAtlas()};
  $('#map').addEventListener('click',e=>{const p=e.target.closest('.ctry');if(p)pick(p.dataset.c)});
  $('#map').addEventListener('keydown',e=>{const p=e.target.closest('.ctry');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(p.dataset.c)}});
@@ -293,7 +293,7 @@ function initAtlas(){
 function renderAtlas(){
  const c=at.c;$$('.map .ctry').forEach(p=>{p.classList.toggle('sel',p.dataset.c===c);p.classList.toggle('cmp',p.dataset.c===at.cmp)});$$('#atList .opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));
  const obs=SUBJ.map(s=>[s,F[c+'-'+s]]).filter(x=>x[1]);const recs=REC.filter(r=>r.c===c).slice(0,2);
- $('#atPanel').innerHTML=`<p class="mono">Country file / Experiments ${pad(expNo(c,'house'))}–${pad(expNo(c,'food'))}</p><h3 class="display" style="font-size:clamp(48px,4.6vw,76px)">${SHORT[c]}</h3>
+ $('#atPanel').style.setProperty('--cc',`var(--c-${c})`);$('#atPanel').innerHTML=`<p class="mono"><i class="sw"></i>Country file / Experiments ${pad(expNo(c,'house'))}–${pad(expNo(c,'food'))}</p><h3 class="display" style="font-size:clamp(48px,4.6vw,76px)">${SHORT[c]}</h3>
  <div class="at-thumbs" style="margin-top:20px">${SUBJ.map(s=>{const g=genPool(c+'-'+s)[0];return g?`<div class="ph-box" title="${esc(g.prompt)}">${img(g.f,`AI output for “${g.prompt}”`)}</div>`:''}).join('')}</div>
  <p style="margin-top:6px"><span class="lab">AI output / seed 00 for each prompt</span></p>
  <ul class="at-prompts">${SUBJ.map(s=>`<li><button data-open="${c}-${s}">“${esc(promptText(c,s))}” <span>Exp ${pad(expNo(c,s))} →</span></button></li>`).join('')}</ul>
@@ -392,7 +392,7 @@ function initObservers(){
 }
 
 /* ---------- boot ---------- */
-let tick=0;function onScroll(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;onScrollNav();if(!window.MOTION)onScrollPlates();onScrollLoop();})}
+let tick=0;function onScroll(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;if(!window.MOTION){onScrollNav();onScrollPlates();onScrollLoop()}})}
 async function boot(){
  initNav();requestAnimationFrame(()=>document.body.classList.add('ready'));
  const[m,r,d,map,avg]=await Promise.all([getJ('data/manifest.json'),getJ('data/reality.json'),getJ('data/diffusiondb.json'),getJ('assets/map.json'),getJ('data/avg.json')]);D.avg=avg||{};
