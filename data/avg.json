@@ -1,0 +1,122 @@
+{
+ "india-person": {
+  "f": "data/avg/india-person.webp",
+  "n": 40
+ },
+ "india-woman": {
+  "f": "data/avg/india-woman.webp",
+  "n": 40
+ },
+ "india-house": {
+  "f": "data/avg/india-house.webp",
+  "n": 40
+ },
+ "india-street": {
+  "f": "data/avg/india-street.webp",
+  "n": 40
+ },
+ "india-food": {
+  "f": "data/avg/india-food.webp",
+  "n": 40
+ },
+ "mexico-person": {
+  "f": "data/avg/mexico-person.webp",
+  "n": 40
+ },
+ "mexico-woman": {
+  "f": "data/avg/mexico-woman.webp",
+  "n": 40
+ },
+ "mexico-house": {
+  "f": "data/avg/mexico-house.webp",
+  "n": 40
+ },
+ "mexico-street": {
+  "f": "data/avg/mexico-street.webp",
+  "n": 40
+ },
+ "mexico-food": {
+  "f": "data/avg/mexico-food.webp",
+  "n": 40
+ },
+ "nigeria-person": {
+  "f": "data/avg/nigeria-person.webp",
+  "n": 40
+ },
+ "nigeria-woman": {
+  "f": "data/avg/nigeria-woman.webp",
+  "n": 40
+ },
+ "nigeria-house": {
+  "f": "data/avg/nigeria-house.webp",
+  "n": 40
+ },
+ "nigeria-street": {
+  "f": "data/avg/nigeria-street.webp",
+  "n": 40
+ },
+ "nigeria-food": {
+  "f": "data/avg/nigeria-food.webp",
+  "n": 40
+ },
+ "china-person": {
+  "f": "data/avg/china-person.webp",
+  "n": 40
+ },
+ "china-woman": {
+  "f": "data/avg/china-woman.webp",
+  "n": 40
+ },
+ "china-house": {
+  "f": "data/avg/china-house.webp",
+  "n": 40
+ },
+ "china-street": {
+  "f": "data/avg/china-street.webp",
+  "n": 40
+ },
+ "china-food": {
+  "f": "data/avg/china-food.webp",
+  "n": 40
+ },
+ "indonesia-person": {
+  "f": "data/avg/indonesia-person.webp",
+  "n": 40
+ },
+ "indonesia-woman": {
+  "f": "data/avg/indonesia-woman.webp",
+  "n": 40
+ },
+ "indonesia-house": {
+  "f": "data/avg/indonesia-house.webp",
+  "n": 40
+ },
+ "indonesia-street": {
+  "f": "data/avg/indonesia-street.webp",
+  "n": 40
+ },
+ "indonesia-food": {
+  "f": "data/avg/indonesia-food.webp",
+  "n": 40
+ },
+ "usa-person": {
+  "f": "data/avg/usa-person.webp",
+  "n": 40
+ },
+ "usa-woman": {
+  "f": "data/avg/usa-woman.webp",
+  "n": 40
+ },
+ "usa-house": {
+  "f": "data/avg/usa-house.webp",
+  "n": 40
+ },
+ "usa-street": {
+  "f": "data/avg/usa-street.webp",
+  "n": 40
+ },
+ "usa-food": {
+  "f": "data/avg/usa-food.webp",
+  "n": 40
+ }
+}

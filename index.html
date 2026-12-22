@@ -7,6 +7,7 @@
 <meta name="description" content="An investigation into how artificial intelligence imagines people, places and cultures, and what those images reveal about the data behind the machine.">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/lenis.css">
 <link rel="stylesheet" href="v2/site.css">
 </head>
 <body>
@@ -29,7 +30,7 @@
   </div>
   <div class="prog" id="prog"></div>
 </header>
-<div class="navsheet" id="navsheet"></div>
+<div class="navsheet" id="navsheet" data-lenis-prevent></div>
 
 <main>
 <!-- 01 HERO -->
@@ -57,7 +58,7 @@
     </div>
   </div>
   <div class="wrap plates">
-    <div class="plates-head"><span class="mono"><span class="red">Plates I–VI</span> · Six countries, as one image model pictures them</span><span class="mono muted">Scroll</span></div>
+    <div class="plates-head"><span class="mono"><span class="red">Plates I–VI</span> · Six countries, as one image model pictures them</span><span class="mono muted">Developing <b class="red" id="plateNo">I</b> / VI</span></div>
     <div class="plate-row" id="plates"></div>
   </div>
 </section>
@@ -91,6 +92,7 @@
           <p class="mono"><span id="sheetCount">16</span> visual outputs · <span class="red">stored, not live</span></p>
           <div style="display:flex;gap:22px">
             <button class="tbtn" id="resample">Another 16 <span class="ar">↻</span></button>
+            <button class="tbtn" id="toAverage">See the average <span class="ar">↓</span></button>
           </div>
         </div>
         <div class="sheet">
@@ -109,6 +111,31 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02b THE AVERAGE -->
+<section id="average" class="part average">
+  <div class="wrap">
+    <div class="runhead mono"><span><span class="no">02.1</span> — The Average</span><span><span id="avN">40</span> outputs, one picture</span></div>
+    <div class="g av-intro">
+      <h2 class="display">Forty images, <em>one face.</em></h2>
+      <div class="body"><p>Every pixel below is the mean of the same pixel in all <span id="avN2">40</span> stored outputs for one prompt. Whatever varies between images washes out into grey. Whatever the model repeats, every time, survives.</p></div>
+    </div>
+    <div class="av-pick">
+      <div class="grp" id="avCountry" role="group" aria-label="Country"></div>
+      <div class="grp" id="avSubject" role="group" aria-label="Prompt"></div>
+    </div>
+  </div>
+  <div class="av-pin" id="avPin">
+    <div class="av-stage wrap">
+      <div class="av-stack" id="avStack" aria-hidden="true"></div>
+      <p class="av-say" aria-hidden="true"><span class="display">What varies, fades.<br><em>What repeats, stays.</em></span><span class="mono muted">40 seeds · 1 pixel average · nothing selected</span></p>
+      <figure class="av-comp">
+        <div class="ph-box" id="avComposite"></div>
+        <figcaption><span class="lab">Pixel average · AI output</span><span class="h3" id="avPrompt"></span><span class="cap" id="avNote"></span><button class="tbtn" id="avOpen" style="justify-self:start">Open these frames in the Studio <span class="ar">→</span></button></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -210,6 +237,10 @@
         <div class="lb-block"><p class="mono">100+ other languages</p><p class="big-num" data-count="2.26" data-dec="1">2.3B</p><div class="lb-bar"><i data-w="38.6"></i></div><p class="cap" style="margin-top:8px">38.6%, shared by every other language</p></div>
         <div class="lb-block"><p class="mono">No language assigned</p><p class="big-num" data-count="1.27" data-dec="1">1.3B</p><div class="lb-bar"><i data-w="21.7"></i></div><p class="cap" style="margin-top:8px">21.7%, where no language could be detected</p></div>
       </div>
+      <div class="dots-wrap">
+        <canvas id="dots" role="img" aria-label="5,850 dots, one per million LAION-5B image–text pairs: 2,320 English, 2,260 in other languages, 1,270 with no language detected."></canvas>
+        <div class="dots-key mono"><span><i class="k en"></i>English</span><span><i class="k ot"></i>100+ other languages</span><span><i class="k no"></i>No language detected</span><span class="muted">1 dot = 1 million pairs</span></div>
+      </div>
     </div>
     <div id="stories"></div>
   </div>
@@ -284,10 +315,17 @@
 
 <datalist id="promptList"></datalist>
 
-<div class="dlg" id="insp" role="dialog" aria-modal="true" aria-labelledby="inspTitle"></div>
-<div class="dlg" id="cmpDlg" role="dialog" aria-modal="true" aria-label="Comparison"></div>
+<div class="dlg" id="insp" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="inspTitle"></div>
+<div class="dlg" id="cmpDlg" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Comparison"></div>
+<div class="pop" id="pop" role="tooltip" hidden></div>
+<div class="tip mono" id="tip" hidden></div>
 <div class="tray" id="tray"><span class="mono" id="trayTxt"></span><button class="tbtn" id="trayOpen">Compare</button><button class="tbtn" id="trayClear">Clear</button></div>
 
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/SplitText.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
 <script src="v2/site.js"></script>
+<script src="v2/motion.js"></script>
 </body>
 </html>

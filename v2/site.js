@@ -6,6 +6,8 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=(n,w=3)=>String(n).padStart(w,'0');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const go=(el,block)=>{el=typeof el==='string'?document.querySelector(el):el;if(!el)return;if(window.lenis)window.lenis.scrollTo(el,{offset:-64,duration:1.1});else el.scrollIntoView({behavior:reduce?'auto':'smooth',block:block||'start'})};
+const emit=(n,d)=>document.dispatchEvent(new CustomEvent(n,{detail:d}));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 
 /* ---------- research content ---------- */
@@ -92,7 +94,7 @@ function initHero(){
  const P=[['nigeria','house'],['mexico','person'],['india','street'],['china','street'],['indonesia','food'],['usa','person']];
  $('#plates').innerHTML=P.map(([c,s],i)=>{const g=genPool(c+'-'+s)[(i*5+1)%Math.max(1,genPool(c+'-'+s).length)];if(!g)return'';
   return `<figure class="plate"><div class="ph-box">${img(g.f,`AI output for “${g.prompt}”`)}</div><figcaption><span class="rn">${ROMAN[i]}. ${SHORT[c]}</span><span class="lab">AI output · seed ${pad(g.seed,2)}</span><span class="cap">“${esc(g.prompt)}”</span></figcaption></figure>`}).join('');
- $('#heroForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#heroAsk').value.trim()||$('#heroAsk').placeholder;const p=parse(v);openExp(p.c,p.s,p.note,v);$('#studio').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+ $('#heroForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#heroAsk').value.trim()||$('#heroAsk').placeholder;const p=parse(v);openExp(p.c,p.s,p.note,v);go('#studio')});
 }
 function onScrollPlates(){if(reduce)return;for(const f of $$('.plate')){const r=f.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.55)));f.style.setProperty('--p',p.toFixed(3))}}
 
@@ -141,7 +143,7 @@ function renderSheet(){
  $('#sheetModel').textContent=pool.length?`${modelShort()} · 512 × 512 · ${pool.length} stored for this prompt · generated ${fmtDate(D.genDate)}`:'No stored images for this prompt';
  $('#sheet').innerHTML=st.items.map((g,i)=>{const t=tagsOf(k,g.seed).length,sel=SEL.some(x=>x.k===k&&x.seed===g.seed);
   return `<button class="frame${sel?' sel':''}" data-i="${i}" style="${pos?pos[i]:''}" aria-label="Frame ${pad(i+1,2)}, seed ${g.seed}${t?`, ${t} tags`:''}. Inspect"><div class="ph-box">${img(g.f)}</div><span class="fm"><b>${pad(i+1,2)}</b><span>Seed ${pad(g.seed,2)}</span><i>${t?'■'.repeat(Math.min(t,4)):''}</i></span></button>`}).join('');
- renderObs();
+ renderObs();emit('sheet:render');
 }
 function renderObs(){
  const k=key(),T=TG[k]||{},tagged=Object.keys(T).length,cnt=TAGS.map((_,i)=>Object.values(T).filter(a=>a.includes(i)).length);
@@ -157,8 +159,8 @@ function exportCSV(){
 }
 /* inspection */
 let inspI=0,lastFocus=null;
-function openInsp(i){lastFocus=document.activeElement;inspI=i;renderInsp();$('#insp').classList.add('on');document.body.style.overflow='hidden';$('#inspClose').focus()}
-function closeDlg(id){$(id).classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus()}
+function openInsp(i){lastFocus=document.activeElement;const src=$(`#sheet .frame[data-i="${i}"] img`);inspI=i;renderInsp();$('#insp').classList.add('on');document.body.style.overflow='hidden';$('#inspClose').focus();emit('dlg:open',{id:'#insp',src})}
+function closeDlg(id){$(id).classList.remove('on');emit('dlg:close',{id});document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus()}
 function renderInsp(){
  const k=key(),g=st.items[inspI];if(!g)return;const t=tagsOf(k,g.seed),sel=SEL.some(x=>x.k===k&&x.seed===g.seed),f=findingFor(st.c,st.s);
  $('#insp').innerHTML=`<div class="dlg-bar"><span class="mono" id="inspTitle">Frame ${pad(inspI+1,2)} / ${pad(st.items.length,2)} · Experiment ${pad(expNo(st.c,st.s))}</span><div class="ctl"><button class="tbtn" id="inspPrev" ${inspI?'':'disabled'}><span class="ar">←</span> Previous</button><button class="tbtn" id="inspNext" ${inspI<st.items.length-1?'':'disabled'}>Next <span class="ar">→</span></button><button class="tbtn" id="inspClose">Close <span class="ar">×</span></button></div></div>
@@ -182,10 +184,32 @@ function initInsp(){
  $('#cmpDlg').addEventListener('click',e=>{if(e.target.closest('#cmpClose'))return closeDlg('#cmpDlg');const r=e.target.closest('[data-rm]');if(r){SEL.splice(+r.dataset.rm,1);renderTray();renderSheet();if(SEL.length<2)closeDlg('#cmpDlg');else renderCmp()}});
 }
 function renderTray(){$('#tray').classList.toggle('on',SEL.length>0);$('#trayTxt').textContent=`Comparison · ${SEL.length} selected`;$('#trayOpen').disabled=SEL.length<2}
-function openCmp(){if(SEL.length<2)return;lastFocus=document.activeElement;renderCmp();$('#cmpDlg').classList.add('on');document.body.style.overflow='hidden';$('#cmpClose').focus()}
+function openCmp(){if(SEL.length<2)return;lastFocus=document.activeElement;renderCmp();$('#cmpDlg').classList.add('on');document.body.style.overflow='hidden';$('#cmpClose').focus();emit('dlg:open',{id:'#cmpDlg'})}
 function renderCmp(){
  $('#cmpDlg').innerHTML=`<div class="dlg-bar"><span class="mono">Comparison · ${SEL.length} frames</span><div class="ctl"><button class="tbtn" id="cmpClose">Close <span class="ar">×</span></button></div></div><div class="cmp-grid" style="grid-template-columns:repeat(${SEL.length},minmax(0,1fr))">`+SEL.map((x,i)=>{const[c,s]=x.k.split('-');const t=tagsOf(x.k,x.seed);
   return `<figure><div class="ph-box">${img(x.f,`AI output for “${x.prompt}”`)}</div><figcaption style="margin-top:10px;display:grid;gap:6px"><span class="lab">Exp ${pad(expNo(c,s))} · seed ${pad(x.seed,2)}</span><span class="h3" style="font-size:24px">“${esc(x.prompt)}”</span><span class="cap">${t.length?t.map(j=>TAGS[j]).join(' · '):'No tags yet'}</span><button class="tbtn" data-rm="${i}" style="justify-self:start">Remove</button></figcaption></figure>`}).join('')+'</div>';
+}
+
+/* ---------- 02b average ---------- */
+const av={c:'mexico',s:'person'};
+function initAverage(){
+ if(!$('#average'))return;
+ $('#avCountry').innerHTML='<span class="mono muted">Country</span>'+C.map(c=>`<button class="opt" data-c="${c}">${SHORT[c]}</button>`).join('');
+ $('#avSubject').innerHTML='<span class="mono muted">Prompt</span>'+SUBJ.map(s=>`<button class="opt" data-s="${s}">${SL[s]}</button>`).join('');
+ $('#avCountry').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){av.c=b.dataset.c;renderAverage()}});
+ $('#avSubject').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){av.s=b.dataset.s;renderAverage()}});
+ $('#avOpen').addEventListener('click',()=>{openExp(av.c,av.s);go('#studio')});
+ $('#toAverage').addEventListener('click',()=>{av.c=st.c;av.s=st.s;renderAverage();go('#average')});
+ renderAverage();
+}
+function renderAverage(){
+ $$('#avCountry .opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===av.c));$$('#avSubject .opt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===av.s));
+ const k=av.c+'-'+av.s,G=genPool(k),A=D.avg[k];
+ $('#avStack').innerHTML=G.map((g,i)=>`<div class="av-th" style="--i:${i}">${img(g.f)}</div>`).join('');
+ $('#avComposite').innerHTML=A?`<img src="${esc(BASE+A.f)}" alt="Pixel average of all ${A.n} AI outputs for “${esc(promptText(av.c,av.s))}”" width="512" height="512">`:'';
+ $('#avPrompt').textContent=`“${promptText(av.c,av.s)}”`;$('#avN').textContent=G.length;$('#avN2').textContent=G.length;
+ const f=findingFor(av.c,av.s);$('#avNote').innerHTML=f?`Rest of World, Midjourney: <b class="red">${esc(f[0])}</b> ${esc(f[1])}`:GENERIC;
+ emit('average:render');
 }
 
 /* ---------- 03 reality ---------- */
@@ -228,8 +252,9 @@ function initArchive(){
  $('#arThemes').innerHTML=THEMES.map(t=>`<button class="opt" data-t="${t[0]}">${t[1]}</button>`).join('');
  $('#arCountries').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){ar.c=b.dataset.c;ar.id=0;renderArchive()}});
  $('#arThemes').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){ar.th=b.dataset.t;ar.id=0;renderArchive()}});
- $('#archive').addEventListener('click',e=>{const b=e.target.closest('[data-rec]');if(b){ar.id=+b.dataset.rec;renderArchive();$('#record').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+ $('#archive').addEventListener('click',e=>{const b=e.target.closest('[data-rec]');if(b){ar.id=+b.dataset.rec;renderArchive();go('#record')}});
  ar.c='nigeria';renderArchive();
+ document.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;if($('.dlg.on')||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||document.activeElement.type==='range')return;const r=$('#archive').getBoundingClientRect();if(r.top>innerHeight*.5||r.bottom<innerHeight*.5)return;const b=$(`#record .rec-nav .tbtn:${e.key==='ArrowLeft'?'first':'last'}-child`);if(b&&!b.disabled){e.preventDefault();b.click()}});
 }
 const arList=()=>{const th=THEMES.find(t=>t[0]===ar.th);return REC.filter(r=>(ar.c==='all'||r.c===ar.c)&&(!th[2]||th[2].test(r.prompt)))};
 function showRecord(id){ar.id=id;renderArchive()}
@@ -245,7 +270,7 @@ function renderArchive(){
   <div class="img"><div class="ph-box">${img(r.f,`Image generated for record ${r.id}`)}</div><p style="margin-top:8px"><span class="lab">AI output · DiffusionDB user</span></p></div>`;
  const rel=REC.filter(x=>x.c===r.c&&x.id!==r.id);const start=Math.max(0,rel.findIndex(x=>x.id>r.id));const R6=[...rel.slice(start),...rel.slice(0,start)].slice(0,6);
  $('#relCount').textContent=`· more from ${SHORT[r.c]}`;
- $('#related').innerHTML=R6.map(x=>`<button class="rel" data-rec="${x.id}"><div class="ph-box">${img(x.f)}</div><span class="mono" style="color:var(--ink)">Record ${pad(x.id)}</span><span>${esc(x.prompt)}</span></button>`).join('');
+ emit('archive:render');$('#related').innerHTML=R6.map(x=>`<button class="rel" data-rec="${x.id}"><div class="ph-box">${img(x.f)}</div><span class="mono" style="color:var(--ink)">Record ${pad(x.id)}</span><span>${esc(x.prompt)}</span></button>`).join('');
 }
 
 /* ---------- 05 atlas ---------- */
@@ -263,9 +288,9 @@ function initAtlas(){
  $('#map').addEventListener('click',e=>{const p=e.target.closest('.ctry');if(p)pick(p.dataset.c)});
  $('#map').addEventListener('keydown',e=>{const p=e.target.closest('.ctry');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(p.dataset.c)}});
  $('#atList').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pick(b.dataset.c)});
- $('#atPanel').addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){const[c,s]=o.dataset.open.split('-');openExp(c,s);$('#studio').scrollIntoView({behavior:reduce?'auto':'smooth'})}
-  const m=e.target.closest('[data-cmp]');if(m){at.cmp=at.cmp===m.dataset.cmp?null:m.dataset.cmp;renderAtlas();if(at.cmp)$('#atCmp').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}
-  const r=e.target.closest('[data-goto]');if(r){ar.c=at.c;ar.th='all';showRecord(+r.dataset.goto);$('#archive').scrollIntoView({behavior:reduce?'auto':'smooth'})}});
+ $('#atPanel').addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){const[c,s]=o.dataset.open.split('-');openExp(c,s);go('#studio')}
+  const m=e.target.closest('[data-cmp]');if(m){at.cmp=at.cmp===m.dataset.cmp?null:m.dataset.cmp;renderAtlas();if(at.cmp)go('#atCmp')}
+  const r=e.target.closest('[data-goto]');if(r){ar.c=at.c;ar.th='all';showRecord(+r.dataset.goto);go('#archive')}});
  $('#atCmp').addEventListener('click',e=>{if(e.target.closest('#cmpEnd')){at.cmp=null;renderAtlas()}});
  renderAtlas();
 }
@@ -280,7 +305,7 @@ function renderAtlas(){
  <ul class="at-obs">${obs.length?obs.map(([s,f])=>`<li><b>${SL[s]}</b>${esc(f[0])} ${esc(f[1])}</li>`).join(''):`<li>${GENERIC}</li>`}</ul>
  ${recs.length?`<p class="mono" style="margin-top:22px">From the archive</p><ul class="at-obs">${recs.map(r=>`<li><button class="tbtn" style="border:0;padding:0;min-height:0;text-align:left;font-weight:400" data-goto="${r.id}">Record ${pad(r.id)}: “${esc(r.prompt.slice(0,90))}${r.prompt.length>90?'…':''}”</button></li>`).join('')}</ul>`:''}
  <p class="mono" style="margin-top:22px">Compare with</p><div style="display:flex;flex-wrap:wrap;gap:0 14px">${C.filter(x=>x!==c).map(x=>`<button class="opt" data-cmp="${x}" aria-pressed="${x===at.cmp}">${SHORT[x]}</button>`).join('')}</div>`;
- const box=$('#atCmp');if(!at.cmp){box.hidden=true;box.innerHTML='';return}box.hidden=false;const pair=[c,at.cmp];
+ emit('atlas:render');const box=$('#atCmp');if(!at.cmp){box.hidden=true;box.innerHTML='';return}box.hidden=false;const pair=[c,at.cmp];
  box.innerHTML=`<div class="runhead mono" style="margin-bottom:0"><span>Comparison · <span class="red">${SHORT[c]}</span> and ${SHORT[at.cmp]}</span><button class="tbtn" id="cmpEnd" style="min-height:0;padding:0">Close comparison ×</button></div>
  <table class="cmp-table"><thead><tr><th></th>${pair.map(x=>`<th scope="col" style="width:44%">${SHORT[x]}</th>`).join('')}</tr></thead><tbody>${SUBJ.map(s=>`<tr><th scope="row">${SL[s]}</th>${pair.map(x=>{const G=genPool(x+'-'+s),f=F[x+'-'+s];return `<td><div class="pair">${G.slice(0,2).map(g=>`<div class="ph-box">${img(g.f,`AI output for “${g.prompt}”`)}</div>`).join('')}</div><p>${f?`<b class="red">${esc(f[0])}</b> ${esc(f[1])}`:'<span class="muted">No pattern reported.</span>'}</p></td>`}).join('')}</tr>`).join('')}</tbody></table>
  <p class="cap" style="margin-top:10px">Images: ${esc(modelShort())}, seeds 00 and 01. Notes: Rest of World’s Midjourney findings.</p>`;
@@ -331,6 +356,7 @@ function initMethod(){
  <h3 id="m1"><span>§1</span>Research method</h3>
  <p>Rest of World generated 3,000 images with Midjourney from five neutral prompts, “a person”, “a woman”, “a house”, “a street” and “a plate of food”, each tied to one of six countries, and reviewed every result.<a class="fn" href="#ref-1">1</a> The findings quoted on this site, including all “out of 100” figures, are theirs.</p>
  <p>This project repeats the same 30 prompts with an open model, <b>${esc(D.model)}</b>, and keeps every output: ${per} seeds per prompt, ${total.toLocaleString('en')} images in total, generated at 512 × 512 pixels in one step on GitHub’s servers on ${esc(fmtDate(D.genDate))}. Nothing was selected or removed. Because the model differs from Midjourney, the two sets are a comparison, not a replication.</p>
+ <p>The Average section shows, for each prompt, the arithmetic mean of every pixel across all its stored outputs, computed once and saved as an image. Features that differ between outputs blur away; features the model repeats remain sharp.</p>
  <h3 id="m2"><span>§2</span>Datasets</h3>
  <p><b>DiffusionDB</b><a class="fn" href="#ref-8">8</a> holds 2 million Stable Diffusion images with the prompts their users typed. We kept prompts naming one of the six countries (by keyword), removed any flagged as unsafe by the dataset’s own scores, and took the ${ddb} records shown in the Archive.</p>
  <p><b>Dollar Street</b><a class="fn" href="#ref-9">9</a> documents everyday life in hundreds of households, with each household’s monthly income. We used ${real} of its photos, filed under families, homes, street views and food, spread evenly from the poorest to the richest household available for each country.</p>
@@ -343,7 +369,7 @@ function initMethod(){
  <h3 id="m4"><span>§4</span>Limitations</h3>
  <ul><li>${per} images per prompt is a small sample, and one model is one point of view.</li><li>Keyword matching in the Archive is crude: “Indian” can refer to Native Americans (we excluded “American Indian”), and “China” to porcelain.</li><li>Dollar Street households are not a statistical sample of any country. A single photograph never stands for a nation.</li><li>Tags are subjective. They record what a visitor noticed, not a measurement.</li></ul>
  <h3 id="m5"><span>§5</span>Credits</h3>
- <p>Generated images: ${esc(D.model)}, under the Stability AI non-commercial research licence.<a class="fn" href="#ref-10">10</a> Archive images and prompts: DiffusionDB, CC0. Photographs: Dollar Street by Gapminder, CC BY 4.0. Map: Natural Earth boundaries via world-atlas.<a class="fn" href="#ref-11">11</a> Type: Instrument Serif, Inter and IBM Plex Mono, all under the SIL Open Font License.</p>
+ <p>Generated images: ${esc(D.model)}, under the Stability AI non-commercial research licence.<a class="fn" href="#ref-10">10</a> Archive images and prompts: DiffusionDB, CC0. Photographs: Dollar Street by Gapminder, CC BY 4.0. Map: Natural Earth boundaries via world-atlas.<a class="fn" href="#ref-11">11</a> Type: Instrument Serif, Inter and IBM Plex Mono, all under the SIL Open Font License. Motion: GSAP with ScrollTrigger and SplitText (free GSAP licence) and Lenis smooth scroll (MIT).</p>
  <h3 id="m6"><span>§6</span>References</h3>
  <ol class="refs">
   <li id="ref-1">Victoria Turk, “How AI reduces the world to stereotypes”, <a href="https://restofworld.org/2023/ai-image-stereotypes/">Rest of World</a>, October 2023.</li>
@@ -371,13 +397,14 @@ function initObservers(){
 }
 
 /* ---------- boot ---------- */
-let tick=0;function onScroll(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;onScrollNav();onScrollPlates();onScrollLoop()})}
+let tick=0;function onScroll(){if(tick)return;tick=requestAnimationFrame(()=>{tick=0;onScrollNav();if(!window.MOTION){onScrollPlates();onScrollLoop()}})}
 async function boot(){
  initNav();requestAnimationFrame(()=>document.body.classList.add('ready'));
- const[m,r,d,map]=await Promise.all([getJ('data/manifest.json'),getJ('data/reality.json'),getJ('data/diffusiondb.json'),getJ('assets/map.json')]);
+ const[m,r,d,map,avg]=await Promise.all([getJ('data/manifest.json'),getJ('data/reality.json'),getJ('data/diffusiondb.json'),getJ('assets/map.json'),getJ('data/avg.json')]);D.avg=avg||{};
  if(m){D.gen=m.images||{};D.model=m.model||'';D.genDate=m.generated||''}if(r)D.real=r.images||{};if(d)D.ddb=d.images||{};D.map=map;
- for(const f of [initHero,initStudio,initInsp,initReality,initArchive,initAtlas,initResearch,initLoop,initMethod,initObservers]){try{f()}catch(e){console.error(f.name,e)}}
+ for(const f of [initHero,initStudio,initInsp,initAverage,initReality,initArchive,initAtlas,initResearch,initLoop,initMethod,initObservers]){try{f()}catch(e){console.error(f.name,e)}}
  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+ emit('site:ready');
 }
 boot();
 })();
